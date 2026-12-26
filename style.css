@@ -1,0 +1,272 @@
+@font-face{font-family:"Zen Old Mincho";font-weight:600;font-display:swap;src:url(fonts/zen-old-mincho-600.woff2) format("woff2")}
+@font-face{font-family:"Zen Old Mincho";font-weight:900;font-display:swap;src:url(fonts/zen-old-mincho-900.woff2) format("woff2")}
+@font-face{font-family:"BIZ UDPGothic";font-weight:400;font-display:swap;src:url(fonts/biz-udpgothic-400.woff2) format("woff2")}
+@font-face{font-family:"BIZ UDPGothic";font-weight:700;font-display:swap;src:url(fonts/biz-udpgothic-700.woff2) format("woff2")}
+
+/* 色の役割：墨=自分の刑と操作、朱=実際の判決だけ、木=絵の塗り。法廷の壁は明暗どちらでも同じ */
+:root{color-scheme:light;
+  --bg:#F7F7F5;--face:#FFFFFF;--ink:#1B1715;--sub:#5A524D;--line:#857C76;--wood:#E2D6C8;--seal:#B5301C;
+  --wall:#171412;--on-wall:#F4F2EE;
+  --mincho:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --gothic:"BIZ UDPGothic","BIZ UDGothic","Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F}}
+:root[data-theme=dark]{color-scheme:dark;
+  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding:16px 0 100px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--gothic);letter-spacing:.02em;overflow-wrap:anywhere;line-break:strict;overflow-x:clip}
+main{max-width:640px;min-height:100vh;min-height:100dvh;margin:0 auto;padding:0 16px;display:flex;flex-direction:column}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}
+h1,h2,h3{font-family:var(--mincho);font-weight:900;line-height:1.45;letter-spacing:.04em;text-wrap:balance}
+h1{font-size:1.625rem}h2{font-size:1.375rem}h3{font-size:1.125rem}
+h1:focus,section:focus{outline:none}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sub{color:var(--sub);font-size:.9375rem;line-height:1.6}
+.read{font:600 1.1875rem/1.75 var(--mincho);letter-spacing:.03em;text-wrap:pretty}
+.min{font-family:var(--mincho);font-weight:900;letter-spacing:.04em}
+.gap8{margin-top:8px}.gap16{margin-top:16px}.gap24{margin-top:24px}.gap32{margin-top:32px}.gap48{margin-top:48px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.big{font-size:1.5rem;line-height:1.7}
+h1.small{font-size:1.125rem}
+.grow{flex:1 0 auto;padding-bottom:24px}
+:lang(ja) h1.read{word-break:auto-phrase}.nb{display:inline-block;max-width:100%}.record .doc{display:inline;padding:12px 0}#erase{margin-top:24px}.main{text-wrap:balance}.sub{text-wrap:pretty}
+section+section{margin-top:48px}
+.ph{display:inline-block;max-width:100%}
+
+/* 言語の切り替え */
+.lang{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:.9375rem}
+.hero{position:relative}.hero .lang{position:absolute;top:0;right:max(16px,calc(50% - 304px))}
+@media(max-width:599px){.hero .logo{padding-top:44px}}
+.gate .lang{display:flex;width:max-content;margin:-24px 0 0 auto}
+/* 英語の画面 */
+:root:lang(en){--sp:0}
+/* BIZ UDPGothicの ’ は幅が広く、単語の途中が空いて見えるので、引用符だけ明朝を使う */
+@font-face{font-family:"EnQuote";font-weight:400 700;font-display:swap;src:url(fonts/zen-old-mincho-600.woff2) format("woff2");unicode-range:U+2018-201D}
+:root:lang(en){--gothic:"EnQuote","BIZ UDPGothic","Segoe UI",Arial,sans-serif}
+:lang(en) body{letter-spacing:0;line-break:auto;overflow-wrap:break-word}
+:lang(en) :is(h1,h2,h3,.read,.told,.min,.pen,.row b,.now b,.record .b dd,.pick button,.yr,.first,.tri b){letter-spacing:0}
+:lang(en) .big{font-size:1.375rem;line-height:1.55}
+:lang(en) .pick{grid-template-columns:minmax(0,4fr) minmax(0,7fr) minmax(0,4fr)}
+:lang(en) .yr{--c:38%}:lang(en) .reel{padding-left:0;padding-right:24%}:lang(en) .yr .r{left:calc(var(--c) + 1.9rem)}:lang(en) .yr::before,:lang(en) .yr::after{left:calc(var(--c) - 1.6rem);width:3.2rem}
+:lang(en) .pick button,:lang(en) .yr{font-size:1rem;line-height:1.25}
+:lang(en) .tri>span{grid-template-columns:7.8em minmax(0,1fr)}
+:lang(en) .record>div{grid-template-columns:minmax(0,2fr) minmax(0,5fr)}
+@media(max-width:340px){:lang(en) .record>div{grid-template-columns:minmax(0,5fr) minmax(0,11fr);column-gap:12px}}
+:lang(en) .record .b dd{font-size:clamp(1.125rem,5vw,1.375rem)}
+.logo.en{width:min(74vw,340px)}
+.gate .logo.en{width:min(52vw,220px)}
+
+/* 始める前の注意 */
+.gate{flex:1;display:flex;align-items:center;justify-content:center;margin:0 calc(50% - 50vw);padding:32px 16px;background:var(--wall);color:var(--on-wall)}
+.gate>div{width:100%;max-width:480px}
+.gate .logo{width:min(48vw,200px);padding:0;margin:0 auto 32px}
+.gate p{line-height:1.8}
+.gate button{width:100%;min-height:56px;background:var(--on-wall);border-color:var(--on-wall);color:var(--wall);font-weight:700}
+.gate a{display:inline-flex;align-items:center;min-height:44px;font-size:.9375rem}
+.gate :focus-visible{outline-color:var(--on-wall)}
+
+/* 絵 */
+
+/* 表紙 */
+.hero{margin:0 calc(50% - 50vw);background:var(--wall);color:var(--on-wall);text-align:center;overflow:hidden}
+.logo{display:block;width:min(74vw,320px);height:auto;margin:0 auto;padding-top:32px;box-sizing:content-box}
+.notch{fill:var(--wall)}.seal{fill:#E0533A}
+.court{display:block;width:100%;height:clamp(180px,32vw,280px);margin-top:16px}
+.cta{padding:16px;background:#241C17}
+.cta .btn{max-width:608px;width:100%;background:var(--on-wall);border-color:var(--on-wall);color:var(--wall)}
+.cta :focus-visible{outline-color:var(--on-wall)}
+
+/* 上の帯 */
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 8px}
+.top a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:.9375rem}
+.prog{display:flex;align-items:center;gap:4px;font-size:.875rem;color:var(--sub)}
+.prog i{width:12px;height:12px;border:1px solid var(--line)}.prog i.on{background:var(--ink);border-color:var(--ink)}.prog i.at{border:2px solid var(--ink)}
+
+/* ボタン */
+button,.btn{font:400 1rem/1.4 var(--gothic);letter-spacing:.02em;min-height:48px;padding:8px 16px;border-radius:4px;border:1px solid var(--line);background:var(--face);color:var(--ink);
+  cursor:pointer;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;touch-action:manipulation}
+.main{width:100%;min-height:52px;background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700;letter-spacing:.06em}
+.main[aria-disabled=true]{background:transparent;border:1px dashed var(--line);color:var(--sub)}
+.wide{width:100%}
+.two button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.text{margin-left:-16px;border-color:transparent;background:transparent;text-decoration:underline;text-underline-offset:.25em}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8em,100%),1fr));gap:8px}
+.bar{position:sticky;bottom:0;margin:0 -16px;padding:8px 16px 12px;background:var(--bg);z-index:2}
+
+/* 判決画面：続きがあると分かるまで、2つ並べる */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.duo .main{padding:8px;letter-spacing:.02em}.duo a.main{background:var(--face);color:var(--ink);border-color:var(--line);font-weight:400}
+.duo::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:40px;background:linear-gradient(to top,var(--bg),transparent);pointer-events:none}
+#facts:focus{outline:none}
+.sel{display:block;font-size:.9375rem;color:var(--sub)}
+select{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 12px;font:400 1rem/1.4 var(--gothic);color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:4px}
+
+/* 読んだ順に下へ増える文 */
+.told{margin-top:8px;color:var(--sub);font:600 1rem/1.7 var(--mincho);letter-spacing:.03em}
+.told p+p{margin-top:8px}
+
+/* 選ぶ欄：無罪、懲役◯年、死刑を1行に並べる */
+.dock{position:sticky;bottom:0;margin:0 -16px;padding:8px 16px 12px;background:var(--bg);border-top:1px solid var(--line);z-index:1}
+.dock.tall{position:static}.dock.tall .act{position:sticky;bottom:0}
+.ask{line-height:1.6;min-height:1.6em}.ask.wrong{font-weight:700}
+.pick{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr) minmax(0,3fr);gap:8px;margin-top:8px}
+.pick button,.yr{min-height:56px;padding:4px;font:900 1.125rem/1.4 var(--mincho);letter-spacing:.04em}
+.yr{position:relative;border:1px solid var(--line);border-radius:4px;background:var(--face);overflow:hidden}
+.yr:focus-within:has(:focus-visible){outline:2px solid var(--ink);outline-offset:3px}
+.yr span{position:absolute;top:0;bottom:0;display:flex;align-items:center;pointer-events:none}.yr{--c:55%}.yr .l{right:calc(100% - var(--c) + 2.4rem)}.yr .r{left:calc(var(--c) + 2.4rem)}
+/* 上下に回す数字。3つ見える高さにして、真ん中の数字を選んだことにする */
+.drum{--h:2.5rem;height:calc(var(--h)*2.6);overflow:hidden scroll;overscroll-behavior:contain;scroll-snap-type:y mandatory;scrollbar-width:none;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline:none;
+  -webkit-mask-image:linear-gradient(transparent,#000 34%,#000 66%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 66%,transparent)}
+.drum:active{cursor:grabbing}.drum::-webkit-scrollbar{display:none}
+.reel{padding:calc(var(--h)*.8) 0 calc(var(--h)*.8) 10%}
+.reel i{display:block;height:var(--h);line-height:var(--h);scroll-snap-align:center;font:900 1.75rem/var(--h) var(--mincho);letter-spacing:0;text-align:center;font-variant-numeric:lining-nums tabular-nums}
+.yr::before,.yr::after{content:"";position:absolute;left:calc(var(--c) - 1.9rem);width:3.8rem;height:1px;background:currentColor;opacity:.35;pointer-events:none}
+.yr::before{top:calc(50% - 1.25rem)}.yr::after{top:calc(50% + 1.25rem)}
+.yr.on,.pick button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.act{margin-top:8px;background:var(--bg)}
+/* 端末の文字を大きくしている時は、年数を1行目、無罪と死刑を2行目に分ける */
+.dock{container-type:inline-size}
+@container (max-width:17.5rem){.dock .pick{grid-template-columns:1fr 1fr}.yr{grid-column:1/-1;order:-1}}
+
+/* 結果：あなたの判決と実際の判決を左右に並べる */
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(8.5em,100%),1fr));gap:24px 24px;align-items:start}
+.pair h2{font:400 .9375rem/1.6 var(--gothic);letter-spacing:.02em;color:var(--sub)}
+.pen{font:900 clamp(1.5rem,7.4vw,2.25rem)/1.35 var(--mincho);letter-spacing:.02em;text-wrap:balance}
+.long .pen{font-size:clamp(1.0625rem,5vw,1.75rem);line-height:1.5}
+.real .pen{color:var(--seal)}
+.pen .w{white-space:nowrap}.pen .c{display:inline-block}
+/* 事件の記録。罪名、求刑、事件番号を大きく見せる */
+.record{border-top:1px solid var(--ink)}
+.record>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:0 16px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+.record dt{color:var(--sub);font-size:.9375rem;line-height:1.5}.record dd{text-wrap:pretty}
+.record .b{padding:12px 0}.record .b dd{font:900 clamp(1.25rem,5.8vw,1.625rem)/1.45 var(--mincho);letter-spacing:.03em}
+.record .ph:first-child{display:inline}.record dd>span:not(.ph,.num){display:block;font:400 .9375rem/1.6 var(--gothic);letter-spacing:.02em;color:var(--sub)}
+.folds details{border-bottom:1px solid var(--line)}
+summary{min-height:48px;padding:8px 0;cursor:pointer;line-height:1.6;align-content:center}
+details>div{padding:0 0 16px}
+.orig>summary{list-style:none}.orig>summary::-webkit-details-marker{display:none}.orig[open]>summary{border-color:var(--ink)}
+details.plain summary{min-height:44px;padding:4px 0;font-size:.9375rem}details.plain>div{padding-bottom:8px}
+textarea{width:100%;min-height:9.5em;font:inherit;line-height:1.6;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--face);color:var(--ink);resize:vertical}
+.check{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer}
+.check input{width:24px;height:24px;flex:none;accent-color:var(--ink);margin:0}
+
+/* 一覧と記録 */
+.rows{list-style:none;margin:0;padding:0}
+.rows>li+li{border-top:1px solid var(--line)}
+.row{display:flex;gap:16px;align-items:center;padding:12px 0;text-decoration:none;min-height:56px}
+.row .body{flex:1}.row .body>*{display:block}
+.row b{font:900 1.1875rem/1.5 var(--mincho);letter-spacing:.04em}
+.row .dn{font-size:.9375rem;line-height:1.6;text-wrap:pretty}.dn>span{display:block;padding-left:18px;position:relative}.dn .dot{position:absolute;left:0;top:.5em}
+.chev{width:16px;height:16px;flex:none;fill:none;stroke:var(--sub);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (hover:hover){.row:hover .body>b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}}
+.dot{width:10px;height:10px;background:var(--ink);flex:none}.dot.real{background:var(--seal)}
+.tri{margin-top:4px;font-size:.9375rem;color:var(--sub);line-height:1.6}
+.tri>span{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px}
+.tri b{font:900 1rem/1.5 var(--mincho)!important;color:var(--ink)}.tri .real b{color:var(--seal)}
+.cmp{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 16px}
+.cmp dt{color:var(--sub);font-size:.9375rem}.cmp dd{text-wrap:pretty}.cmp dd{font-family:var(--mincho);font-weight:600;line-height:1.6}
+@media (min-width:600px){main{padding:0 24px}.bar,.dock{margin:0 -24px;padding-left:24px;padding-right:24px}h1{font-size:1.875rem}}
+
+/* 判決のすぐ下 */
+.first{font-family:var(--mincho);font-weight:600;font-size:1.125rem;line-height:1.7}
+.doc{display:inline-flex;align-items:center;min-height:44px}
+
+/* 刑の言葉の意味 */
+.mean{margin:0;font-size:.9375rem;line-height:1.7}
+.mean dt{font-weight:700;margin-top:8px}
+.mean dd{margin:0;color:var(--sub)}
+
+/* 読み込み中と、読み込めなかった時 */
+.load{margin:auto;padding:24px 0;color:var(--sub);text-align:center}
+#app>.load{animation:late 0s .6s both}@keyframes late{from{visibility:hidden}}
+.load-ng{margin:auto;width:100%;max-width:400px}
+
+/* ---------- 動き ----------
+   端末で「動きを減らす」を選んでいる人には、下のどれも出さない */
+@media (prefers-reduced-motion:no-preference){
+  :root{--ease:cubic-bezier(.2,.8,.2,1)}
+  /* 押した時：少し沈む */
+  button,.btn{transition:transform .16s var(--ease),background-color .16s,color .16s,border-color .16s}
+  button:active,.btn:active,.main[aria-disabled=true]:active{transform:scale(.965);transition-duration:.06s}
+  .yr{transition:background-color .16s,color .16s,border-color .16s}
+  .row{transition:transform .2s var(--ease),opacity .2s}.row:active{transform:translateX(6px);opacity:.7;transition-duration:.06s}
+  .chev{transition:transform .2s var(--ease)}
+  .main[aria-disabled=true]{border-style:dashed}
+  .ask.wrong{animation:nudge .36s var(--ease)}@keyframes nudge{25%{transform:translateX(-6px)}60%{transform:translateX(4px)}}
+  .prog i{transition:background-color .3s}
+
+  /* 画面の切り替え */
+  ::view-transition{pointer-events:none}
+  ::view-transition-group(*){animation-duration:.42s;animation-timing-function:var(--ease)}
+  ::view-transition-old(*),::view-transition-new(*){animation-duration:.24s}
+  ::view-transition-group(fresh){animation:none}
+  ::view-transition-new(fresh){animation:rise .5s .14s var(--ease) both}
+  ::view-transition-group(dock),::view-transition-group(top){animation-duration:.24s}
+  [data-nav=on]::view-transition-old(root){animation:out-l .18s ease-in both}
+  [data-nav=on]::view-transition-new(root){animation:in-r .4s .1s var(--ease) both}
+  [data-nav=back]::view-transition-old(root){animation:out-r .18s ease-in both}
+  [data-nav=back]::view-transition-new(root){animation:in-l .4s .1s var(--ease) both}
+  [data-nav=enter]::view-transition-group(logo){animation-duration:.7s}
+  [data-nav=enter]::view-transition{background:var(--wall)}
+  [data-nav=enter]::view-transition-old(root){animation:fade .2s reverse both}
+  [data-nav=enter]::view-transition-new(root){animation:fade .6s .18s both}
+  ::view-transition-old(logo){animation:none;opacity:0}::view-transition-new(logo){animation:none}
+  [data-nav=open]::view-transition-old(root){animation:fade .3s reverse both}
+  [data-nav=open]::view-transition-new(root){animation:fade .5s .2s both}
+  @keyframes fade{from{opacity:0}}
+  @keyframes rise{from{opacity:0;transform:translateY(20px)}}
+  @keyframes out-l{to{opacity:0;transform:translateX(-24px)}}@keyframes in-r{from{opacity:0;transform:translateX(32px)}}
+  @keyframes out-r{to{opacity:0;transform:translateX(24px)}}@keyframes in-l{from{opacity:0;transform:translateX(-32px)}}
+
+  /* 題字：上から筆を引くように出て、目盛りが刻まれ、最後に朱を押す。開いた時に1回だけ */
+  [data-nav=first] .logo>path{animation:draw .9s .1s cubic-bezier(.5,0,.2,1) both}
+  [data-nav=first] .logo .notch rect,[data-nav=first] .logo>rect.notch{animation:fade .16s both;animation-delay:calc(.75s + var(--i,0)*.07s)}
+  .logo rect:nth-of-type(2){--i:1}.logo rect:nth-of-type(3){--i:2}.logo rect:nth-of-type(4){--i:3}.logo rect:nth-of-type(5){--i:4}.logo rect:nth-of-type(6){--i:5}
+  .logo .seal{transform-box:fill-box;transform-origin:center}
+  [data-nav=first] .logo .seal{animation:stamp .3s 1.2s var(--ease) both}
+  @keyframes draw{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 -2% 0)}}
+  @keyframes stamp{from{opacity:0;transform:scale(2.6)}}
+  [data-nav=first] .gate>div>:is(h1,p,button){animation:rise .6s .7s var(--ease) both}
+  [data-nav=first] .court{animation:fade 1.2s .3s both}
+
+  /* 判決画面の線は、左から引く */
+  [data-nav=open] .record{position:relative;border-color:transparent}
+  [data-nav=open] .record::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--ink);transform-origin:left;animation:line .7s .3s var(--ease) both}
+  @keyframes line{from{transform:scaleX(0)}}
+
+  /* スクロール：下から入ってくる行を、少しだけ持ち上げる。表紙の法廷は、離れるほど暗くなる */
+  @supports (animation-timeline:view()){
+    .rows>li,.record:not(#facts)>div{animation:rise-s linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+    @keyframes rise-s{from{opacity:.15;transform:translateY(18px)}}
+    .hero .court{animation:dim linear both;animation-timeline:scroll();animation-range:0 420px}
+    [data-nav=first] .hero .court{animation:fade 1.2s .3s both}
+    @keyframes dim{to{opacity:.35;transform:translateY(28px)}}
+  }
+  /* 開く時：なめらかに広がる */
+  @supports (interpolate-size:allow-keywords){
+    :root{interpolate-size:allow-keywords}
+    details::details-content{height:0;overflow:clip;transition:height .28s var(--ease),content-visibility .28s allow-discrete}
+    details[open]::details-content{height:auto}
+  }
+}
+@media (hover:hover){.row:hover .chev{transform:translateX(4px)}button:not([aria-disabled=true]):hover,.btn:hover{border-color:var(--ink)}}
+
+/* 検索と通読への入口。始める前の注意と、表紙の2か所 */
+.toread{display:inline-flex;align-items:center;min-height:44px;font-size:.9375rem}
+/* 検索と通読 */
+.library .find input{display:block;width:100%;min-height:48px;margin-top:4px;padding:8px 12px;font:400 1rem/1.4 var(--gothic);color:var(--ink);background:var(--face);border:1px solid var(--line);border-radius:4px}
+.library .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14em,100%),1fr));gap:8px 16px}
+.library .none{padding:24px 0}
+.library .row .sub{margin-top:4px}
+:lang(ja) .library h1,:lang(ja) .library .ruling{word-break:auto-phrase}
+.library p,.library .ask-list li{text-wrap:pretty}.library p{line-height:1.8}.library p.sub{line-height:1.6}.library p.read{line-height:1.75}
+.library section{margin-top:40px}.library section.gap24{margin-top:24px}
+.library .ruling{color:var(--seal);font:900 1.1875rem/1.65 var(--mincho);letter-spacing:.03em}.library .ruling span:not(.nb){display:block;text-wrap:pretty}
+:lang(en) .library .ruling{letter-spacing:0}
+.library .ask-list{margin-top:8px;padding-left:1.25em;line-height:1.8}.library .ask-list li+li{margin-top:12px}
+.library .src ul{list-style:none}.library .src li+li{margin-top:8px}.library .src h3{font-size:1rem}.library .src .nm{color:var(--sub);margin-right:8px}
+.library .src .doc{padding:0 8px;justify-content:center;min-width:44px}
+:lang(ja) .library .picks{grid-template-columns:repeat(auto-fit,minmax(min(9em,100%),1fr))}
