@@ -75,6 +75,9 @@ window.LIBRARY = ({ EN, L, A, helps, notes, after, BASIS, orig, esc, txt, day, i
     return `<section class="src"><h2>${L('出典', 'Sources')}</h2>${r ? `<p class="gap8">${esc(r.court)}${inst(c)}${day(r.date) ? L('　', ', ') + day(r.date) : ''}<br>${L('裁判所の事件番号：', 'Court case number: ')}<span lang="ja">${esc(r.number)}</span></p>` : ''}
       ${orig(c, src.length ? `${court.length ? `<h3 class="gap16">${L('裁判所の判決・決定（PDF）', 'Court rulings (PDF, in Japanese)')}</h3><ul>${court.map(paper).join('')}</ul>` : ''}${etc.length ? `<h3 class="gap16">${L('判決とは別の資料（PDF）', 'Other material, not a ruling (PDF, in Japanese)')}</h3><ul>${etc.map(paper).join('')}</ul>` : ''}<p class="sub gap8">${L('リンクは新しいタブで開きます。', 'Links open in a new tab.')}</p>` : '')}
       <p class="sub gap8">${BASIS}</p></section>`; };
+  /* 前後の事件の、内容の注意。ボタンの大きさを変えないように、件数の行に続けて書き、読み上げではボタンの説明にする */
+  const ahead = (c, k, t) => c && TEXT[c.id].n ? `<br><span id="to-${k}">${t}${L('（', ' (')}${esc(TEXT[c.id].n)}${L('）', ')')}</span>` : '';
+  const said = (c, k) => c && TEXT[c.id].n ? ` aria-describedby="to-${k}"` : '';
   const read = id => {
     const c = by.get(id);
     const t = TEXT[id], order = S.seen ? hits() : all, i = order.findIndex(x => x.id === id), prev = order[i - 1], next = i < 0 ? null : order[i + 1];
@@ -91,7 +94,7 @@ window.LIBRARY = ({ EN, L, A, helps, notes, after, BASIS, orig, esc, txt, day, i
       ${sources(c)}
       ${helps(c)}<p class="sub gap24">${L('当事者やご家族を中傷したり、特定したり、連絡を取ったりしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families.')}<br><a class="doc" href="#about">${L('このサイトの注意とお願い', 'Notes and requests about this site')}</a></p>
       ${rel.length ? `<section><h2>${L('あわせて読む', 'Related cases')}</h2><ul class="rows gap8" id="rel">${rel.map(k => row(by.get(k))).join('')}</ul></section>` : ''}
-      ${i < 0 ? '' : `<nav class="turn gap48" aria-label="${L('前後の事件', 'Previous and next cases')}"><p class="sub">${L(`全${order.length}件中${i + 1}件目`, `Case ${i + 1} of ${order.length}`)}</p><div class="two gap8">${prev ? `<a class="btn" id="prev" href="#read-${prev.id}">${L('前の事件', 'Previous case')}</a>` : ''}${next ? `<a class="btn" id="next" href="#read-${next.id}">${L('次の事件', 'Next case')}</a>` : ''}</div></nav>`}
+      ${i < 0 ? '' : `<nav class="turn gap48" aria-label="${L('前後の事件', 'Previous and next cases')}"><p class="sub">${L(`全${order.length}件中${i + 1}件目`, `Case ${i + 1} of ${order.length}`)}${ahead(prev, 'prev', L('前の事件', 'Previous case'))}${ahead(next, 'next', L('次の事件', 'Next case'))}</p><div class="two gap8">${prev ? `<a class="btn" id="prev"${said(prev, 'prev')} href="#read-${prev.id}">${L('前の事件', 'Previous case')}</a>` : ''}${next ? `<a class="btn" id="next"${said(next, 'next')} href="#read-${next.id}">${L('次の事件', 'Next case')}</a>` : ''}</div></nav>`}
       <p class="sub gap24">${L(`作品内の番号：${c.id}（裁判所の事件番号とは別です）`, `Case number on this site: ${c.id} (not the court’s case number)`)}</p></article>`, t.t);
     const r = document.getElementById('rel'); if (r) r.addEventListener('click', e => { if (e.target.closest('a[data-id]')) S.origin = S.origin || id; });
     for (const k of ['prev', 'next']) { const e = document.getElementById(k); if (e) e.addEventListener('click', () => { S.origin = ''; }); }

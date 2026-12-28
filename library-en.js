@@ -404,7 +404,7 @@ window.LIBRARY_TEXT = {
   "t": "Violence within a shared home",
   "p": [
    "The defendant stabbed to death a partner with whom the defendant had lived for about two years. The court found that during that time the partner had used violence and abusive language and kept the defendant under control.",
-   "The defendant said the partner had agreed to be killed, but the court did not accept this. It recognized that illness had weakened the defendant’s self-control, yet found full criminal responsibility. The question was how the illness should count, both for responsibility and for the length of the sentence."
+   "The defendant said the partner had agreed to be killed. The court rejected that account and found that the attack was sudden and unplanned. It recognized that illness had weakened the defendant’s self-control, yet found full criminal responsibility. The question was how the illness should count, both for responsibility and for the length of the sentence."
   ],
   "v": [
    [
@@ -473,7 +473,7 @@ window.LIBRARY_TEXT = {
   "t": "Money entrusted to a lawyer",
   "p": [
    "A former lawyer misappropriated about ¥11.95 million held for clients in three matters. The clients were two companies and one individual.",
-   "Part of the money had been handed over by a client in custody in order to be released on bail. The defendant admitted the facts and was expelled from the bar association. The trial court considered whether the sentence could be suspended."
+   "Part of the money had been handed over by a client in custody in order to be released on bail. The defendant admitted the facts and was expelled from the bar association. The trial court considered how much the client had suffered and whether the sentence could be suspended."
   ],
   "v": [
    [
@@ -486,7 +486,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The trial court stressed the abuse of the trust placed in lawyers. It gave particular weight to the use of money that a client in custody had put aside for bail, and did not suspend the sentence.",
+  "w": "The trial court stressed the abuse of the trust placed in lawyers. It gave particular weight to the use of money that a client in custody had put aside for bail. It also found that the client was unjustly kept in custody for about three months, partly because the defendant failed to apply for bail to avoid detection. It did not suspend the sentence.",
   "q": [
    "How should a sentence reflect a lawyer’s betrayal of clients’ trust?",
    "While a client is in custody, who can check how money entrusted for bail is being used?"
@@ -618,7 +618,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court found that the mother knew her child might die and convicted her of attempted murder. Even considering that the birth was unexpected, it judged the act dangerous and the result grave.",
+  "w": "The court found that the mother intended to kill and convicted her of attempted murder. It accepted that she stopped partway, decided to save the child and called an ambulance herself, but because she took time before calling, among other points, it did not treat this as a major reason for a lighter sentence. Even considering that the birth was unexpected, it judged the act dangerous and the result grave.",
   "q": [
    "At what point between pregnancy and birth could someone have helped the mother and child?",
    "How can support reach a person who finds it hard to talk about difficulties with pregnancy or childcare?"
@@ -884,7 +884,7 @@ window.LIBRARY_TEXT = {
  "92": {
   "t": "Two attacks at night",
   "p": [
-   "Within about three weeks, the defendant attacked two people with a knife in separate incidents on the street at night. Neither had any connection with the defendant.",
+   "Within about three weeks, two people were attacked with a blade in separate incidents on the street at night. Prosecutors charged the defendant in both cases. Neither victim had any connection with the defendant.",
    "The defendant denied being the attacker. The court examined the DNA type of blood in the defendant’s car, fingerprints on a bicycle found near one scene and a confession made during the investigation, among other evidence, and found that the defendant had carried out both attacks to vent personal frustration. Both victims were injured, and either could have died."
   ],
   "v": [
@@ -904,7 +904,7 @@ window.LIBRARY_TEXT = {
  "02": {
   "t": "An organization’s money",
   "p": [
-   "The defendant, who headed an organization that runs childcare centers, moved ¥251 million out of its accounts and took it.",
+   "The defendant, who headed an organization that runs childcare centers, embezzled its money on seven occasions, ¥251 million in total. Some of it had been set aside to rebuild or repair the childcare centers.",
    "The defendant later reached a settlement with the organization: a payment of ¥26 million, plus ¥30,000 every month. The organization, although it was the victim, asked for a lighter sentence. The question was how the settlement and this request should affect the sentence."
   ],
   "v": [
@@ -1064,7 +1064,7 @@ window.LIBRARY_TEXT = {
  "113": {
   "t": "A child’s death at bath time",
   "p": [
-   "A young child drowned in the bath. The defendant, who was there, was charged with causing death by gross negligence for not watching the child. The same trial covered hitting the child on the head the day before, and extorting and attempting to extort money from other people.",
+   "A young child drowned in the bath. The defendant, who was there, was charged with causing death by gross negligence for not watching the child. The same trial also covered the previous day’s assault, in which the defendant hit the child on the head, and separate charges of extortion and attempted extortion.",
    "The child had had a fever since morning and could barely walk unaided during the day. The court found that the defendant knew this but looked away, and for at least about four minutes did not notice that the child’s mouth and nose were under water. The defense disputed these charges, saying among other things that the death could not have been foreseen."
   ],
   "v": [
@@ -1074,7 +1074,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "Given the child’s condition and how long the defendant had looked away, the court found the carelessness extreme and convicted the defendant of causing death by gross negligence. It also convicted for hitting the child on the head the day before, but did not say that this caused the death. The sentence covers these two crimes together with extortion and attempted extortion of other people.",
+  "w": "Given the child’s condition and how long the defendant had looked away, the court found the carelessness extreme and convicted the defendant of causing death by gross negligence. It also convicted for hitting the child on the head the day before, but did not say that this caused the death. The sentence also covered extortion and attempted extortion.",
   "q": [
    "What evidence would tell apart an accident, extreme carelessness and an intentional act?",
    "When a child is unwell, what should the adults looking after the child tell one another?"
@@ -1125,7 +1125,7 @@ window.LIBRARY_TEXT = {
   "t": "Two drivers at an intersection",
   "p": [
    "After drinking, two defendants, A and B, raced their cars into an intersection against a red light. A’s car hit another vehicle, and three people died. B’s car ran over and killed a person thrown from that vehicle. One other person was seriously injured.",
-   "B left without helping the person run over. Only A’s car had hit the vehicle directly. The questions were whether A and B could be said to have driven dangerously together, and how the differences in what they did should affect their sentences."
+   "B left without helping the victims or reporting to the police. Only A’s car had hit the vehicle directly. The questions were whether A and B could be said to have driven dangerously together, and how the differences in what they did should affect their sentences."
   ],
   "v": [
    [
@@ -1134,7 +1134,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court found that A and B drove dangerously together. A had hit the vehicle directly and had also committed drunk driving. B had failed to help the person run over and to report to the police. After weighing each driver’s circumstances, it imposed the same sentence on both.",
+  "w": "The court found that A and B drove dangerously together and were jointly responsible for dangerous driving causing death and injury. It also found A guilty of driving over the legal alcohol limit, and B guilty of failing to assist the victims and report the crash to police. After weighing each driver’s circumstances, it found no difference in how grave their responsibility was and imposed the same sentence on both.",
   "q": [
    "How did A’s driving and B’s driving each lead to the harm?",
    "How can people who are present stop someone from driving after drinking, or from racing?"
@@ -1144,8 +1144,8 @@ window.LIBRARY_TEXT = {
  "97": {
   "t": "The death of a child who was shut in",
   "p": [
-   "The defendant tried to take a minor away for a sexual purpose and shut the child in a car. Fearing harm, the child got out of the car to escape and died.",
-   "The question was how to connect the child’s own act of getting out of the car with the defendant’s act of shutting the child in. The same trial also covered a robbery in which the defendant took cash from a different person."
+   "The defendant tried to take a minor away for a sexual purpose and shut the child in a car. The child feared being harmed and died while trying to escape from the car. The court found that the confinement led to the child’s death.",
+   "The question was how to connect the child’s attempt to escape with the defendant’s act of shutting the child in. The same trial also covered a robbery in which the defendant took cash from a different person."
   ],
   "v": [
    [
@@ -1159,7 +1159,7 @@ window.LIBRARY_TEXT = {
    "When a person who was shut in dies while trying to escape, how far does the responsibility of the one who shut them in extend?",
    "How can people nearby, and society, notice and stop an attempt to take a child away?"
   ],
-  "n": "Death of a child / Confinement for a sexual purpose"
+  "n": "Harm to a child / Death / Confinement for a sexual purpose"
  },
  "100": {
   "t": "Unauthorized account closures",
@@ -1232,8 +1232,8 @@ window.LIBRARY_TEXT = {
  "08": {
   "t": "A death amid growing care needs",
   "p": [
-   "A wife who was caring for her husband killed him. His dementia had suddenly worsened. He had wandered outside in the middle of the night, and the burden of care had grown. She herself had a physical disability caused by illness.",
-   "She felt driven into a corner by the thought that the care would go on and on. The court said that, besides the hardship of caregiving, a dislike of her husband that had built up over the marriage also lay behind the killing. It then examined whether she could have asked people around her for help. After the killing, her family promised to support her."
+   "A wife who was caring for her husband killed him. His dementia had suddenly worsened. He had wandered outside in the middle of the night, and the burden of care had grown. She herself had a physical disability caused by illness, and she received little help from her family at the time.",
+   "She felt driven into a corner by the thought that the care would go on and on. The court said that, besides the hardship of caregiving, a dislike of her husband that had built up over the marriage also lay behind the killing. It also found that there were still people she could have turned to. After the killing, her family promised to support her."
   ],
   "v": [
    [
@@ -1242,7 +1242,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court stressed that she did not stop even though her husband resisted. It also said that, partly out of a long-held dislike of him, she had not looked hard enough for other options. On the other side, it considered that the burden of care had grown and that her family would be able to support her from now on.",
+  "w": "The court stressed that she did not stop even though her husband resisted. It also said that, partly out of a long-held dislike of him, she had not looked hard enough for other options. On the other side, it considered that the burden of care had grown and that her family would be able to support her from now on. It lowered the range of possible sentences, as the law allows, but did not suspend the sentence.",
   "q": [
    "How would you weigh the long burden of care and what she did just before the killing?",
    "When the burden of care suddenly grows, what can support services do before the family applies for help?"
@@ -1313,7 +1313,7 @@ window.LIBRARY_TEXT = {
   "t": "A resident and a care worker",
   "p": [
    "The defendant, who worked at a care facility, killed a resident in the defendant’s care. The defendant was troubled by the way the resident repeatedly behaved toward the defendant alone, and had consulted supervisors and colleagues, but the facility had done nothing.",
-   "After using violence against the resident, the defendant went to another room to get something, came back and used violence again. The court examined both the facility’s failure to respond and whether the defendant could have acted differently on the spot."
+   "After using violence against the resident, the defendant left for another room, then came back and attacked the resident again. The court examined both the facility’s failure to respond and whether the defendant could have acted differently on the spot."
   ],
   "v": [
    [
@@ -1342,7 +1342,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court found that the child died because the defendant did not provide the care needed to protect the child’s life. It reduced the sentence in view of the care the defendant normally gave and how heavy the burden was.",
+  "w": "The court found that the child died because the defendant did not provide the care needed to protect the child’s life. In deciding the sentence, it treated the care the defendant had provided until then and the burden of that care as mitigating factors. On that basis it lowered the range of possible sentences, as the law allows.",
   "q": [
    "How would you judge leaving behind a child who cannot protect themselves?",
    "If the person who gives a child treatment at night suddenly becomes unavailable, where can a family turn for a replacement?"
@@ -1382,7 +1382,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court accepted that the defendant was following instructions and showed remorse. But it said the defendant played an important role by putting the watches in a backpack and carrying them away, and that the loss was large, so it chose time in prison.",
+  "w": "The court accepted that the defendant was following instructions and showed remorse. But given the scale of the loss and the defendant’s role in taking out the watches and putting them in a backpack, it decided not to suspend the sentence.",
   "q": [
    "When a crime is committed with others, how much weight should be given to what the defendant did in person?",
    "What kind of help would let someone being drawn into crime by the promise of money turn back?"
@@ -1597,7 +1597,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court did not find that there had been serious bullying. It said that even if things had happened as the defendant claimed, that could not justify an attempt on anyone’s life. It considered both the danger of the explosion and the danger of keeping other explosives.",
+  "w": "The court did not find that serious bullying had occurred. It said that even on the defendant’s account, that would not justify using explosives and putting people in danger. It considered both the danger of the explosion and the danger of keeping other explosives.",
   "q": [
    "What would show who was put in danger by the explosion, and how much?",
    "How can we create places where people still hurting from past relationships can talk before they harm anyone?"
@@ -1900,7 +1900,7 @@ window.LIBRARY_TEXT = {
   "t": "Did the defendant know the person could not resist?",
   "p": [
    "The defendant was charged with performing a sexual act on a person who had fallen asleep after drinking and was unable to resist. The dispute was whether the defendant knew that the person was in that condition.",
-   "The trial court accepted that the victim had been unable to resist but acquitted the defendant because doubt remained about whether the defendant knew this. The appellate court examined for itself what the defendant had seen of the victim’s condition, and convicted. The Supreme Court also considered the procedure for changing a trial court’s acquittal into a conviction."
+   "The trial court accepted that the victim had been unable to resist but acquitted the defendant because doubt remained about whether the defendant knew this. The appellate court examined the evidence itself. It found that the defendant knew the person could not resist and convicted the defendant. The Supreme Court also considered the procedure for changing a trial court’s acquittal into a conviction."
   ],
   "v": [
    [
@@ -1948,7 +1948,7 @@ window.LIBRARY_TEXT = {
   "t": "Violence after a relationship ended",
   "p": [
    "The defendant killed a former partner in the street. The defendant was under an order not to stalk this person.",
-   "The victim had consulted the police about the defendant’s earlier behavior. About a month and a half after the order was issued, the defendant chased the victim in the street and went on attacking even after the victim fell. The court did not find it proven that the defendant had been lying in wait. The victim had asked for help and an order had been issued, but the victim was still not kept safe."
+   "The victim had consulted the police about the defendant’s earlier behavior. About a month and a half after the order was issued, the defendant chased the victim in the street and went on attacking even after the victim fell. The court did not find it proven that the defendant had planned the killing in advance or had been lying in wait. The victim had asked for help and an order had been issued, but the victim was still not kept safe."
   ],
   "v": [
    [
@@ -1957,7 +1957,7 @@ window.LIBRARY_TEXT = {
    ]
   ],
   "s": "",
-  "w": "The court stressed that the defendant resented the victim for going to the police, and kept attacking with a strong intent to kill. The sentence also covers stalking, injuring a different person and other offenses.",
+  "w": "The court stressed that the defendant resented the victim for going to the police, and kept attacking with a strong intent to kill. However, it found the comparisons proposed by prosecutors unsuitable as a basis for the sentence. Some of those cases had put more than one person’s life at risk. The sentence also covers stalking, injuring a different person and other offenses.",
   "q": [
    "How can people who report danger to the police be kept safe?",
    "After an order is issued, is there a way to check on safety without waiting for the victim to report again?"

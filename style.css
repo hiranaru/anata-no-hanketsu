@@ -164,7 +164,7 @@ textarea{width:100%;min-height:9.5em;font:inherit;line-height:1.6;padding:12px;b
 @media (hover:hover){.row:hover .body>b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}}
 .dot{width:10px;height:10px;background:var(--ink);flex:none}.dot.real{background:var(--seal)}
 .tri{margin-top:4px;font-size:.9375rem;color:var(--sub);line-height:1.6}
-.tri>span{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px}
+.tri>span{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px}.tri .then{grid-column:2;margin-top:-8px}
 .tri b{font:900 1rem/1.5 var(--mincho)!important;color:var(--ink)}.tri .real b{color:var(--seal)}
 .cmp{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 16px}
 .cmp dt{color:var(--sub);font-size:.9375rem}.cmp dd{text-wrap:pretty}.cmp dd{font-family:var(--mincho);font-weight:600;line-height:1.6}
