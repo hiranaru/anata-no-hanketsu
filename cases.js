@@ -1,6 +1,6 @@
 /* ゲームの文。build.py が作る。手で直さない */
 window.CASE_DATA = {
- "version": "33",
+ "version": "35",
  "mode": "published",
  "base": "https://hiranaru.github.io/anata-no-hanketsu/",
  "cases": [
