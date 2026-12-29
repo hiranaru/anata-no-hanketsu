@@ -224,7 +224,38 @@ window.LIBRARY_DATA = {
    "35",
    "139"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-20342.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        6,
+        9
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "助けに入った通行人\n通りかかった被告人は、男性が女性に暴力を振るっていると思い、女性を助けようと割って入った。被告人は男性の顔を蹴り、男性は後に亡くなった。\n実際には、男性は酒に酔った女性をなだめていた。もみ合ううちに、女性が倒れたところだった。\n被告人が割って入ると、男性は両手を胸の前に上げた。男性は身を守ろうとしただけだったが、被告人は殴られると思った。\n被告人には格闘技の経験があった。男性は何も持っていなかった。\n懲役1年6か月、執行猶予3年\n一審は無罪とした。二審は、被告人の誤解を前提にしてもほかに防ぐ方法はあり、顔を蹴ったのは身を守るために必要な範囲を超えたとして有罪にした。一方で、人を助けようとしたことなどを考慮し、刑の執行を猶予した。\n助けに入った通行人\n通りかかった被告人は、男性が女性に暴力を振るっていると思い、女性を助けようと割って入った。被告人は男性の顔を蹴り、男性は頭を打って、後に亡くなった。\n実際には、男性は酒に酔った女性をなだめていた。もみ合ううちに、女性が倒れたところだった。被告人が割って入ると、男性は身を守ろうとして両手を胸の前に上げた。被告人はそれを見て殴られると思った。被告人には格闘技の経験があり、男性は何も持っていなかった。裁判では、被告人の誤解と選んだ手段が行き過ぎだったかが、分けて検討された。\n一審 無罪\n二審 懲役1年6か月、執行猶予3年\n危険だと誤解したことと行動が行き過ぎだったことを、どう分けて考えるか。\n助けが必要に見える人がいたとき、危険を広げずに、状況を確かめる方法はあるか。\n暴力・防衛\n死亡・暴力・拘束\n二審\n傷害致死\n傷害致死(危険があると思い違いをしたうえで、行き過ぎた行動をしたと認めた)\na bystander intervenes\na passerby, the defendant, thought a man was using violence against a woman and stepped in to help her. the defendant kicked the man in the face, and the man later died.\nin fact, the man had been calming the woman, who was drunk. she had just fallen during a struggle between them.\nwhen the defendant stepped in, the man raised both hands in front of his chest. he was only protecting himself, but the defendant expected to be punched.\nthe defendant had martial arts training. the man was unarmed.\n1 year and 6 months in prison, suspended for 3 years\nthe trial court acquitted the defendant. the appellate court convicted, saying that even given the defendant's mistaken belief, there were other ways to respond, and kicking the man in the face went beyond what was needed for self-defense. it suspended the sentence, considering among other points that the defendant had been trying to help.\na bystander intervenes\na passerby, the defendant, thought a man was using violence against a woman and stepped in to help her. the defendant kicked the man in the face. the man hit his head and later died.\nin fact, the man had been calming the woman, who was drunk. she had just fallen during a struggle between them. when the defendant stepped in, the man raised both hands in front of his chest to protect himself. seeing this, the defendant expected to be punched. the defendant had martial arts training, and the man was unarmed. the defendant's mistaken belief and whether the response went too far were considered separately.\ntrial court not guilty\nappellate court 1 year and 6 months in prison, suspended for 3 years\nhow would you separate mistaking the danger from going too far in response?\nwhen someone seems to need help, how can you find out what is happening without making things more dangerous?\nviolence and defense\ndeath / violence or confinement\nappellate court\ninjury resulting in death\ninjury resulting in death, through an excessive response to a danger that did not exist"
  },
  "_139": {
@@ -358,14 +389,68 @@ window.LIBRARY_DATA = {
    "94",
    "90"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6423.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "介護施設での死亡\n高齢者施設で暮らす被告人が、同じ施設の別の入居者を刃物で刺して死亡させた。\n被告人と被害者は以前から仲が悪く、被告人は不満を募らせていた。\n事件のきっかけはその日の2人のやり取りだった。前もって計画した犯行とは認められなかった。\n被告人に前科はなかった。法廷では反省と謝罪の気持ちを述べた。\n懲役10年\n被害者は生活の場で命を奪われた。裁判所はこの結果を重く見たうえで、衝動的な犯行だったことや被告人の年齢、反省していることも考慮した。\n介護施設での死亡\n高齢者施設で暮らす被告人が、同じ施設の別の入居者を刃物で刺し、死亡させた。2人は以前から仲が悪かった。\n被告人は不満を募らせていて、事件の日の会話をきっかけに相手を刺した。裁判所は、以前からの不満があったことは認めたが計画した犯行とは認めなかった。被告人に前科はなく、法廷で反省の気持ちを述べた。\n一審 懲役10年\n入居者の命を守るために、施設は日ごろ何を記録しておけばよいか。\n入居者どうしの対立が続くとき、双方が安心して暮らすために施設には何ができるか。\n医療・介護\n死亡・暴力・拘束\n一審\n殺人\n殺人\na death in a care home\nthe defendant, a resident of a care home, stabbed another resident to death.\nthe two had been on bad terms, and the defendant's resentment had been growing.\nan exchange between them that day set off the attack. the court did not find that it had been planned.\nthe defendant had no criminal record and expressed remorse and an apology in court.\n10 years in prison\nthe court gave weight to the fact that the victim was killed in the place where the victim lived. it also considered that the attack was impulsive, the defendant's age and the defendant's remorse.\na death in a care home\nthe defendant, a resident of a care home, stabbed another resident to death. the two had been on bad terms for some time.\nthe defendant's resentment had been growing, and a conversation that day set off the attack. the court accepted that the resentment was longstanding but did not find a plan to kill. the defendant had no criminal record and expressed remorse in court.\ntrial court 10 years in prison\nwhat should a care home record day to day to help protect its residents?\nhow could a care home help both residents live safely while a conflict persists?\nhealth and care\ndeath / violence or confinement\ntrial court\nmurder\nmurder"
  },
  "_130": {
   "rel": [
    "131"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7180.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "子どもの誘拐\n被告人は小学生を連れ去り、その家族に身代金を要求した。\n被告人は事業の資金と借金の返済に困っていた。\n被告人は連れ去る子どもを数日間探した。そして、小学生をだまして連れ出した。\n要求した身代金は500万円だった。子どもは約21時間、家族から引き離された。\n懲役8年\n金銭を得るために子どもと家族に大きな不安を与えたことが、重く見られた。一方で裁判所は、計画が綿密とまではいえないことや子どもが無事に救出されたこと、被告人が反省していることも考慮した。\n子どもの誘拐\n事業の資金と借金の返済に困っていた被告人が、小学生を連れ去り、その家族に身代金500万円を要求した。\n被告人は連れ去る子どもを数日間探したうえで、小学生をだまして連れ出した。子どもは約21時間、家族から引き離され、自分で帰ることができなかった。その後、子どもは無事に救出された。\n一審 懲役8年\n子どもが無事に帰った場合でも、自由を奪われていた時間をどう考えるか。\n知らない人についていかないよう教えるだけに頼らず、子どもを守るには、大人や地域は何ができるか。\n自由・安全\n子どもの被害\n一審\n身の代金拐取、拐取者身の代金要求\n身の代金拐取、拐取者身の代金要求\na child held for ransom\nthe defendant abducted a primary school child and demanded a ransom from the child's family.\nthe defendant was short of money for a business and for repaying debts.\nthe defendant spent several days looking for a child to abduct, then tricked a primary school child into coming along.\nthe ransom demanded was ¥5 million. the child was kept from family for about 21 hours.\n8 years in prison\nthe court stressed the great distress the defendant caused the child and the family in order to get money. it also considered that the plan was not elaborate, that the child was rescued unharmed and that the defendant showed remorse.\na child held for ransom\nshort of money for a business and for repaying debts, the defendant abducted a primary school child and demanded a ransom of ¥5 million from the family.\nthe defendant had spent several days looking for a child to abduct, then tricked the child into coming along. for about 21 hours the child was kept from family and could not go home. the child was later rescued unharmed.\ntrial court 8 years in prison\nhow should time spent in captivity count even when a child returns safely?\nbeyond telling children not to go with strangers, what can adults and communities do to protect them?\nliberty and safety\nharm to children\ntrial court\nkidnapping for ransom and demanding ransom after the kidnapping\nkidnapping for ransom and demanding ransom after the kidnapping"
  },
  "_88": {
@@ -607,7 +692,34 @@ window.LIBRARY_DATA = {
    "98",
    "134"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8109.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "寺院での火災\n寺で修行中だった被告人が、人が暮らしている寺の建物に火をつけた。\n被告人は寺の人間関係の中で板挟みになり、不満を募らせていた。\n被告人は自分が疑われないように前もって準備をしてから火をつけた。\n火は廊下でつながった別の建物にも燃え広がった。その後、関係者の協力で、損害の一部が弁償された。\n懲役5年6か月\n裁判所は、被告人が計画して燃えやすい建物に火をつけた危険を重く見た。一方で、損害の一部が弁償されたことや反省していること、前科がないことも考慮した。\n寺院での火災\n寺で修行中だった被告人が、人が暮らしている寺の建物に火をつけた。火は渡り廊下などでつながった別の建物にも燃え広がった。\n被告人は寺の人間関係に悩み、不満を募らせていた。自分が疑われないように、前もって準備もしていた。事件の後、関係者の協力で損害の一部が弁償された。\n一審 懲役5年6か月\n人が暮らしている建物かどうかで、放火の危険の重さはどう変わるか。\n閉じた人間関係の中で悩んでいる人が、外に相談できるようにするには何があればよいか。\n火災・危険\n火災・爆発\n一審\n現住建造物等放火\n現住建造物等放火\na fire at a residential temple\nthe defendant, a monk in training at a temple, set fire to a temple building where people lived.\ncaught between others at the temple, the defendant had been growing resentful.\nthe defendant made preparations in advance to avoid suspicion, then set the fire.\nthe fire spread to other buildings connected by corridors. later, with help from people involved, part of the loss was repaid.\n5 years and 6 months in prison\nthe court stressed the danger of a planned fire in buildings that burned easily. it also considered that part of the loss was repaid, that the defendant showed remorse and that the defendant had no criminal record.\na fire at a residential temple\nthe defendant, a monk in training at a temple, set fire to a temple building where people lived. the fire spread to other buildings connected by corridors.\nthe defendant was troubled by relationships at the temple and had grown resentful, and had prepared in advance to avoid suspicion. after the fire, people involved helped repay part of the loss.\ntrial court 5 years and 6 months in prison\nhow does the danger of arson change when people live in the building?\nwhat would allow someone struggling within a small, closed group to seek help outside it?\nfire and public danger\nfire or explosions\ntrial court\narson of an inhabited building\narson of an inhabited building"
  },
  "_16": {
@@ -821,14 +933,76 @@ window.LIBRARY_DATA = {
   "rel": [
    "106"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8241.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        4
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "行政窓口での事件\n公的な支援の相談に来た被告人が、窓口で対応した職員を刃物で刺し、死亡させた。\n職員は支援を申請したいという被告人の相談に応じていた。\n被告人は職員たちが自分を笑っていると思い込んだ。\n裁判では被告人に殺意があったかどうかが争われた。捜査のときに被告人がした説明を信用できるかが問題になった。\n懲役15年\n刺した力の強さや回数と捜査のときの被告人の説明から、殺意があったと認められた。裁判所は、仕事をしていた職員の命が奪われたことと社会への影響を重く見た。\n行政窓口での事件\n公的な支援の申請に来た被告人が、窓口で対応した職員を刃物で刺し、死亡させた。被告人は職員たちが自分を笑っていると思い込んでいた。\n裁判では被告人に殺意があったかどうかが争われた。裁判所は、捜査のときに被告人がした説明が信用できるかを調べ、刺した力の強さや回数と合わせて検討した。\n一審 懲役15年\n窓口で相談する人と対応する職員の両方の安全を、どうすれば守れるか。\n窓口の職員が一人で危険に向き合わずに済むように、職場にはどんな仕組みが必要か。\n社会・公共\n死亡・暴力・拘束\n一審\n殺人、公務執行妨害、銃刀法違反(刃物の不法携帯)\n殺人、公務執行妨害、銃刀法違反(刃物の不法携帯)\na death at a public service office\nthe defendant, who had come to ask about public assistance, stabbed to death the official handling the consultation.\nthe official was advising the defendant, who wanted to apply for assistance.\nthe defendant wrongly believed that staff members were laughing at the defendant.\nthe defendant's intent to kill was disputed. one question was whether statements the defendant had made during the investigation could be trusted.\n15 years in prison\nthe court found intent to kill from the force and number of the stabs and from the defendant's statements during the investigation. it stressed that an official was killed while working and the impact on society.\na death at a public service office\nthe defendant, who had come to apply for public assistance, stabbed to death the official handling the consultation. the defendant had wrongly believed that staff members were laughing at the defendant.\nwhether the defendant intended to kill was disputed. the court examined whether the defendant's statements during the investigation could be trusted, and considered them together with the force and number of the stabs.\ntrial court 15 years in prison\nhow can both the people who come for help and the staff who receive them be kept safe?\nwhat would keep a staff member at a public counter from having to face danger alone?\npublic life\ndeath / violence or confinement\ntrial court\nmurder, obstructing a public official in the performance of their duties, and unlawfully carrying a knife\nmurder, obstructing a public official in the performance of their duties, and unlawfully carrying a knife"
  },
  "_84": {
   "rel": [
    "110"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92096.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        12,
+        13
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "住宅などへの連続放火\n被告人は住宅などに次々と火をつけた。裁判では8件の放火や放火未遂が審理された。\n被告人は悩みを抱えていて、火を見ると一時的に気が紛れた。裁判所は、これが放火を繰り返すきっかけになったとした。\n8件のうち1件では住宅1軒が全焼した。\n事件のとき、被告人は善悪を判断したり行動を抑えたりする力が大きく低下していた。裁判所はこれを心神耗弱と認めた。\n懲役7年\n他人の家を次々と危険にさらした責任を、裁判所は重く見た。一方で、心神耗弱を認めて刑を軽くし、被告人が事件の後に社会的な制裁を受けたことも考慮した。\n住宅などへの連続放火\n被告人は住宅などに次々と火をつけた。裁判では8件の放火や放火未遂が審理された。そのうち1件では住宅1軒が全焼した。\n被告人は悩みを抱えていて、火を見ると一時的に気が紛れたため、放火を繰り返したとされた。裁判所は、事件のときの被告人が、善悪を判断したり行動を抑えたりする力の大きく低下した「心神耗弱」の状態だったと認めた。\n一審 懲役7年\n放火を繰り返したことと行動を抑える力が低下していたことを、合わせてどう評価するか。\n同じ人がまた放火するのを防ぐために、刑のほかにどんな支援が必要か。\n火災・危険\n火災・爆発\n一審\n現住建造物等放火など\n現住建造物等放火3件、同未遂3件、非現住建造物等放火未遂1件、建造物等以外放火1件\na series of residential fires\nthe defendant set one fire after another at homes and other places. the trial covered eight cases of arson and attempted arson.\nthe defendant was troubled, and watching a fire brought brief relief. the court said this led to the repeated fires.\nin one of the eight cases, a home burned to the ground.\nat the time, the defendant's ability to judge right from wrong or control actions was greatly reduced. the court recognized this as diminished capacity.\n7 years in prison\nthe court stressed the responsibility for putting one home after another in danger. it reduced the sentence because of diminished capacity, and also considered the social consequences the defendant had already faced.\na series of residential fires\nthe defendant set one fire after another at homes and other places. the trial covered eight cases of arson and attempted arson. in one of them, a home burned to the ground.\nthe defendant was troubled, and because watching a fire brought brief relief, set fires again and again, according to the court. it found that the defendant was in a state of diminished capacity at the time: the ability to judge right from wrong or control actions was greatly reduced.\ntrial court 7 years in prison\nhow would you weigh the repeated fires together with the defendant's reduced self-control?\nbesides punishment, what support could keep the same person from setting fires again?\nfire and public danger\nfire or explosions\ntrial court\narson of inhabited buildings and other charges\narson of inhabited buildings (3 counts), attempted arson of inhabited buildings (3 counts), attempted arson of an uninhabited building, and setting fire to other property"
  },
  "_66": {
@@ -997,7 +1171,34 @@ window.LIBRARY_DATA = {
    "41",
    "139"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-3795.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        5
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "もみ合いと反撃\n上司だった被告人がもみ合いになった部下に暴行を加え、部下が亡くなった。\n裁判所は、もみ合いの中で部下が被告人の顔や胸などを殴ったと認めた。\n被告人は部下を殴り返し、膝で蹴るなどした。\n一審は、被告人に身を守る気持ちがあったとは認めなかった。二審は、最初に殴られてからの反撃をひと続きの行動として検討した。\n懲役2年6か月\n二審は、被告人には相手を攻撃する気持ちと身を守る気持ちの両方があったと認めた。ただし、反撃は身を守るのに必要な程度を超えていたとして正当防衛ではなく過剰防衛だと判断した。一審の判決を取り消し、刑を言い渡し直した。\nもみ合いと過剰防衛\n上司だった被告人がもみ合いになった部下に暴行を加え、部下が亡くなった。裁判所は、もみ合いの中で部下に殴られた被告人が殴り返したり、膝で蹴ったりしたと認めた。\n一審は、被告人に身を守る気持ちがあったとは認めなかった。二審は、反撃の最後の部分だけを見るのではなく、最初に殴られた時点からの行動をひと続きのものとして調べた。どこから見るかで、身を守るための行動だったかどうかの判断が変わった。\n一審 有罪(身を守る気持ちがあったとは認めなかった)\n二審 一審の判決を取り消し、過剰防衛を認めて懲役2年6か月\n上司と部下という立場は、責任の重さに関係するか。\n上司と部下の間でもめ事が起きたとき、力を使う前に止めるために職場は何ができるか。\n社会・公共\n死亡・暴力\n二審\n傷害致死\n傷害致死(行き過ぎた防衛=過剰防衛と認めた)\nan altercation at work\nthe defendant used violence against a subordinate at work during a scuffle, and the subordinate died.\nthe court found that, during the scuffle, the subordinate hit the defendant in the face, chest and elsewhere.\nthe defendant hit back and struck the subordinate with a knee, among other acts.\nthe trial court did not accept that the defendant was acting in self-protection. the appellate court examined everything the defendant did after first being hit as one continuous response.\n2 years and 6 months in prison\nthe appellate court accepted that the defendant meant both to attack and to act in self-protection. but it found that the response went beyond what was needed for protection, so it was excessive self-defense, not lawful self-defense. it set aside the trial judgment and imposed a new sentence.\na struggle at work and excessive self-defense\nthe defendant used violence against a subordinate at work during a scuffle, and the subordinate died. the court found that, after being hit by the subordinate, the defendant hit back and struck the subordinate with a knee, among other acts.\nthe trial court did not accept that the defendant was acting in self-protection. the appellate court did not look only at the last part of the response. it examined the whole sequence from the first blow. where the court began looking changed its view of whether this was self-protection.\ntrial court guilty (no intent of self-protection found)\nappellate court trial judgment set aside; 2 years and 6 months in prison, with excessive self-defense found\ndoes being the superior of the person who died affect how responsible the defendant is?\nwhat does a workplace need in order to stop a dispute between a superior and a subordinate before force is used?\npublic life\ndeath / violence\nappellate court\ninjury resulting in death\ninjury resulting in death, committed in excessive self-defense"
  },
  "_89": {
@@ -1006,7 +1207,38 @@ window.LIBRARY_DATA = {
    "16",
    "63"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8409.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "家族と飲酒運転の制止\n父親が自分の父親(亡くなった息子の祖父)と一緒に、成人した息子を殺害した。ここで考えるのは父親の刑だ。\n裁判所は、息子が酒を飲むと家で暴れることがあったと認めた。\n事件の直前、家族は酒を飲んだ息子が車を運転しようとするのを止めようとしていた。\n裁判所は、父親と祖父が協力して息子を殺害したと認めた。\n懲役6年\n裁判所は、息子が暴れる家で家族が苦労していたことや飲酒運転を止めようとしていたことを考慮した。それでも、殺意をもって息子の命を奪った父親の責任は重いと判断した。\n家族と飲酒運転の制止\n父親が自分の父親(亡くなった息子の祖父)と一緒に、成人した息子を殺害した。裁判所は、息子が酒を飲むと家で暴れることがあったと認めた。\n事件の直前、家族は酒を飲んだ息子が車を運転しようとするのを止めようとしていた。裁判所は、父親と祖父が協力して息子を殺害したと認めた。この裁判で刑を言い渡されたのは父親だった。飲酒運転を止めようとしたこととその後に命を奪ったことを、それぞれどう評価するかが問題になった。\n一審 懲役6年\n家庭の事情を理解するために、家族の私生活をどこまで知る必要があるか。\n家族の飲酒運転を止めようとして暴力を受けそうなとき、どこに助けを求められるか。\n家庭・養育\n死亡・暴力・拘束\n一審\n殺人\n殺人(家族の一人と共同で行ったと認定)\na family tries to stop drunk driving\na man killed his adult son together with his own father, the son's grandfather. the sentence to consider here is the man's, as the son's father.\nthe court found that when the son drank, he sometimes became violent at home.\njust before the killing, the family had been trying to stop the son from driving after drinking.\nthe court found that the father and the grandfather acted together to kill the son.\n6 years in prison\nthe court took into account the family's hardship living with the son's violence and their attempt to stop him from driving drunk. even so, it found the father's responsibility heavy because he had intentionally taken his son's life.\na family tries to stop drunk driving\na man killed his adult son together with his own father, the son's grandfather. the court found that when the son drank, he sometimes became violent at home.\njust before the killing, the family had been trying to stop the son from driving after drinking. the court found that the father and the grandfather acted together to kill him. the person sentenced in this trial was the father. the court had to weigh the attempt to stop drunk driving and the killing that followed.\ntrial court 6 years in prison\nhow much does one need to know about a family's private life to understand its circumstances?\nwhere can a family turn when trying to stop a relative from driving drunk may lead to violence?\nfamily and care\ndeath / violence or confinement\ntrial court\nmurder\nmurder, committed jointly with another family member"
  },
  "_91": {
@@ -1014,7 +1246,38 @@ window.LIBRARY_DATA = {
    "67",
    "126"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-32850.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        5
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "以前の仕事仲間との事件\n被告人は以前働いていた店に行き、そこで働く元同僚を殺害した。\n被告人は以前、この元同僚に交際を断られ、一方的に恨みを募らせていた。\n被告人は刃物を隠し持って店に行き、客がいなくなるのを待った。\n被害者は交際を断った後も、被告人が同僚だった間は普通に接していた。\n懲役16年\n裁判所は、事件の動機について、被害者に責められる点はないとした。刃物を用意し、客がいなくなるのを待っていたことも重く見た。一方で、前科がないことなどを考慮し、刃物を持ち歩いた罪と合わせて刑を決めた。\n以前の仕事仲間との事件\n被告人は以前働いていた店に行き、そこで働く元同僚を殺害した。被告人は以前、この元同僚に交際を断られ、一方的に恨みを募らせていた。\n被告人は刃物を隠し持って店に行き、客がいなくなるのを待っていた。被害者は交際を断った後も、同僚として普通に接していた。裁判所は、動機と、事件の前の被告人の行動を検討した。\n一審 懲役16年\n一方的に恨みを募らせたことと刃物を用意して待っていたことを、刑を決めるときにどう考えるか。\n辞めた人が元同僚に会いに来たとき、職場はどう対応すればよいか。\n暴力・防衛\n死亡・暴力・拘束\n一審\n殺人など\n殺人、銃刀法違反(刃物の不法携帯)\na former coworker returns\nthe defendant went to a shop where the defendant used to work and killed a former coworker who was working there.\nthe former coworker had earlier turned down a relationship, and the defendant had built up a one-sided grudge.\nthe defendant went to the shop with a hidden knife and waited until there were no customers.\nafter turning down the relationship, the victim had gone on treating the defendant normally as a coworker.\n16 years in prison\nthe court said the victim was in no way to blame for the motive. it stressed that the defendant had brought a knife and waited for the customers to leave. it also considered that the defendant had no criminal record, and set one sentence covering the killing and the carrying of the knife.\na former coworker returns\nthe defendant went to a shop where the defendant used to work and killed a former coworker who was working there. the former coworker had earlier turned down a relationship, and the defendant had built up a one-sided grudge.\nthe defendant went to the shop with a hidden knife and waited until there were no customers. after turning down the relationship, the victim had gone on treating the defendant normally as a coworker. the court examined the motive and what the defendant did before the killing.\ntrial court 16 years in prison\nhow should a one-sided grudge, and bringing a knife and waiting, be weighed in deciding the sentence?\nhow should a workplace respond when someone who has left comes to see a former coworker?\nviolence and defense\ndeath / violence or confinement\ntrial court\nmurder and a related charge\nmurder and unlawfully carrying a knife"
  },
  "_87": {
@@ -1140,7 +1403,38 @@ window.LIBRARY_DATA = {
   "rel": [
    "137"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-36276.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        5
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "食品の表示と取引\n食肉会社の経営者だった被告人が、牛肉に別の肉を混ぜたひき肉を、牛肉だけのひき肉だと偽って取引先に売った。\n被告人は会社の利益を増やすために、偽ったひき肉を大量に作らせて売った。\n取引先が予告なしに検査に来たとき、被告人は従業員に、別の肉を混ぜていることを隠すよう指示した。\n被告人が取引先からだまし取った金額は、3900万円を超えた。\n懲役4年\n重く見られたのは、取引先が受けたお金の被害だった。裁判所はさらに、食品の表示を信じて買う消費者に不安を広げたことも重視した。\n食品の表示と取引\n食肉会社の経営者だった被告人が、牛肉に別の肉を混ぜたひき肉を牛肉だけのひき肉だと偽って取引先に売り、3900万円を超えるお金を得た。\n被告人は会社の利益を増やそうとしていた。取引先が予告なしに検査に来たときは、従業員に、別の肉を混ぜていることを隠すよう指示した。ひき肉は買った側が見ても何の肉か確かめにくい。裁判では食品の表示を信じる消費者への影響も考慮された。\n一審 懲役4年\n表示を偽ったことの被害は、だまし取った金額のほかにどう考えればよいか。\n働いている人が会社の不正に気づいたとき、どうすれば安心して知らせられるか。\n財産・取引\n財産・取引\n一審\n不正競争防止法違反、詐欺\n不正競争防止法違反、詐欺\nfood labels and trust\nthe defendant, who ran a meat company, sold buyers ground beef mixed with other meat while claiming it was pure beef.\nto increase the company's profits, the defendant had large amounts of the falsely labeled meat made and sold.\nwhen buyers came for unannounced inspections, the defendant told employees to hide the fact that other meat was mixed in.\nthe defendant obtained more than ¥39 million from the buyers by deception.\n4 years in prison\nthe court stressed the buyers' financial losses. it also gave weight to the worry spread among consumers, who rely on food labels when they buy.\nfood labels and trust\nthe defendant, who ran a meat company, sold buyers ground beef mixed with other meat while claiming it was pure beef, and obtained more than ¥39 million.\nthe defendant wanted to increase the company's profits. when buyers came for unannounced inspections, the defendant told employees to hide the fact that other meat was mixed in. it is hard for a buyer to tell by looking what is in ground meat. the court also considered the effect on consumers who trust food labels.\ntrial court 4 years in prison\nbesides the money obtained, how should the harm from false labeling be measured?\nwhat would let workers who notice wrongdoing at their company report it safely?\nproperty and commerce\nproperty and commerce\ntrial court\nunfair competition (false labeling), and fraud\nunfair competition (false labeling), and fraud"
  },
  "_13": {
@@ -1224,7 +1518,56 @@ window.LIBRARY_DATA = {
    "21",
    "93"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-38222.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "審級ごとの経過",
+      "Procedural history",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        3
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ],
+       [
+        6,
+        8
+       ],
+       [
+        30,
+        31
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "元の勤務先での暴行と、裁判のやり直し\n被告人は以前働いていた会社を訪れ、経営者を殴って死亡させた。\n裁判では、事件のとき、被告人が善悪を判断したり行動を抑えたりできる状態だったかが争われた。\n一審と二審の結論が分かれた後、最高裁は二審の判決を取り消し、審理をやり直すよう命じた。\n被告人は事件の翌日に自首し、何をしたかを説明した。\n懲役2年6か月\nやり直しの二審は、事件のときの被告人の判断したり行動を抑えたりする力は、大きく低下していたが失われてはいなかったと判断した。経営者が亡くなった結果と、自首したことなどを考慮して刑を決めた。\n元の勤務先での暴行と、裁判のやり直し\n被告人は以前働いていた会社を訪れ、経営者を殴って死亡させた。翌日に自首し、何をしたかを説明した。\n争われたのは、事件のときの被告人が、善悪を判断したり行動を抑えたりする力を失っていたのか大きく低下していただけなのかだった。力を失っていたと認められれば、罪には問われない。最高裁が二審の判決を取り消したため、二審で審理がやり直された。\n一審 無罪\n1回目の二審 懲役3年\n最高裁 二審のやり直しを命じた\nやり直しの二審 懲役2年6か月\n最高裁の判断を受けて、やり直しの二審は何を調べ直す必要があったか。\n働いていた人が会社とのもめ事を抱えたまま辞めたとき、どこで話し合えればよかったか。\n暴力・防衛\n死亡・暴力・拘束\nやり直しの二審\n差戻し後の二審\n傷害致死\n傷害致死(一審は無罪。やり直しの二審が有罪と認めた)\na new hearing on criminal capacity\nthe defendant visited a former workplace and hit its owner, causing the owner's death.\nit was disputed whether, at the time, the defendant was able to judge right from wrong and control actions.\nafter the trial and appellate courts reached different conclusions, the supreme court set aside the appellate judgment and ordered a new hearing.\nthe day after the incident the defendant turned themselves in and explained what had happened.\n2 years and 6 months in prison\nat the new hearing, the appellate court found that the defendant's ability to judge and control actions was greatly reduced at the time but not lost. it decided the sentence in light of the owner's death and the fact that the defendant had turned themselves in, among other things.\na new hearing on criminal capacity\nthe defendant visited a former workplace and hit its owner, causing the owner's death. the next day the defendant turned themselves in and explained what had happened.\nthe dispute was whether, at the time, the defendant had lost the ability to judge right from wrong and control actions, or whether that ability was only greatly reduced. a person found to have lost it is not punished. the supreme court set aside the appellate judgment, and the appellate court heard the case again.\ntrial court not guilty\nfirst appeal 3 years in prison\nsupreme court a new appellate hearing was ordered\nappeal after remand 2 years and 6 months in prison\nafter the supreme court's decision, what did the appellate court need to examine again?\nwhen someone leaves a job with a dispute unresolved, where could it be talked through?\nviolence and defense\ndeath / violence or confinement\nappeal after remand\ninjury resulting in death\ninjury resulting in death. the trial court acquitted the defendant. after the case was sent back, the appellate court found the defendant guilty."
  },
  "_76": {
@@ -1271,7 +1614,38 @@ window.LIBRARY_DATA = {
    "20",
    "27"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-35761.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        18,
+        21
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "夜間の路上での被害\n夜の路上で、2人が別々に刃物で襲われた。検察は、どちらも被告人の犯行だとして起訴した。\n2つの事件は約3週間の間に起きた。襲われた2人は被告人と関わりのない人だった。\n被告人は、自分は犯人ではないと主張した。裁判所はこれを認めず、自分のいら立ちを晴らすために2人を狙ったと判断した。\n2人ともけがをした。どちらも、命を落とすおそれのある襲われ方だった。\n懲役18年\n裁判所は、どちらも被告人が襲ったと認めた。1件目は被告人の車に残っていた血のdna型など、2件目は手口が似ていることや現場近くの自転車の指紋などが根拠だった。自分の不満を関係のない人にぶつけ、命を落とすおそれのある攻撃を繰り返したことを重く見た。\n夜間の路上での被害\n約3週間の間に、夜の路上で2人が別々に刃物で襲われた。検察は、どちらも被告人の犯行だとして起訴した。襲われた2人は被告人と関わりのない人だった。\n被告人は、自分は犯人ではないと主張した。裁判所は、車に残っていた血のdna型や現場近くの自転車の指紋、捜査のときの自白などを調べた。そのうえで、2件とも被告人が襲ったと認めた。被告人は自分のいら立ちを晴らすために2人を狙ったとされた。2人ともけがをし、命を落とすおそれがあった。\n一審 懲役18年\n襲われた人の行動を責めずに、危険を周りに知らせるにはどうすればよいか。\n暴力につながりそうな様子に気づいたとき、狙われるかもしれない人を守るためにだれに知らせればよいか。\n自由・安全\n暴力・拘束\n一審\n殺人未遂\n殺人未遂(2件)\ntwo attacks at night\ntwo people were attacked with a blade in separate incidents on the street at night. prosecutors charged the defendant in both cases.\nthe two attacks took place within about three weeks. the people attacked had no connection with the defendant.\nthe defendant denied being the attacker. the court rejected this and found that the defendant had targeted them to vent personal frustration.\nboth were injured. each attack could have killed the victim.\n18 years in prison\nthe court found that the defendant carried out both attacks. for the first, it relied on evidence including the dna type of blood in the defendant's car; for the second, on the similar method and fingerprints on a bicycle found nearby, among other things. it stressed that the defendant had taken personal frustration out on strangers and repeated attacks that could have been fatal.\ntwo attacks at night\nwithin about three weeks, two people were attacked with a blade in separate incidents on the street at night. prosecutors charged the defendant in both cases. neither victim had any connection with the defendant.\nthe defendant denied being the attacker. the court examined the dna type of blood in the defendant's car, fingerprints on a bicycle found near one scene and a confession made during the investigation, among other evidence, and found that the defendant had carried out both attacks to vent personal frustration. both victims were injured, and either could have died.\ntrial court 18 years in prison\nhow can people be warned of the danger without blaming those who were attacked?\nwhen someone notices signs that may lead to violence, whom should they tell to protect the people who may be targeted?\nliberty and safety\nviolence or confinement\ntrial court\nattempted murder\ntwo counts of attempted murder"
  },
  "_02": {
@@ -1389,7 +1763,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "112"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7365.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        4
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "近隣の騒音と生活への影響\n被告人は隣の家に向けて大きな音を繰り返し流し、その家の住人の体調を悪くさせた。\n被告人が流したのはラジオや目覚まし時計の音だった。\n裁判所は、音を流した期間や時間帯、音の大きさを調べた。\n住人には長く続く頭痛や眠れないなどの症状が出た。\n懲役1年\n音で住人の健康を損なわせたことは傷害罪に当たると認められた。裁判所は、被告人が自分は正しいと言い続けていたことも考えて刑務所に入る刑にした。\n近隣の騒音と生活への影響\n被告人は隣の家に向けて、ラジオや目覚まし時計の音を大きな音で繰り返し流した。その家の住人には長く続く頭痛や眠れないなどの症状が出た。\n被告人は、住人の体には直接触れていなかった。裁判ではそれでも「けがをさせた」といえるかが問題になった。裁判所は、どれくらいの音がどの時間帯にどれだけ続いたかを調べた。\n一審 懲役1年\n少しずつ積み重なる被害を、裁判ではどう証明できるか。\n被害を受けた人だけに記録を任せずに、繰り返される音をどう確かめればよいか。\n自由・安全\n嫌がらせ・健康被害\n一審\n傷害\n傷害\nnoise and a neighbor's health\nthe defendant repeatedly played loud sounds toward the house next door and damaged the health of a person living there.\nthe sounds came from a radio, alarm clocks and other devices.\nthe court examined how long the sounds went on, at what times of day and how loud they were.\nthe neighbor developed persistent headaches, trouble sleeping and other symptoms.\n1 year in prison\nthe court found that damaging the neighbor's health with noise amounted to the crime of causing injury. it also considered that the defendant kept insisting on being in the right, and imposed time in prison.\nnoise and a neighbor's health\nthe defendant repeatedly played a radio, alarm clocks and other sounds loudly toward the house next door. a person living there developed persistent headaches, trouble sleeping and other symptoms.\nthe defendant had never physically touched the neighbor. the question was whether this could still count as causing injury. the court examined how loud the sounds were, at what times of day they were played and how long they went on.\ntrial court 1 year in prison\nhow can harm that builds up little by little be proven in court?\nwhat would it take to document repeated noise without leaving all the record-keeping to the person affected?\nliberty and safety\nharassment / health effects\ntrial court\ncausing injury\ncausing injury"
  },
  "_11": {
@@ -1432,7 +1833,34 @@ window.LIBRARY_DATA = {
    "36",
    "21"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-80098.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "親族間の暴力\n被告人は親族を刃物で刺し、大けがをさせた。\n被告人はこの親族への憎しみを募らせていた。\n弁護側は、刺したのは1回だけだったことなどから、強い殺意はなかったと主張した。\n裁判所は、刺した場所や力の強さも調べた。\n懲役8年\n裁判所は、身を守る構えをしていなかった相手を強い力で刺したことから、強い殺意があったと認めた。被告人の前科や似た事件の刑も調べたうえで、検察が求めた懲役10年は少し重いとした。\n親族間の暴力\n被告人は親族を刃物で刺し、大けがをさせた。殺人未遂の罪で起訴された。被告人はこの親族への憎しみを募らせていた。\n弁護側は、刺したのは1回だけだったことなどから、強い殺意はなかったと主張した。裁判所は、刺した回数だけでなく、身を守る構えをしていなかった相手の体のどこをどれだけの力で刺したかを調べた。\n一審 懲役8年\n事件に関わった人たちの説明が違うとき、何と比べて確かめるか。\n家族や親族への憎しみが強くなったとき、だれに話せば、事件になる前に離れられるか。\n暴力・防衛\n暴力・拘束\n一審\n殺人未遂\n殺人未遂\nan attack on a relative\nthe defendant stabbed a relative with a knife and seriously injured them.\nthe defendant had been building up hatred toward this relative.\nthe defense said that, since there was only one stab, among other points, the defendant had no strong intent to kill.\nthe court also examined where the stab landed and how much force was used.\n8 years in prison\nthe court found a strong intent to kill because the defendant had used great force against someone who was not on guard. after looking at the defendant's criminal record and sentences in similar cases, it said the 10 years requested by prosecutors was a little too heavy.\nan attack on a relative\nthe defendant stabbed a relative with a knife and seriously injured them, and was charged with attempted murder. the defendant had been building up hatred toward this relative.\nthe defense said that, since there was only one stab, among other points, the defendant had no strong intent to kill. the court looked not only at the number of stabs but also at which part of the body was stabbed, and how hard, when the relative was not on guard.\ntrial court 8 years in prison\nwhen the people involved give different accounts, what can they be checked against?\nwhen hatred toward a relative grows, whom could a person talk to, so as to step away before it leads to violence?\nviolence and defense\nviolence or confinement\ntrial court\nattempted murder\nattempted murder"
  },
  "_95": {
@@ -1441,7 +1869,34 @@ window.LIBRARY_DATA = {
    "61",
    "68"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7933.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "訪問時の強盗\n被告人は訪問販売で訪ねた家で購入を断られた後、その家に入った。住人にけがをさせて、現金などを奪った。\n被告人は販売の収入が減っていた。\n被告人は住人に暴力を振るい、現金5万5000円などを奪った。\n住人が逃げようとすると、被告人は通報されるのを防ごうとして、さらに暴力を振るった。\n懲役8年\n検察は、住人を殺そうとした強盗殺人未遂の罪で起訴していた。裁判所は、お金や物を奪うつもりだったことは認めたが、殺すつもりだったことは証明が足りないとした。認められたのは住居侵入と強盗致傷の罪だった。逃げようとした住人にさらに暴力を振るったことを重く見た。\n訪問時の強盗\n被告人は訪問販売で訪ねた家で購入を断られた後、その家に入った。住人に暴力を振るってけがをさせ、現金5万5000円などを奪った。\n住人が逃げようとすると、被告人は通報されるのを防ごうとして、さらに暴力を振るった。検察は、住人を殺そうとしたとして強盗殺人未遂の罪で起訴した。裁判では、奪うつもりだったかと殺すつもりだったかが別々に検討された。\n一審 住居侵入と強盗致傷の罪で懲役8年(起訴された強盗殺人未遂の罪は認めなかった)\n奪われた物の金額のほかに、自分の家で襲われた人が受けた被害をどう考えるか。\n一人でいる人が訪ねてきた人を安全に断れるようにするにはどんな手助けがあるとよいか。\n財産・取引\n暴力・拘束\n一審\n住居侵入、強盗殺人未遂\n住居侵入、強盗致傷\na sales visit and a robbery\nthe defendant called at a home to sell goods, was turned down, and then went inside. the defendant injured the resident and took cash and other items.\nthe defendant's income from sales had fallen.\nthe defendant used violence against the resident and took ¥55,000 in cash and other items.\nwhen the resident tried to escape, the defendant used more violence to keep the resident from calling for help.\n8 years in prison\nprosecutors had charged attempted murder in the course of robbery. the court found that the defendant meant to take money and goods, but said there was not enough proof of an intent to kill. it convicted the defendant of breaking into a home and robbery causing injury. it stressed the further violence against the resident who tried to escape.\na sales visit and a robbery\nthe defendant called at a home to sell goods, was turned down, and then went inside. the defendant used violence against the resident, causing injury, and took ¥55,000 in cash and other items.\nwhen the resident tried to escape, the defendant used more violence to keep the resident from calling for help. prosecutors said the defendant had tried to kill the resident and charged attempted murder in the course of robbery. the court examined separately whether the defendant meant to rob and whether the defendant meant to kill.\ntrial court 8 years in prison for breaking into a home and robbery causing injury (attempted murder in a robbery, as charged, was not found)\nbeyond the value of what was taken, how should we think about the harm to a person attacked in their own home?\nwhat would help someone who is alone turn away a visitor safely?\nproperty and commerce\nviolence or confinement\ntrial court\nbreaking into a home, and attempted murder in a robbery\nbreaking into a home, and robbery causing injury"
  },
  "_20": {
@@ -1449,7 +1904,38 @@ window.LIBRARY_DATA = {
    "92",
    "27"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6074.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        9,
+        10
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "近隣の対立と路上での事件\n被告人は自宅の隣で工場を営む人を、路上で襲って殺害した。\n隣の工場から騒音が出るなどの問題があり、被告人は不満を持っていた。\n被告人は人通りのある道路で被害者を襲った。逃げる被害者を追いかけてさらに攻撃した。\n事件のとき、被告人は善悪を判断したり行動を抑えたりする力が大きく低下していた。裁判所はこれを心神耗弱と認めた。\n懲役8年\n人通りのある道路で攻撃を続けた危険と、人の命を奪った責任が重く見られた。一方で裁判所は、心神耗弱を理由に刑を軽くした。\n近隣の対立と路上での事件\n被告人は自宅の隣で工場を営む人を、路上で襲って殺害した。以前から、隣の工場から騒音が出るなどの問題があった。\n被告人は人通りのある道路で被害者を襲い、逃げる被害者を追いかけてさらに攻撃した。裁判所は、事件のときの被告人が、善悪を判断したり行動を抑えたりする力の大きく低下した「心神耗弱」の状態だったと認めた。\n一審 懲役8年\n隣どうしの長い対立があったことを、刑を決めるときにどう考えるか。\n長く続く騒音の問題を、当事者が直接会わずに解決するにはどんな方法があるか。\n暴力・防衛\n死亡・暴力\n一審\n殺人、銃刀法違反(刃物の不法携帯)\n殺人、銃刀法違反(刃物の不法携帯)\na dispute between neighbors\nthe defendant attacked a person in the street and killed them. the person ran a workshop next to the defendant's home.\nthere had been problems such as noise from the workshop, and the defendant was unhappy about them.\nthe defendant attacked the victim on a road where other people were passing by. when the victim fled, the defendant gave chase and attacked again.\nat the time, the defendant's ability to judge right from wrong or control actions was greatly reduced. the court recognized this as diminished capacity.\n8 years in prison\nthe court stressed the danger of continuing the attack on a road with passersby and the responsibility for taking a life. it reduced the sentence because of diminished capacity.\na dispute between neighbors\nthe defendant attacked and killed, in the street, a person who ran a workshop next to the defendant's home. there had long been problems such as noise from the workshop.\nthe defendant attacked the victim on a road where other people were passing by, chased the victim, who was trying to flee, and attacked again. the court found that the defendant was in a state of diminished capacity at the time: the ability to judge right from wrong or control actions was greatly reduced.\ntrial court 8 years in prison\nhow should a long conflict between neighbors be weighed when deciding the sentence?\nwhat ways are there to settle a long-running noise problem without the neighbors having to meet?\nviolence and defense\ndeath / violence\ntrial court\nmurder and unlawfully carrying knives\nmurder and unlawfully carrying knives"
  },
  "_113": {
@@ -1528,7 +2014,42 @@ window.LIBRARY_DATA = {
    "128",
    "140"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6313.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        10,
+        11
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "投資をめぐる勧誘\n被告人は燃料を扱う新しい会社を作ると説明して出資を募り、47人から合わせて8900万円を集めた。その後、詐欺の罪で起訴された。\n被告人は、集めたお金は新しい会社を作るために使うと説明していた。\n出資を募っていたとき、扱うはずの燃料の一つは完成していなかった。近いうちに完成する見込みもなかったと、裁判所は認めた。\n被告人は会社の設立を延ばしながら、別の地域でも出資を募り続けた。\n懲役4年\n裁判所は、被告人の説明は事業の実際の状態と違っていて、設立を延ばしながら募集を広げていたとして詐欺の罪を認めた。被害の大きさと、前科がないことなどを考慮した。\n投資をめぐる勧誘\n被告人は燃料を扱う新しい会社を作ると説明して出資を募り、47人から合わせて8900万円を集めた。\n扱うはずの燃料の一つは完成しておらず、近いうちに完成する見込みもなかった。被告人は会社の設立を延ばしながら、別の地域でも出資を募り続けた。会社が実際にはできなかったというだけでは、詐欺とはいえない。裁判では、お金を集めたときに被告人が何を分かっていたかが調べられた。\n一審 懲役4年\n事業がうまくいかなかっただけなのか、最初からだますつもりだったのかをどう見分けるか。\n出資を誘われた人は、お金を渡す前に何を確かめればうその説明に気づけるか。\n財産・取引\n財産・取引\n一審\n詐欺\n詐欺\na proposed investment\nthe defendant raised ¥89 million from 47 people by saying a new company would be set up to deal in fuel. the defendant was later charged with fraud.\nthe defendant said the money would be used to set up the new company.\nwhen the money was being raised, one of the fuels to be sold had not been completed. the court found that there was no prospect of completing it soon.\nwhile putting off the company's launch, the defendant went on raising money in other regions.\n4 years in prison\nthe court found fraud because what the defendant had said did not match the real state of the business, and because the defendant kept widening the search for investors while putting off the launch. it considered the size of the losses and the fact that the defendant had no criminal record, among other points.\na proposed investment\nthe defendant raised ¥89 million from 47 people by saying a new company would be set up to deal in fuel.\none of the fuels to be sold had not been completed, and there was no prospect of completing it soon. while putting off the company's launch, the defendant went on raising money in other regions. the fact that a company never came into being is not enough to prove fraud. the court examined what the defendant knew when the money was being raised.\ntrial court 4 years in prison\nhow can a business that simply failed be told apart from one meant to deceive from the start?\nwhat can a person invited to invest check before handing over money, to spot a false explanation?\nproperty and commerce\nproperty and commerce\ntrial court\nfraud\nfraud"
  },
  "_75": {
@@ -1761,7 +2282,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "122"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6659.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "公務員が受け取ったお金\n税務署長だった被告人が、税務調査の対象だった会社の関係者から、現金50万円を受け取った。\n被告人は税務署長として、税務調査に関わる権限を持っていた。\n会社の側は税務調査で有利に扱ってもらったお礼と、これからも有利に扱ってほしいという期待を込めて、お金を渡した。\n被告人のほうからお金を求めたわけではなかった。\n懲役10か月、追徴50万円\n被告人はお金の意味を分かって受け取ったとして、収賄の罪が認められた。裁判所は、税金の仕事を公平に行うべき立場だったことを重く見た。\n公務員が受け取ったお金\n税務署長だった被告人が、税務調査の対象だった会社の関係者から、現金50万円を受け取った。\n会社の側は税務調査で有利に扱ってもらったお礼と、これからも有利に扱ってほしいという期待を込めて、お金を渡した。被告人のほうから求めたわけではなかった。裁判では、受け取ったお金が税務署長としての仕事と結び付いているかが検討された。\n一審 懲役10か月、追徴50万円\n受け取ったお金と仕事の結び付きは、どんなことから分かるか。\n公務員が仕事の相手からお金を差し出されたとき、どうすれば断りやすくなるか。\n社会・公共\n社会・公共\n一審\n収賄\n収賄\na payment to a public official\nthe defendant, who headed a tax office, received ¥500,000 in cash from a person connected with a company under tax audit.\nas head of the tax office, the defendant had authority over tax audits.\nthe company's side gave the money to thank the defendant for favorable treatment in an audit and in the hope of more in the future.\nthe defendant had not asked for the money.\n10 months in prison and a recovery order of ¥500,000\nthe court found that the defendant accepted the money knowing what it was for, and convicted the defendant of taking a bribe. it stressed that the defendant's position required fair handling of taxes.\na payment to a public official\nthe defendant, who headed a tax office, received ¥500,000 in cash from a person connected with a company under tax audit.\nthe company's side gave the money to thank the defendant for favorable treatment in an audit and in the hope of more in the future. the defendant had not asked for it. the court examined whether the money was tied to the defendant's work as head of the tax office.\ntrial court 10 months in prison and a recovery order of ¥500,000\nwhat shows that a payment was tied to someone's official work?\nwhat would make it easier for a public official to refuse money offered by someone they deal with at work?\npublic life\npublic life\ntrial court\naccepting a bribe\naccepting a bribe"
  },
  "_108": {
@@ -1770,7 +2318,34 @@ window.LIBRARY_DATA = {
    "109",
    "127"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8373.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        2,
+        5
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "爆発物による危険\n被告人は3か所に爆発物を置き、そのうち2か所で爆発が起きた。\n被告人は以前、爆薬を使って岩などを壊す仕事をしていた。\n爆発で、設備などが壊れた。\n被告人はその後、さらに爆発が起きると警察に予告し、お金を要求した。\n懲役10年\n重く見られたのは、爆発で周りの人を危険にさらしたことだった。裁判所は、壊した物の弁償がされていないことなども考慮した。\n爆発物による危険\n被告人は3か所に爆発物を置き、そのうち2か所で爆発が起きて、設備などが壊れた。被告人は以前、爆薬を使って岩などを壊す仕事をしていた。\n被告人はその後、さらに爆発が起きると警察に予告し、お金を要求した。裁判では、実際に壊れた物の被害だけでなく、周りの人がどれほど危険だったかも検討された。\n一審 懲役10年\n実際の被害よりも大きな被害が出たかもしれないことを、刑でどう考えるか。\nいくつもの場所に危険があるとき、住民にいつどこまで伝えるべきか。\n火災・危険\n火災・爆発\n一審\n爆発物取締罰則違反(製造・使用)\n爆発物取締罰則違反(製造・使用)\nexplosions at multiple sites\nthe defendant placed explosives at three sites, and two of them went off.\nthe defendant had previously worked with explosives used to break up rock and other material.\nthe explosions damaged equipment and other property.\nthe defendant later warned the police that there would be another explosion and demanded money.\n10 years in prison\nthe court stressed that the explosions put people nearby in danger. it also considered that the damage had not been paid for, among other points.\nexplosions at multiple sites\nthe defendant placed explosives at three sites. two of them went off, damaging equipment and other property. the defendant had previously worked with explosives used to break up rock and other material.\nthe defendant later warned the police that there would be another explosion and demanded money. the court considered not only the property actually damaged but also how much danger people nearby had been in.\ntrial court 10 years in prison\nhow should the sentence reflect that the harm could have been much greater than it was?\nwhen several places may be in danger, when should residents be told, and how much?\nfire and public danger\nfire or explosions\ntrial court\nmaking and using explosives unlawfully\nmaking and using explosives unlawfully"
  },
  "_27": {
@@ -1958,7 +2533,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "123"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6486.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        4
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "雨のトンネルでの事故\n被告人が運転する車が、トンネルの中で対向車線に飛び出し、対向車にぶつかった。対向車の運転者が亡くなった。\nトンネルの中は見通しの悪いカーブで、道は狭く、雨で路面がぬれていた。\n裁判所は、被告人の車の速さを時速約90〜100キロと認めた。\n被告人は日常的に運転するようになってから約1か月だった。\n懲役4年6か月\n道のカーブやぬれた路面を考えると、車を思いどおりに動かすのが難しい速さだった。裁判所はそう判断して、危険運転致死傷の罪を認めた。運転の経験が浅いのに自分の技術を信じすぎていたことも指摘した。\n雨のトンネルでの事故\n被告人が運転する車が、トンネルの中で対向車線に飛び出し、対向車にぶつかった。対向車の運転者が亡くなった。トンネルの中はカーブで、雨で路面がぬれていた。\n裁判所は、被告人の車の速さを時速約90〜100キロと認めた。争われたのはこの道の状態で、車を思いどおりに動かすのが難しい速さだったかどうかだった。裁判所は、同じトンネルを通るほかの車の速さも調べた。被告人は事故の前に、反対の方向からもこのトンネルを通っていた。\n一審 懲役4年6か月\n危険な速さだったかどうかを、道の状態と合わせてどう判断するか。\n運転に慣れていない人が、雨の日やカーブの危険を知るために、教える側は何ができるか。\n交通・運輸\n死亡\n一審\n危険運転致死傷\na tunnel in the rain\na car driven by the defendant swerved into the oncoming lane inside a tunnel and hit another car. the driver of that car died.\nthe road in the tunnel curved, with poor visibility. it was narrow, and the surface was wet with rain.\nthe court found that the defendant's car was going at about 90 to 100 km/h.\nthe defendant had been driving regularly for only about a month.\n4 years and 6 months in prison\ngiven the curve and the wet surface, the court found that the speed made the car difficult to control, and convicted for dangerous driving causing death and injury. it also said the defendant had relied too much on personal skill despite having little driving experience.\na tunnel in the rain\na car driven by the defendant swerved into the oncoming lane inside a tunnel and hit another car. the driver of that car died. the road in the tunnel curved, and the surface was wet with rain.\nthe court found that the defendant's car was going at about 90 to 100 km/h. the dispute was whether that speed made the car difficult to control on that road in that condition. the court also looked at the speeds of other cars using the tunnel. before the crash, the defendant had already driven through it in the other direction.\ntrial court 4 years and 6 months in prison\nhow should road conditions be taken into account when judging whether a speed was dangerous?\nwhat can those who teach driving do so that new drivers understand the danger of rain and curves?\ntransport\ndeath\ntrial court\ndangerous driving causing death and injury"
  },
  "_103": {
@@ -2131,7 +2733,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "129"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7598.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "報道機関での人質事件\n被告人は報道機関の事務所で、受付の担当者を人質にした。\n被告人はその報道機関の代表者に会わせるよう要求した。\n被告人は受付の担当者を刃物で脅し、動けないようにした。\n被告人は事件が始まってすぐに取り押さえられた。\n懲役2年\n被告人は過去の似た事件を参考にしていて、社会に危険が広がるおそれもある。裁判所はそう考え、謝罪の言葉を述べたことなどを考えても刑務所に入る刑が必要だと判断した。\n報道機関での人質事件\n被告人は報道機関の事務所で、受付の担当者を刃物で脅して人質にし、その報道機関の代表者に会わせるよう要求した。\n被告人は事件が始まってすぐに取り押さえられた。被告人は過去の似た事件を参考にしていた。裁判所は、短い時間で終わった事件でも、同じような行動が繰り返される危険があることを考慮した。\n一審 懲役2年\n危険な行動をまねする人を増やさずに、事件のことをどう社会に伝えるか。\n過去の事件が参考にされたとき、再発を防ぐために伝えるべきことと詳しく伝えなくてよいことをどう分けるか。\n自由・安全\n暴力・拘束\n一審\n建造物侵入、人質による強要、銃刀法違反(刃物の不法携帯)\n建造物侵入、人質による強要、銃刀法違反(刃物の不法携帯)\na hostage at a news organization\nat the office of a news organization, the defendant took a receptionist hostage.\nthe defendant demanded to meet the head of the news organization.\nthe defendant threatened the receptionist with a knife and kept the receptionist from moving.\nthe defendant was overpowered soon after the incident began.\n2 years in prison\nthe court said the defendant had modeled the act on similar past incidents and that the danger could spread in society. even considering that the defendant had apologized, among other points, it decided that time in prison was necessary.\na hostage at a news organization\nat the office of a news organization, the defendant threatened a receptionist with a knife, took the receptionist hostage and demanded to meet the head of the organization.\nthe defendant was overpowered soon after the incident began. the defendant had modeled the act on similar past incidents. although the incident was short, the court considered the danger that others might do the same.\ntrial court 2 years in prison\nhow can the public be told about such an incident without encouraging others to copy it?\nwhen a past incident was used as a model, how should what must be reported to prevent another be separated from what need not be described in detail?\nliberty and safety\nviolence or confinement\ntrial court\nunlawful entry, coercion by taking a hostage and unlawfully carrying a knife\nunlawful entry, coercion by taking a hostage and unlawfully carrying a knife"
  },
  "_121": {
@@ -2163,7 +2792,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "111"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7787.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "航空機をめぐる虚偽の連絡\n被告人は出発する予定の飛行機に危険があると、航空会社にうその電話をかけた。飛行機の出発が遅れた。\n電話の前に大規模なテロ事件が起きていて、航空会社は警備を厳しくしていた。\n電話を受けた航空会社は、乗客と手荷物を厳しく検査しなければならなくなった。\n飛行機の出発は1時間18分遅れた。\n懲役1年4か月\n重く見られたのは、厳しい警備が必要な時期を利用したことと、航空会社の仕事を実際に大きく妨げたことだった。裁判所は、被告人の予想よりも影響が大きかったことを考えても執行猶予は付けなかった。\n航空機をめぐる虚偽の連絡\n被告人は出発する予定の飛行機に危険があると、航空会社にうその電話をかけた。飛行機の出発は1時間18分遅れた。\n電話の前に大規模なテロ事件が起きていて、航空会社は警備を厳しくしていた。電話を受けた航空会社は、乗客と手荷物を厳しく検査した。裁判では、1本の電話がどれだけ大きな影響を与えたかと、被告人がそれをどこまで予想していたかが検討された。\n一審 懲役1年4か月\nうその情報が社会に与えた影響を、刑でどう考えるか。\n危険を知らせる電話を受けた会社は、安全を確かめて仕事を再開するために何を決めておけばよいか。\n社会・公共\n航空便への虚偽の危険情報\n一審\n威力業務妨害\n威力業務妨害\na false warning about a flight\nthe defendant made a false call to an airline, saying there was danger on a flight about to leave. the flight was delayed.\na major terrorist attack had taken place before the call, and airlines had tightened security.\nafter the call, the airline had to screen the passengers and their baggage strictly.\nthe flight left 1 hour and 18 minutes late.\n1 year and 4 months in prison\nthe court stressed that the defendant took advantage of a time when strict security was needed and seriously disrupted the airline's work. although the effect was greater than the defendant had expected, it did not suspend the sentence.\na false warning about a flight\nthe defendant made a false call to an airline, saying there was danger on a flight about to leave. the flight left 1 hour and 18 minutes late.\na major terrorist attack had taken place before the call, and airlines had tightened security. after the call, the airline screened the passengers and their baggage strictly. the court examined how large an effect one phone call had and how much of it the defendant had expected.\ntrial court 1 year and 4 months in prison\nhow should a sentence reflect the effect of false information on society?\nwhat should a company decide in advance so that, after a warning call, it can check safety and resume work?\npublic life\nfalse warning about a flight\ntrial court\nforcible obstruction of business\nforcible obstruction of business"
  },
  "_80": {
@@ -2214,7 +2870,34 @@ window.LIBRARY_DATA = {
    "108",
    "127"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7864.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        4
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "元同級生の両親の家での爆発\n被告人はかつての同級生の両親が暮らす家で、爆発物を爆発させた。\n被告人の側は、学生時代にこの同級生からいじめを受けたことが背景にあると主張した。\n爆発した家に住んでいたのは、同級生本人ではなく、その両親だった。\n被告人は別の場所にも爆発物をいくつも持っていた。\n懲役12年\n裁判所は、深刻ないじめがあったとは認めなかった。被告人の説明のとおりだったとしても、爆発物を使って人を危険にさらす理由にはならないとした。爆発させたことと、ほかにも爆発物を持っていたことの両方の危険を考慮した。\n元同級生の両親の家での爆発\n被告人はかつての同級生の両親が暮らす家で、爆発物を爆発させた。別の場所にも、爆発物をいくつも持っていた。\n被告人の側は、学生時代にこの同級生からいじめを受けたことが背景にあると主張した。裁判所は、深刻ないじめがあったとは認めなかった。危険にさらされたのは同級生の両親で、被告人とは会ったこともなかった。\n一審 懲役12年\n爆発でだれがどれだけ危険だったかを、何から判断するか。\n昔の人間関係のつらさを抱え続けている人が、人を傷つける前に話せる場所をどう作るか。\n火災・危険\n火災・爆発\n一審\n爆発物取締罰則違反(使用・所持)\n爆発物取締罰則違反(使用・所持)\nan explosion at a home\nthe defendant set off an explosive at the home of a former classmate's parents.\nthe defense said that bullying by this classmate at school lay behind it.\nthe people living in the house were not the classmate but the classmate's parents.\nthe defendant also kept several other explosives at a different place.\n12 years in prison\nthe court did not find that serious bullying had occurred. it said that even on the defendant's account, that would not justify using explosives and putting people in danger. it considered both the danger of the explosion and the danger of keeping other explosives.\nan explosion at a home\nthe defendant set off an explosive at the home of a former classmate's parents. the defendant also kept several other explosives at a different place.\nthe defense said that bullying by this classmate at school lay behind it. the court did not find that there had been serious bullying. the people put in danger were the classmate's parents, whom the defendant had never met.\ntrial court 12 years in prison\nwhat would show who was put in danger by the explosion, and how much?\nhow can we create places where people still hurting from past relationships can talk before they harm anyone?\nfire and public danger\nfire or explosions\ntrial court\nunlawful use and possession of explosives\nunlawful use and possession of explosives"
  },
  "_68": {
@@ -2303,7 +2986,38 @@ window.LIBRARY_DATA = {
   "rel": [
    "84"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-33361.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        4
+       ],
+       [
+        7,
+        8
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "山林の火災\n被告人が林に火をつけ、約31万平方メートルが焼けた。同じ裁判で、ほかの放火や窃盗も審理された。\n被告人はその後も、別の林などに4回火をつけた。\n被告人は工場に入り、休憩所にも火をつけた。\n被告人はいくつもの場所で工具などを盗んだ。\n懲役18年\nこれほど大きな山火事の事件は例が少ないため、裁判所は刑の重さを慎重に検討した。被害の大きさに加えて、放火を繰り返したことや建物に入ったこと、盗みをしたことも合わせて刑を決めた。\n山林の火災\n被告人が林に火をつけ、約31万平方メートルが焼けた。その後も、別の林などに4回火をつけた。\n被告人は工場に入って休憩所にも火をつけ、いくつもの場所で工具などを盗んだ。裁判では、大きな山火事だけでなく、これらの放火や盗みもまとめて審理された。似た事件が少ない中で、全体の刑をどう決めるかが問題になった。\n一審 懲役18年\n実際に焼けた広さと、被告人が予想できた広さが違うとき、どちらを重く見るか。\n放火が続いたとき、地域の人が不安の中でも早く安全に知らせ合うには何が必要か。\n火災・危険\n火災・爆発\n一審\n森林法違反(森林放火)、建造物侵入、建造物等以外放火、窃盗\n森林法違反(森林放火)、建造物侵入、建造物等以外放火、窃盗\na large woodland fire\nthe defendant set fire to woodland, and about 310,000 square meters burned. other arson and thefts were tried in the same case.\nthe defendant later set four more fires, in other woodland and elsewhere.\nthe defendant entered a factory and set fire to a break room there.\nthe defendant stole tools and other items at a number of places.\n18 years in prison\nbecause there were few cases of woodland fires this large, the court considered the sentence carefully. it set one sentence based on the scale of the damage together with the repeated fires, the unlawful entry and the thefts.\na large woodland fire\nthe defendant set fire to woodland, and about 310,000 square meters burned. the defendant later set four more fires, in other woodland and elsewhere.\nthe defendant also entered a factory and set fire to a break room there, and stole tools and other items at a number of places. the trial covered all of these together, not only the large fire. with few similar cases, the question was how to set one sentence for everything.\ntrial court 18 years in prison\nwhen the area that burned differs from what the defendant could have expected, which should count for more?\nwhen fires are being set one after another, what does a community need in order to share information quickly and safely?\nfire and public danger\nfire or explosions\ntrial court\nforest arson, unlawful entry, arson involving property other than buildings, and theft\nforest arson, unlawful entry, arson involving property other than buildings, and theft"
  },
  "_115": {
@@ -2312,7 +3026,34 @@ window.LIBRARY_DATA = {
    "08",
    "114"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7887.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "介護を必要とする人の置き去り\n被告人は自分で起き上がれない母親を家に残して出かけた。その間に母親が亡くなった。\n被告人は母親と2人で暮らし、母親の世話をしていた。\n被告人は、母親には世話が必要だと知っていた。それでも、代わりに世話をする人を頼まずに、遊びに出かけた。\n母親は栄養が足りないことと、寒さが原因で亡くなった。\n懲役4年\n母親を守る責任があることも、残していけば危険なことも分かっていながら、被告人は出かけた。裁判所はこの点を重く見た。それまで世話をしてきたことや反省していることを考えても、刑務所に入る刑が必要だとした。\n介護を必要とする人の置き去り\n被告人は自分で起き上がれない母親を家に残して遊びに出かけた。その間に、母親は栄養が足りないことと寒さが原因で亡くなった。\n被告人は母親と2人で暮らし、日ごろから世話をしていた。母親には世話が必要だと知っていたが、代わりに世話をする人を頼まなかった。それまで世話をしてきたことは、被告人に有利な事情になる。同時に、世話をしなければ危険だと分かっていたことも示している。\n一審 懲役4年\n家族を守る責任があるといえるのは、どんな事情があるときか。\n自分で起き上がれない人のそばを離れるとき、戻るまでの安全をだれとどう確かめるべきか。\n医療・介護\n死亡\n一審\n保護責任者遺棄致死\n保護責任者遺棄致死\na dependent parent left alone\nthe defendant went out and left the defendant's mother, who could not get up by herself, at home. she died during that time.\nthe defendant lived alone with the mother and looked after her.\nthe defendant knew that she needed care but went out to have fun without asking anyone else to look after her.\nthe mother died from lack of nutrition and from the cold.\n4 years in prison\nthe court stressed that the defendant went out while knowing both the duty to protect her and the danger of leaving her. even considering the care given until then and the defendant's remorse, it decided that time in prison was necessary.\na dependent parent left alone\nthe defendant went out to have fun and left the defendant's mother, who could not get up by herself, at home. during that time she died from lack of nutrition and from the cold.\nthe defendant lived alone with the mother and looked after her day to day. the defendant knew that she needed care but asked no one else to look after her. the care given until then counts in the defendant's favor. at the same time it shows that the defendant knew leaving her without care was dangerous.\ntrial court 4 years in prison\nin what circumstances can someone be said to have a duty to protect a family member?\nwhen leaving a person who cannot get up alone, who should make sure, and how, that the person is safe until someone returns?\nhealth and care\ndeath\ntrial court\nfatal abandonment of a person in the defendant's care\nfatal abandonment of a person in the defendant's care"
  },
  "_56": {
@@ -2513,7 +3254,38 @@ window.LIBRARY_DATA = {
    "36",
    "93"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8126.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ],
+       [
+        13,
+        15
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "高齢の知人への暴力\n被告人は倒れている高齢の知人を何度も蹴り、けがをさせた。その後、殺人未遂の罪で起訴された。\nきっかけは被告人が酒を飲んだときのふるまいを、この知人に注意されたことだった。\n知人は倒れていて、抵抗できない状態だった。被告人はその知人を繰り返し蹴った。\n被告人は事件の現場と、そのすぐ後の警察署で、相手を死なせるという意味の言葉を口にした。裁判では、この言葉が殺意を示すものかが日ごろの言葉づかいと合わせて調べられた。\n懲役1年6か月\n相手を死なせるという意味の言葉は、一時的な怒りで出た可能性もある。裁判所はそう考え、殺すつもりだったことの証明が足りないとして殺人未遂の罪は認めなかった。認められたのは、けがをさせた傷害の罪だった。\n高齢の知人への暴力\n被告人は路上で倒れている高齢の知人を何度も蹴り、けがをさせた。きっかけは酒を飲んだときのふるまいを、この知人に注意されたことだった。\n検察は、被告人には殺すつもりがあったとして殺人未遂の罪で起訴した。弁護側は、けがをさせた傷害の罪にとどまると主張した。被告人は現場と、そのすぐ後の警察署で、相手を死なせるという意味の言葉を口にしていた。裁判ではこの言葉をどう受け取るかが問題になった。\n一審 傷害の罪で懲役1年6か月(起訴された殺人未遂の罪は認めなかった)\n倒れている高齢の人を蹴ることの危険を、被告人はどれくらい予想できたか。\n酒を飲むと暴力的になる人が、事件を起こす前に治療や相談につながるには何が必要か。\n暴力・防衛\n暴力・拘束\n一審\n殺人未遂\n傷害\nan assault on an elderly acquaintance\nthe defendant repeatedly kicked an elderly acquaintance who was lying on the ground and injured them. the defendant was then charged with attempted murder.\nit began when the acquaintance criticized the way the defendant behaved when drinking.\nthe acquaintance was lying on the ground and unable to resist. the defendant kicked them again and again.\nat the scene, and at a police station soon after, the defendant said words to the effect that the acquaintance should be made to die. the court examined whether these words showed intent to kill, together with the way the defendant usually spoke.\n1 year and 6 months in prison\nthe court said the words might have come from a moment of anger. it found that intent to kill had not been sufficiently proven and did not convict of attempted murder. the crime it recognized was causing injury.\nan assault on an elderly acquaintance\nthe defendant repeatedly kicked an elderly acquaintance who was lying in the street and injured them. it began when the acquaintance criticized the way the defendant behaved when drinking.\nprosecutors said the defendant had meant to kill and charged attempted murder. the defense said the crime went no further than causing injury. at the scene, and at a police station soon after, the defendant had said words to the effect that the acquaintance should be made to die. the question was how to understand those words.\ntrial court 1 year and 6 months in prison for causing injury (attempted murder, as charged, was not found)\nhow far could the defendant foresee the danger of kicking an elderly person lying on the ground?\nwhat would connect people who become violent when drinking with treatment or support before someone is hurt?\nviolence and defense\nviolence or confinement\ntrial court\nattempted murder\ncausing injury"
  },
  "_135": {
@@ -2592,7 +3364,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "29"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8217.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "繰り返される無言電話\n被告人はある家族に嫌がらせを繰り返した。家族の勤め先には1000回を超える無言電話などをかけた。\n被告人は自分の交際相手が別の人とも関係を持っているのではないかと疑っていた。\n被告人は家族の車を傷つけた。家族の評判を落とすビラも配った。\n勤め先にかけた無言電話などは、合わせて1212回だった。\n懲役2年\n被告人は、家族の生活の場だけでなく勤め先でもさまざまな方法で嫌がらせを続けた。裁判所はこれを重く見て、執行猶予を付けなかった。\n繰り返される無言電話\n被告人はある家族に嫌がらせを繰り返した。車を傷つけ、評判を落とすビラを配り、勤め先には合わせて1212回の無言電話などをかけた。\n被告人は自分の交際相手が別の人とも関係を持っているのではないかと疑っていた。1回の電話は短くても、何度も続けば仕事の妨げになる。裁判では、家族の暮らしと勤め先の両方に広がった被害が検討された。\n一審 懲役2年\n一つひとつは短い行動でも、長く続くと、被害はどう変わるか。\n勤め先に嫌がらせの電話がかかってきたとき、家族の事情を広めずにだれが記録と対応をすればよいか。\n自由・安全\n嫌がらせ\n一審\n脅迫、偽計業務妨害、住居侵入、器物損壊、名誉毀損\n脅迫、偽計業務妨害、住居侵入、器物損壊、名誉毀損\nrepeated silent phone calls\nthe defendant harassed a family again and again. calls to a family member's workplace, many of them silent, numbered more than a thousand.\nthe defendant suspected that the defendant's partner was also seeing someone else.\nthe defendant damaged the family's car and handed out leaflets that harmed the family's reputation.\nthe silent and other calls to the workplace came to 1,212 in all.\n2 years in prison\nthe court stressed that the defendant kept up the harassment in many ways, not only where the family lived but also at the workplace. it did not suspend the sentence.\nrepeated silent phone calls\nthe defendant harassed a family again and again: damaging their car, handing out leaflets that harmed their reputation, and making a total of 1,212 silent and other calls to a family member's workplace.\nthe defendant suspected that the defendant's partner was also seeing someone else. even if one call is short, repeated calls disrupt people's work. the court considered the harm that had spread to both the family's daily life and the workplace.\ntrial court 2 years in prison\nhow does the harm change when acts that are short on their own go on for a long time?\nwhen harassing calls reach a workplace, who should keep records and respond without spreading the family's private affairs?\nliberty and safety\nharassment\ntrial court\nthreats, obstruction of business by deception, unlawful entry into a home, property damage and defamation\nthreats, obstruction of business by deception, unlawful entry into a home, property damage and defamation"
  },
  "_78": {
@@ -2994,7 +3793,34 @@ window.LIBRARY_DATA = {
   "rel": [
    "117"
   ],
-  "src": [],
+  "src": [
+   {
+    "u": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6513.pdf",
+    "r": 1,
+    "n": [
+     [
+      "主文",
+      "Disposition",
+      [
+       [
+        1,
+        1
+       ]
+      ]
+     ],
+     [
+      "事実・争点・理由",
+      "Facts and reasons",
+      [
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
   "find": "1万円札の偽造\n被告人は1万円札を偽造し、その一部を使った。\n被告人が偽造した1万円札は、18枚だった。\n被告人はそのうち3枚を使ったことでも起訴された。\n被告人は事件の後、偽札を作るのに使ったデータを消した。\n懲役1年8か月\n裁判所は、被告人が前もって準備していたことと証拠を隠そうとしたことを重く見た。勤め先が働き続けられるようにすると申し出たことなど、立ち直りを支える事情も考慮した。\n1万円札の偽造\n被告人は1万円札を18枚偽造した。そのうち3枚を使ったことでも起訴された。\n被告人は事件の後、偽札を作るのに使ったデータを消した。裁判では、前もって準備していたことや証拠を隠そうとしたことに加え、被告人が立ち直るための環境が整っているかも検討された。\n一審 懲役1年8か月\n偽札を作った罪と使った罪を、どう分けて考えるか。\n受け取ったお札がおかしいと感じた人は、安全のために何をすればよいか。\n財産・取引\n財産・取引\n一審\n通貨偽造、偽造通貨行使\n通貨偽造、偽造通貨行使\ncounterfeit banknotes\nthe defendant made counterfeit ¥10,000 bills and used some of them.\nthe defendant made 18 counterfeit ¥10,000 bills.\nthe defendant was also charged with using three of them.\nafter the crime, the defendant deleted the data used to make the bills.\n1 year and 8 months in prison\nthe court stressed that the defendant had prepared in advance and had tried to hide evidence. it also considered support for rehabilitation, such as the employer's offer to let the defendant keep working.\ncounterfeit banknotes\nthe defendant made 18 counterfeit ¥10,000 bills and was also charged with using three of them.\nafter the crime, the defendant deleted the data used to make the bills. besides the preparation and the attempt to hide evidence, the court considered whether the defendant had an environment that would support rehabilitation.\ntrial court 1 year and 8 months in prison\nhow would you separate the crime of making counterfeit bills from the crime of using them?\nwhat should someone do, for safety, if a bill they receive seems wrong?\nproperty and commerce\nproperty and commerce\ntrial court\ncounterfeiting money and using it\ncounterfeiting money and using it"
  },
  "_134": {

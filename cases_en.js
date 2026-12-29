@@ -137,6 +137,7 @@ window.CASE_EN = {
   "lawRange": "At the time, injury resulting in death was 2 to 15 years in prison. The court could reduce it depending on the facts",
   "later": "The Supreme Court agreed with the appellate court and dismissed a further appeal",
   "lab": "Appeal court ruling",
+  "court": "Tokyo High Court",
   "ask": "When someone seems to need help, how can you find out what is happening without making things more dangerous?"
  },
  "139": {
@@ -204,6 +205,7 @@ window.CASE_EN = {
   "chargeNote": "injuring people by failing to take the care a job requires",
   "lawRange": "At the time, up to 5 years’ imprisonment, with or without labor, or a fine",
   "lab": "Upheld on appeal",
+  "request": "1 year of imprisonment without labor",
   "court": "Supreme Court of Japan",
   "ask": "How should training deal with a situation where the controller and the system give opposite instructions?"
  },
@@ -226,6 +228,7 @@ window.CASE_EN = {
   "chargeNote": "causing a death with intent to kill",
   "lab": "Trial court ruling",
   "request": "15 years in prison",
+  "court": "Kofu District Court",
   "ask": "How could a care home help both residents live safely while a conflict persists?"
  },
  "130": {
@@ -247,6 +250,7 @@ window.CASE_EN = {
   "chargeNote": "the charges concerned kidnapping someone for ransom and then demanding payment",
   "lab": "Trial court ruling",
   "request": "10 years in prison",
+  "court": "Kobe District Court",
   "ask": "Beyond telling children not to go with strangers, what can adults and communities do to protect them?"
  },
  "88": {
@@ -335,6 +339,7 @@ window.CASE_EN = {
   "chargeNote": "causing a death with intent to kill, and mutilating and dumping a body",
   "later": "According to news reports, neither side appealed further, and the ruling became final",
   "lab": "Appeal court ruling",
+  "request": "20 years in prison",
   "court": "Osaka High Court",
   "ask": "What is needed so that someone who feels trapped at home can turn to an adult outside the family?"
  },
@@ -380,6 +385,7 @@ window.CASE_EN = {
   "chargeNote": "setting fire to a building where people live or are present",
   "lab": "Trial court ruling",
   "request": "8 years in prison",
+  "court": "Fukuoka District Court",
   "ask": "What would allow someone struggling within a small, closed group to seek help outside it?"
  },
  "16": {
@@ -511,6 +517,7 @@ window.CASE_EN = {
   "chargeNote": "causing a death with intent to kill, obstructing a public official at work, and carrying a knife without good reason",
   "lab": "Trial court ruling",
   "request": "20 years in prison",
+  "court": "Nagasaki District Court",
   "ask": "What would keep a staff member at a public counter from having to face danger alone?"
  },
  "84": {
@@ -532,6 +539,7 @@ window.CASE_EN = {
   "chargeNote": "setting fire to a building where people live or are present",
   "lab": "Trial court ruling",
   "request": "12 years in prison",
+  "court": "Otsu District Court",
   "ask": "Besides punishment, what support could keep the same person from setting fires again?"
  },
  "66": {
@@ -620,6 +628,7 @@ window.CASE_EN = {
   "charge": "Injury resulting in death",
   "chargeNote": "injuring someone who dies as a result, without intent to kill",
   "lab": "Appeal court ruling",
+  "court": "Hiroshima High Court",
   "ask": "What does a workplace need in order to stop a dispute between a superior and a subordinate before force is used?"
  },
  "89": {
@@ -641,6 +650,7 @@ window.CASE_EN = {
   "chargeNote": "causing a death with intent to kill",
   "lab": "Trial court ruling",
   "request": "8 years in prison",
+  "court": "Sendai District Court",
   "ask": "Where can a family turn when trying to stop a relative from driving drunk may lead to violence?"
  },
  "91": {
@@ -662,6 +672,7 @@ window.CASE_EN = {
   "chargeNote": "the court considered both an intentional killing and the carrying of a knife without a lawful reason",
   "lab": "Trial court ruling",
   "request": "20 years in prison",
+  "court": "Sendai District Court",
   "ask": "How should a workplace respond when someone who has left comes to see a former coworker?"
  },
  "74": {
@@ -727,6 +738,7 @@ window.CASE_EN = {
   "chargeNote": "false labeling of goods, and obtaining money by deception",
   "lab": "Trial court ruling",
   "request": "6 years in prison",
+  "court": "Sapporo District Court",
   "ask": "What would let workers who notice wrongdoing at their company report it safely?"
  },
  "13": {
@@ -769,6 +781,7 @@ window.CASE_EN = {
   "charge": "Injury resulting in death",
   "chargeNote": "injuring someone who dies as a result, without intent to kill",
   "lab": "Appeal after remand",
+  "court": "Tokyo High Court",
   "ask": "When someone leaves a job with a dispute unresolved, where could it be talked through?"
  },
  "76": {
@@ -812,6 +825,7 @@ window.CASE_EN = {
   "chargeNote": "trying to kill someone who did not die",
   "lab": "Trial court ruling",
   "request": "18 years in prison",
+  "court": "Sapporo District Court",
   "ask": "When someone notices signs that may lead to violence, whom should they tell to protect the people who may be targeted?"
  },
  "02": {
@@ -878,6 +892,7 @@ window.CASE_EN = {
   "later": "The appellate court upheld the trial court’s decision, and the Supreme Court dismissed the further appeal",
   "lab": "Trial court ruling",
   "request": "2 years in prison",
+  "court": "Nara District Court",
   "ask": "What would it take to document repeated noise without leaving all the record-keeping to the person affected?"
  },
  "11": {
@@ -921,6 +936,7 @@ window.CASE_EN = {
   "chargeNote": "trying to kill someone who did not die",
   "lab": "Trial court ruling",
   "request": "10 years in prison",
+  "court": "Shizuoka District Court, Numazu Branch",
   "ask": "When hatred toward a relative grows, whom could a person talk to, so as to step away before it leads to violence?"
  },
  "95": {
@@ -942,6 +958,7 @@ window.CASE_EN = {
   "chargeNote": "entering someone’s home without permission, and trying to kill someone while robbing them",
   "lab": "Trial court ruling",
   "request": "15 years in prison",
+  "court": "Hiroshima District Court",
   "ask": "What would help someone who is alone turn away a visitor safely?"
  },
  "20": {
@@ -962,6 +979,7 @@ window.CASE_EN = {
   "charge": "Murder and unlawfully carrying knives",
   "chargeNote": "the charges concerned an intentional killing and carrying knives without a lawful reason",
   "lab": "Trial court ruling",
+  "court": "Saitama District Court",
   "ask": "What ways are there to settle a long-running noise problem without the neighbors having to meet?"
  },
  "98": {
@@ -1005,6 +1023,7 @@ window.CASE_EN = {
   "chargeNote": "obtaining money by deception",
   "lab": "Trial court ruling",
   "request": "5 years in prison",
+  "court": "Maebashi District Court",
   "ask": "What can a person invited to invest check before handing over money, to spot a false explanation?"
  },
  "75": {
@@ -1092,6 +1111,7 @@ window.CASE_EN = {
   "chargeNote": "accepting a bribe in connection with official duties",
   "lab": "Trial court ruling",
   "request": "1 year 6 months in prison and a recovery order of ¥500,000",
+  "court": "Osaka District Court",
   "ask": "What would make it easier for a public official to refuse money offered by someone they deal with at work?"
  },
  "108": {
@@ -1113,6 +1133,7 @@ window.CASE_EN = {
   "chargeNote": "making or using explosives to harm people or property",
   "lab": "Trial court ruling",
   "request": "12 years in prison",
+  "court": "Sendai District Court",
   "ask": "When several places may be in danger, when should residents be told, and how much?"
  },
  "27": {
@@ -1223,6 +1244,7 @@ window.CASE_EN = {
   "chargeNote": "killing or injuring someone by driving at a speed that makes the car difficult to control on that road in that condition",
   "lab": "Trial court ruling",
   "request": "5 years 6 months in prison",
+  "court": "Nagano District Court",
   "ask": "What can those who teach driving do so that new drivers understand the danger of rain and curves?"
  },
  "103": {
@@ -1310,6 +1332,7 @@ window.CASE_EN = {
   "chargeNote": "the charges concerned unlawful entry, using a hostage to make demands and carrying a knife without a lawful reason",
   "lab": "Trial court ruling",
   "request": "3 years in prison",
+  "court": "Nagoya District Court",
   "ask": "When a past incident was used as a model, how should what must be reported to prevent another be separated from what need not be described in detail?"
  },
  "121": {
@@ -1353,6 +1376,7 @@ window.CASE_EN = {
   "chargeNote": "disrupting business through force or intimidation",
   "lab": "Trial court ruling",
   "request": "2 years in prison",
+  "court": "Nagoya District Court",
   "ask": "What should a company decide in advance so that, after a warning call, it can check safety and resume work?"
  },
  "80": {
@@ -1396,6 +1420,7 @@ window.CASE_EN = {
   "chargeNote": "the charges concerned using and possessing explosives for a prohibited purpose",
   "lab": "Trial court ruling",
   "request": "15 years in prison",
+  "court": "Fukui District Court",
   "ask": "How can we create places where people still hurting from past relationships can talk before they harm anyone?"
  },
  "110": {
@@ -1417,6 +1442,7 @@ window.CASE_EN = {
   "chargeNote": "setting fire to someone else’s forest, among others",
   "lab": "Trial court ruling",
   "request": "25 years in prison",
+  "court": "Matsuyama District Court",
   "ask": "When fires are being set one after another, what does a community need in order to share information quickly and safely?"
  },
  "115": {
@@ -1438,6 +1464,7 @@ window.CASE_EN = {
   "chargeNote": "letting someone die by not giving the care one is responsible for",
   "lab": "Trial court ruling",
   "request": "5 years in prison",
+  "court": "Kanazawa District Court",
   "ask": "When leaving a person who cannot get up alone, who should make sure, and how, that the person is safe until someone returns?"
  },
  "101": {
@@ -1481,6 +1508,7 @@ window.CASE_EN = {
   "chargeNote": "trying to kill someone who did not die",
   "lab": "Trial court ruling",
   "request": "6 years in prison",
+  "court": "Fukuoka District Court",
   "ask": "What would connect people who become violent when drinking with treatment or support before someone is hurt?"
  },
  "135": {
@@ -1546,6 +1574,7 @@ window.CASE_EN = {
   "chargeNote": "the charges included threats, using repeated calls to disrupt business and unlawfully entering a home",
   "lab": "Trial court ruling",
   "request": "3 years in prison",
+  "court": "Fukuoka District Court",
   "ask": "When harassing calls reach a workplace, who should keep records and respond without spreading the family’s private affairs?"
  },
  "116": {
@@ -1677,6 +1706,7 @@ window.CASE_EN = {
   "charge": "Counterfeiting money and using it",
   "chargeNote": "making or using fake money",
   "lab": "Trial court ruling",
+  "court": "Niigata District Court",
   "ask": "What should someone do, for safety, if a bill they receive seems wrong?"
  },
  "134": {
@@ -1741,6 +1771,7 @@ window.CASE_EN = {
   "charge": "Fraud and attempted fraud",
   "chargeNote": "obtaining money by deception, or trying to",
   "lab": "Upheld on appeal",
+  "request": "7 years in prison",
   "court": "Osaka High Court",
   "ask": "What is needed for both those who grant subsidies and those who apply for them to catch false information early?"
  },
@@ -1762,6 +1793,7 @@ window.CASE_EN = {
   "charge": "Aiding copyright violation",
   "chargeNote": "helping others infringe copyright",
   "lab": "Supreme Court ruling",
+  "request": "1 year in prison",
   "court": "Supreme Court of Japan",
   "ask": "When and how should a developer tell users what they need to know before using the software?"
  },
@@ -1783,6 +1815,7 @@ window.CASE_EN = {
   "charge": "Storing a program that gives unauthorized instructions",
   "chargeNote": "keeping a program that gives improper instructions against a user’s intent, in order to run it on other people’s devices",
   "lab": "Supreme Court ruling",
+  "request": "a fine of ¥100,000",
   "court": "Supreme Court of Japan",
   "ask": "When a website uses visitors’ computers, what should its creator tell them, and where?"
  },
@@ -1827,6 +1860,7 @@ window.CASE_EN = {
   "charge": "Practicing medicine without a license",
   "chargeNote": "performing medical acts as a business without being a doctor",
   "lab": "Supreme Court ruling",
+  "request": "a fine of ¥300,000",
   "court": "Supreme Court of Japan",
   "ask": "What rules and knowledge are needed to protect the health of both tattoo artists and their customers?"
  }

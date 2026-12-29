@@ -1,6 +1,6 @@
 /* ゲームの文。build.py が作る。手で直さない */
 window.CASE_DATA = {
- "version": "32",
+ "version": "33",
  "mode": "published",
  "base": "https://hiranaru.github.io/anata-no-hanketsu/",
  "cases": [
@@ -266,7 +266,13 @@ window.CASE_DATA = {
    "lawRange": "当時の傷害致死は、2年以上15年以下の懲役。事情によって軽くできる",
    "later": "最高裁も二審の判断を認めて、上告を退けた",
    "lab": "二審の判決",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-20342.pdf",
+   "year": 1984,
+   "record": {
+    "court": "東京高等裁判所",
+    "date": "1984-11-22",
+    "number": "昭和59年（う）第445号"
+   },
    "ask": "助けが必要に見える人がいたとき、危険を広げずに、状況を確かめる方法はあるか。"
   },
   {
@@ -391,6 +397,8 @@ window.CASE_DATA = {
    "chargeNote": "仕事に必要な注意を怠って、人にけがをさせる罪",
    "lawRange": "当時は、5年以下の懲役か禁錮、または罰金。禁錮は、刑務所に入り、作業の義務がない刑",
    "lab": "二審の刑を維持",
+   "request": "禁錮1年",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-80801.pdf",
    "year": 2010,
    "record": {
@@ -434,7 +442,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させる罪",
    "lab": "一審の判決",
    "request": "懲役15年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6423.pdf",
+   "year": 2005,
+   "record": {
+    "court": "甲府地方裁判所",
+    "date": "2005-09-22",
+    "number": "平成17年（わ）第197号"
+   },
    "ask": "入居者どうしの対立が続くとき、双方が安心して暮らすために施設には何ができるか。"
   },
   {
@@ -471,7 +485,13 @@ window.CASE_DATA = {
    "chargeNote": "身代金目当てで人を連れ去ったことと、実際に身代金を要求したことが問われた",
    "lab": "一審の判決",
    "request": "懲役10年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7180.pdf",
+   "year": 2002,
+   "record": {
+    "court": "神戸地方裁判所",
+    "date": "2002-06-24",
+    "number": "平成13年（わ）第1420号"
+   },
    "notes": [
     "victim"
    ],
@@ -652,6 +672,8 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させる罪と、遺体を傷つけて捨てる罪",
    "later": "報道によると、検察側も弁護側も上告せず、判決は確定した",
    "lab": "二審の判決",
+   "request": "懲役20年",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90018.pdf",
    "year": 2021,
    "record": {
@@ -742,7 +764,13 @@ window.CASE_DATA = {
    "chargeNote": "人が住んでいる建物や、人がいる建物に火をつける罪",
    "lab": "一審の判決",
    "request": "懲役8年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8109.pdf",
+   "year": 2005,
+   "record": {
+    "court": "福岡地方裁判所",
+    "date": "2005-11-02",
+    "number": "平成17年（わ）第822号"
+   },
    "ask": "閉じた人間関係の中で悩んでいる人が、外に相談できるようにするには何があればよいか。"
   },
   {
@@ -1007,7 +1035,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させる罪、公務員の仕事を妨害する罪、正当な理由なく刃物を持ち歩く罪",
    "lab": "一審の判決",
    "request": "懲役20年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8241.pdf",
+   "year": 2005,
+   "record": {
+    "court": "長崎地方裁判所",
+    "date": "2005-11-11",
+    "number": "平成17年（わ）第192号"
+   },
    "ask": "窓口の職員が一人で危険に向き合わずに済むように、職場にはどんな仕組みが必要か。"
   },
   {
@@ -1044,7 +1078,13 @@ window.CASE_DATA = {
    "chargeNote": "人が住んでいる建物や、人がいる建物に火をつける罪",
    "lab": "一審の判決",
    "request": "懲役12年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-92096.pdf",
+   "year": 2007,
+   "record": {
+    "court": "大津地方裁判所",
+    "date": "2007-01-23",
+    "number": "平成18年（わ）第171号"
+   },
    "notes": [
     "mind"
    ],
@@ -1222,7 +1262,13 @@ window.CASE_DATA = {
    "charge": "傷害致死",
    "chargeNote": "人にけがをさせ、その結果死亡させる罪。殺すつもりがなかった場合",
    "lab": "二審の判決",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-3795.pdf",
+   "year": 2003,
+   "record": {
+    "court": "広島高等裁判所",
+    "date": "2003-10-09",
+    "number": "平成15年（う）第73号"
+   },
    "notes": [
     "victim"
    ],
@@ -1262,7 +1308,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させる罪",
    "lab": "一審の判決",
    "request": "懲役8年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8409.pdf",
+   "year": 2002,
+   "record": {
+    "court": "仙台地方裁判所",
+    "date": "2002-10-07",
+    "number": "平成14年（わ）第351号"
+   },
    "help": [
     "police"
    ],
@@ -1305,7 +1357,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させたことに加え、正当な理由なく刃物を持ち歩いたことも審理された",
    "lab": "一審の判決",
    "request": "懲役20年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-32850.pdf",
+   "year": 2006,
+   "record": {
+    "court": "仙台地方裁判所",
+    "date": "2006-02-03",
+    "number": "平成17年（わ）第733号"
+   },
    "help": [
     "police"
    ],
@@ -1434,7 +1492,13 @@ window.CASE_DATA = {
    "chargeNote": "品物の中身を偽って表示する罪と、人をだましてお金を受け取る罪",
    "lab": "一審の判決",
    "request": "懲役6年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-36276.pdf",
+   "year": 2008,
+   "record": {
+    "court": "札幌地方裁判所",
+    "date": "2008-03-19",
+    "number": "平成19年（わ）第1454号"
+   },
    "ask": "働いている人が会社の不正に気づいたとき、どうすれば安心して知らせられるか。"
   },
   {
@@ -1519,7 +1583,13 @@ window.CASE_DATA = {
    "charge": "傷害致死",
    "chargeNote": "人にけがをさせ、その結果死亡させる罪。殺すつもりがなかった場合",
    "lab": "やり直しの二審",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-38222.pdf",
+   "year": 2009,
+   "record": {
+    "court": "東京高等裁判所",
+    "date": "2009-05-25",
+    "number": "平成20年（う）第1097号"
+   },
    "notes": [
     "mind"
    ],
@@ -1602,7 +1672,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させようとしたが、死亡しなかった場合の罪",
    "lab": "一審の判決",
    "request": "懲役18年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-35761.pdf",
+   "year": 2007,
+   "record": {
+    "court": "札幌地方裁判所",
+    "date": "2007-11-02",
+    "number": "平成18年（わ）第1664号"
+   },
    "notes": [
     "victim"
    ],
@@ -1732,7 +1808,13 @@ window.CASE_DATA = {
    "later": "二審が一審の判断を認め、最高裁が上告を退けた",
    "lab": "一審の判決",
    "request": "懲役2年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7365.pdf",
+   "year": 2004,
+   "record": {
+    "court": "奈良地方裁判所",
+    "date": "2004-04-09",
+    "number": "平成15年（わ）第570号"
+   },
    "help": [
     "police"
    ],
@@ -1815,7 +1897,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させようとしたが、死亡しなかった場合の罪",
    "lab": "一審の判決",
    "request": "懲役10年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-80098.pdf",
+   "year": 2010,
+   "record": {
+    "court": "静岡地方裁判所沼津支部",
+    "date": "2010-03-17",
+    "number": "平成21年（わ）第544号"
+   },
    "ask": "家族や親族への憎しみが強くなったとき、だれに話せば、事件になる前に離れられるか。"
   },
   {
@@ -1852,7 +1940,13 @@ window.CASE_DATA = {
    "chargeNote": "人の家に入る罪と、物を奪う時に、殺意をもって人を死亡させようとした罪",
    "lab": "一審の判決",
    "request": "懲役15年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7933.pdf",
+   "year": 2005,
+   "record": {
+    "court": "広島地方裁判所",
+    "date": "2005-02-02",
+    "number": "平成16年（わ）第334号"
+   },
    "notes": [
     "victim"
    ],
@@ -1891,7 +1985,13 @@ window.CASE_DATA = {
    "charge": "殺人、銃刀法違反（刃物の不法携帯）",
    "chargeNote": "殺意をもって人を死亡させたことと、正当な理由なく包丁を持ち歩いたことが問われた",
    "lab": "一審の判決",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6074.pdf",
+   "year": 2003,
+   "record": {
+    "court": "さいたま地方裁判所",
+    "date": "2003-02-06",
+    "number": "平成13年（わ）第1790号"
+   },
    "notes": [
     "mind"
    ],
@@ -1974,7 +2074,13 @@ window.CASE_DATA = {
    "chargeNote": "人をだましてお金を受け取る罪",
    "lab": "一審の判決",
    "request": "懲役5年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6313.pdf",
+   "year": 2003,
+   "record": {
+    "court": "前橋地方裁判所",
+    "date": "2003-06-30",
+    "number": "平成12年（わ）第97号"
+   },
    "help": [
     "police"
    ],
@@ -2150,7 +2256,13 @@ window.CASE_DATA = {
    "chargeNote": "公務員が職務に関して賄賂を受け取る罪",
    "lab": "一審の判決",
    "request": "懲役1年6か月と、50万円の追徴",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6659.pdf",
+   "year": 2002,
+   "record": {
+    "court": "大阪地方裁判所",
+    "date": "2002-04-25",
+    "number": "平成13年（わ）第7465号"
+   },
    "ask": "公務員が仕事の相手からお金を差し出されたとき、どうすれば断りやすくなるか。"
   },
   {
@@ -2187,7 +2299,13 @@ window.CASE_DATA = {
    "chargeNote": "人や物を傷つける目的で、爆発物を作ったり、使ったりする罪",
    "lab": "一審の判決",
    "request": "懲役12年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8373.pdf",
+   "year": 2004,
+   "record": {
+    "court": "仙台地方裁判所",
+    "date": "2004-06-03",
+    "number": "平成15年（わ）第751号"
+   },
    "ask": "いくつもの場所に危険があるとき、住民にいつどこまで伝えるべきか。"
   },
   {
@@ -2400,7 +2518,13 @@ window.CASE_DATA = {
    "chargeNote": "その道の状態では車を思いどおりに動かすのが難しい速さで運転し、人を死なせたり、けがをさせたりする罪",
    "lab": "一審の判決",
    "request": "懲役5年6か月",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6486.pdf",
+   "year": 2004,
+   "record": {
+    "court": "長野地方裁判所",
+    "date": "2004-03-17",
+    "number": "平成15年（わ）第142号"
+   },
    "ask": "運転に慣れていない人が、雨の日やカーブの危険を知るために、教える側は何ができるか。"
   },
   {
@@ -2572,7 +2696,13 @@ window.CASE_DATA = {
    "chargeNote": "建物に侵入し、人質を取って他の人に要求をしたことや、正当な理由なく刃物を持ち歩いたことが問われた",
    "lab": "一審の判決",
    "request": "懲役3年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7598.pdf",
+   "year": 2003,
+   "record": {
+    "court": "名古屋地方裁判所",
+    "date": "2003-11-11",
+    "number": "平成15年（わ）第2421号"
+   },
    "ask": "過去の事件が参考にされたとき、再発を防ぐために伝えるべきことと詳しく伝えなくてよいことをどう分けるか。"
   },
   {
@@ -2652,7 +2782,13 @@ window.CASE_DATA = {
    "chargeNote": "人の意思を抑え込むほどの力や勢いを使って、業務を妨げる罪",
    "lab": "一審の判決",
    "request": "懲役2年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7787.pdf",
+   "year": 2002,
+   "record": {
+    "court": "名古屋地方裁判所",
+    "date": "2002-01-23",
+    "number": "平成13年（わ）第2553号"
+   },
    "ask": "危険を知らせる電話を受けた会社は、安全を確かめて仕事を再開するために何を決めておけばよいか。"
   },
   {
@@ -2732,7 +2868,13 @@ window.CASE_DATA = {
    "chargeNote": "人や財産に危害を加える目的などで、爆発物を使ったり持っていたりしたことが問われた",
    "lab": "一審の判決",
    "request": "懲役15年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7864.pdf",
+   "year": 2004,
+   "record": {
+    "court": "福井地方裁判所",
+    "date": "2004-09-07",
+    "number": "平成15年（わ）第252号"
+   },
    "ask": "昔の人間関係のつらさを抱え続けている人が、人を傷つける前に話せる場所をどう作るか。"
   },
   {
@@ -2769,7 +2911,13 @@ window.CASE_DATA = {
    "chargeNote": "他人の森林に火をつける罪など",
    "lab": "一審の判決",
    "request": "懲役25年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-33361.pdf",
+   "year": 2006,
+   "record": {
+    "court": "松山地方裁判所",
+    "date": "2006-06-22",
+    "number": "平成17年（わ）第370号"
+   },
    "ask": "放火が続いたとき、地域の人が不安の中でも早く安全に知らせ合うには何が必要か。"
   },
   {
@@ -2806,7 +2954,13 @@ window.CASE_DATA = {
    "chargeNote": "世話をする立場の人が必要な世話をせずに死なせる罪",
    "lab": "一審の判決",
    "request": "懲役5年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-7887.pdf",
+   "year": 2004,
+   "record": {
+    "court": "金沢地方裁判所",
+    "date": "2004-06-24",
+    "number": "平成16年（わ）第55号"
+   },
    "help": [
     "care"
    ],
@@ -2895,7 +3049,13 @@ window.CASE_DATA = {
    "chargeNote": "殺意をもって人を死亡させようとしたが、死亡しなかった場合の罪",
    "lab": "一審の判決",
    "request": "懲役6年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8126.pdf",
+   "year": 2004,
+   "record": {
+    "court": "福岡地方裁判所",
+    "date": "2004-10-18",
+    "number": "平成16年（わ）第257号"
+   },
    "ask": "酒を飲むと暴力的になる人が、事件を起こす前に治療や相談につながるには何が必要か。"
   },
   {
@@ -3018,7 +3178,13 @@ window.CASE_DATA = {
    "chargeNote": "人を脅したり、無言電話などで業務を妨げたり、住居に侵入したりしたことなどが問われた",
    "lab": "一審の判決",
    "request": "懲役3年",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-8217.pdf",
+   "year": 2001,
+   "record": {
+    "court": "福岡地方裁判所",
+    "date": "2001-12-19",
+    "number": "平成13年（わ）第184号"
+   },
    "help": [
     "police"
    ],
@@ -3288,7 +3454,13 @@ window.CASE_DATA = {
    "charge": "通貨偽造、偽造通貨行使",
    "chargeNote": "偽のお金を作ったり、使ったりする罪",
    "lab": "一審の判決",
-   "hide": 1,
+   "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-6513.pdf",
+   "year": 2003,
+   "record": {
+    "court": "新潟地方裁判所",
+    "date": "2003-09-16",
+    "number": "平成15年（わ）第211号"
+   },
    "ask": "受け取ったお札がおかしいと感じた人は、安全のために何をすればよいか。"
   },
   {
@@ -3410,6 +3582,8 @@ window.CASE_DATA = {
    "charge": "詐欺、詐欺未遂",
    "chargeNote": "人をだましてお金を受け取る罪と、だまそうとして受け取れなかった時の罪",
    "lab": "一審の刑を維持",
+   "request": "懲役7年",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-91249.pdf",
    "year": 2022,
    "record": {
@@ -3452,6 +3626,8 @@ window.CASE_DATA = {
    "charge": "著作権法違反の手助け",
    "chargeNote": "ほかの人が著作権を侵害するのを手助けする罪",
    "lab": "最高裁の判断",
+   "request": "懲役1年",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-81846.pdf",
    "year": 2011,
    "record": {
@@ -3494,6 +3670,8 @@ window.CASE_DATA = {
    "charge": "不正指令電磁的記録保管",
    "chargeNote": "使う人の意図に反する不正な指令を与えるプログラムを、ほかの人の端末で動かす目的で保管する罪",
    "lab": "最高裁の判断",
+   "request": "罰金10万円",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-90869.pdf",
    "year": 2022,
    "record": {
@@ -3581,6 +3759,8 @@ window.CASE_DATA = {
    "charge": "医師法違反",
    "chargeNote": "医師でない人が、医療の行為を仕事として行う罪",
    "lab": "最高裁の判断",
+   "request": "罰金30万円",
+   "via": "news",
    "source": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-89717.pdf",
    "year": 2020,
    "record": {
