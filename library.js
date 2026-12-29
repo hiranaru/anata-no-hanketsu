@@ -42,7 +42,7 @@ window.LIBRARY = ({ EN, L, A, helps, notes, after, BASIS, orig, esc, txt, day, i
       <form class="find gap24" role="search" id="find"><label class="sel" for="lib-q">${L('検索', 'Search')}</label><input id="lib-q" type="search" value="${esc(S.q)}" maxlength="200" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-describedby="lib-help"><p class="sub gap8" id="lib-help">${L('言葉か、作品内の番号（No.06 など）で探せます。', 'Search by word, or by this site’s own case number (such as No. 06).')}</p>
         <div class="picks gap8">${pick('lib-topic', L('分野', 'Topic'), TOPICS)}${pick('lib-kind', L('判決の種類', 'Outcome'), KINDS)}${pick('lib-sk', L('審級', 'Court stage'), STAGES)}</div>
         <button type="button" class="text gap8" id="lib-clear">${L('条件をクリア', 'Clear filters')}</button></form>
-      <section class="gap24" aria-labelledby="lib-count"><h2 id="lib-count" aria-live="polite">${count()}</h2><p class="sub">${L('判決の種類は、取り上げた審級の結果です。日本の裁判全体の傾向を表すものではありません。', 'Outcomes are for the court stage covered here. These cases do not represent Japanese trials as a whole.')}</p><div id="lib-out">${result()}</div></section></div>`, L('判決を検索して読む', 'Browse court rulings'));
+      <section class="gap24" aria-labelledby="lib-count"><h2 id="lib-count" aria-live="polite">${count()}</h2><p class="sub">${L('判決の種類は取り上げた審級の結果です。日本の裁判全体の傾向を表すものではありません。', 'Outcomes are for the court stage covered here. These cases do not represent Japanese trials as a whole.')}</p><div id="lib-out">${result()}</div></section></div>`, L('判決を検索して読む', 'Browse court rulings'));
     const $ = id => document.getElementById(id), q = $('lib-q'), out = $('lib-out'), sel = { topic: $('lib-topic'), kind: $('lib-kind'), sk: $('lib-sk') };
     let typing = false, timer;
     /* 入力欄は作り直さない。変換中の文字とカーソルを守るため、件数と結果だけを書き換える */
@@ -92,10 +92,10 @@ window.LIBRARY = ({ EN, L, A, helps, notes, after, BASIS, orig, esc, txt, day, i
       <section><h2>${L('裁判所の理由', 'The court’s reasons')}</h2><p class="gap8">${txt(t.w)}</p></section>
       <section><h2>${L('編集部からの問い', 'Questions from the editors')}</h2><ul class="ask-list">${t.q.map(x => `<li>${txt(x)}</li>`).join('')}</ul>${notes(c)}</section>
       ${sources(c)}
-      ${helps(c)}<p class="sub gap24">${L('当事者やご家族を中傷したり、特定したり、連絡を取ったりしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families.')}<br><a class="doc" href="#about">${L('このサイトの注意とお願い', 'Notes and requests about this site')}</a></p>
+      ${helps(c)}<p class="sub gap24">${L('当事者やご家族への中傷、特定、連絡はしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families.')}<br><a class="doc" href="#about">${L('このサイトの注意とお願い', 'Notes and requests about this site')}</a></p>
       ${rel.length ? `<section><h2>${L('あわせて読む', 'Related cases')}</h2><ul class="rows gap8" id="rel">${rel.map(k => row(by.get(k))).join('')}</ul></section>` : ''}
       ${i < 0 ? '' : `<nav class="turn gap48" aria-label="${L('前後の事件', 'Previous and next cases')}"><p class="sub">${L(`全${order.length}件中${i + 1}件目`, `Case ${i + 1} of ${order.length}`)}${ahead(prev, 'prev', L('前の事件', 'Previous case'))}${ahead(next, 'next', L('次の事件', 'Next case'))}</p><div class="two gap8">${prev ? `<a class="btn" id="prev"${said(prev, 'prev')} href="#read-${prev.id}">${L('前の事件', 'Previous case')}</a>` : ''}${next ? `<a class="btn" id="next"${said(next, 'next')} href="#read-${next.id}">${L('次の事件', 'Next case')}</a>` : ''}</div></nav>`}
-      <p class="sub gap24">${L(`作品内の番号：${c.id}（裁判所の事件番号とは別です）`, `Case number on this site: ${c.id} (not the court’s case number)`)}</p></article>`, t.t);
+      <p class="sub gap24">${L(`No.${c.id}（このサイトでの番号です。裁判所の事件番号とは別です）`, `No. ${c.id} (the number on this site, not the court’s case number)`)}</p></article>`, t.t);
     const r = document.getElementById('rel'); if (r) r.addEventListener('click', e => { if (e.target.closest('a[data-id]')) S.origin = S.origin || id; });
     for (const k of ['prev', 'next']) { const e = document.getElementById(k); if (e) e.addEventListener('click', () => { S.origin = ''; }); }
   };

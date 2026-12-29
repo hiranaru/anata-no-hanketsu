@@ -1413,7 +1413,7 @@ window.LIBRARY_TEXT = {
   "t": "Who watches over a child’s guardian?",
   "p": [
    "The defendant was the legal guardian of a child and used the child’s money for personal purposes. In Japan, a family court appoints such a guardian to manage a child’s property in place of the parents.",
-   "Much of the money was meant to support a child who had lost both parents. The court found that the defendant hid some assets from the family court, filed false reports and kept embezzling for more than three years.",
+   "Much of the money was meant to support the child. The court found that the defendant hid some assets from the family court, filed false reports and kept embezzling for more than three years.",
    "The defense said the family court’s handling had also made the loss larger. The trial court said that, because the defendant gave false explanations, it would have been difficult to look into accounts that had not been reported."
   ],
   "v": [
@@ -1432,7 +1432,7 @@ window.LIBRARY_TEXT = {
    "When a guardian files false reports, how far should the family court check for itself?",
    "Besides the guardian, who should check what in order to protect a child’s money?"
   ],
-  "n": "Harm to children / Bereavement"
+  "n": "Harm to children"
  },
  "104": {
   "t": "Residents’ association dues",

@@ -59,12 +59,12 @@ document.addEventListener('click', e => { const a = e.target.closest('a.lang'); 
 const away = !EN && (S.lang ? S.lang === 'en' : !/^ja/i.test(navigator.language || 'ja') && !/bot|crawl|spider|preview/i.test(navigator.userAgent));
 
 /* ---------- 刑 ---------- */
-const split = k => { const [kind, m] = k.split('-'); return { kind, m: m ? +m : null }; };
+const split = k => { const [kind, m] = String(k).split('-'); return { kind, m: m ? +m : null }; };
 const term = m => !m ? L('0年', '0 years') : EN ? [m >= 12 && `${Math.floor(m / 12)} year${m >= 24 ? 's' : ''}`, m % 12 && `${m % 12} month${m % 12 > 1 ? 's' : ''}`].filter(Boolean).join(' ')
   : (m >= 12 ? Math.floor(m / 12) + '年' : '') + (m % 12 ? m % 12 + 'か月' : '');
 const KIND = { acquittal: L('無罪', 'Not guilty'), life: L('無期懲役', 'Life in prison'), death: L('死刑', 'Death penalty') };
 const label = k => { const { kind, m } = split(k);
-  return kind === 'prison' ? L(`懲役${term(m)}`, `${term(m)} in prison`) : kind === 'suspended' ? L(`懲役${term(m)}、執行猶予付き`, `${term(m)}, suspended`) : KIND[kind]; };
+  return kind === 'prison' ? L(`懲役${term(m)}`, `${term(m)} in prison`) : kind === 'suspended' ? L(`懲役${term(m)}、執行猶予付き`, `${term(m)}, suspended`) : KIND[kind] || L('不明', 'Unknown'); };
 /* 刑を言う文。ボタンとシェアで使う */
 const say = k => { const { kind, m } = split(k); return L(label(k), kind === 'prison' ? term(m) : kind === 'death' ? 'the death penalty' : 'not guilty'); };
 /* 「懲役3年、」と「執行猶予付き」、「3 years」と「in prison」の間でだけ折り返す */
@@ -88,7 +88,7 @@ const MEAN = L([['懲役', '刑務所に入る刑です。年数は、このゲ�
   [['In prison', 'Serving a fixed number of years in prison. The number is your provisional choice in this game and may fall outside the range the law allows for the case. 0 years is a provisional choice in this game only: guilty, but without asking for time in prison. It does not mean not guilty or a suspended sentence. In June 2025, Japan abolished imprisonment with and without labor and created a single form of imprisonment.'], ['Death', 'The death penalty. The law may not allow it in the case you are reading.'], ['Not guilty', 'A judgment that no crime was committed, or that guilt was not proven.'], ['Suspended', 'Guilty, but the sentence is put on hold for a set period. If the suspension is not revoked in that time, the sentence is not carried out. That period is separate from the length of the sentence. You cannot choose it here, but it appears in real rulings.']]);
 /* 判決と通読の画面の下に出す相談先。番号は、公的な機関などの案内で確かめたもの（2026-12-25） */
 const HELP = L({
-  police: '事件や被害の相談先：警察相談専用電話（電話 #9110）。危険が迫っている時は110番',
+  police: '事件や被害の相談先：警察相談専用電話（電話 #9110）。危険が迫っているときは110番',
   dv: '配偶者や交際相手からの暴力の相談先：DV相談ナビ（電話 #8008）、DV相談プラス（電話 0120-279-889、24時間）',
   sexual: '性犯罪や性暴力の相談先：ワンストップ支援センター（電話 #8891）、警察の相談窓口（電話 #8103）',
   child: '子どもの虐待の相談先：児童相談所（電話 189）',
@@ -122,7 +122,7 @@ const notes = c => (c.notes || []).filter(k => NOTES[k]).map(k => `<p class="sub
 const after = c => c.changed ? '' : c.later || (c.sk === 'supreme' ? '' : L('控訴などで結論が変わったかどうかは、確認していません', 'We have not checked whether a later appeal changed the result'));
 /* 原文への入口。開くと、注意とリンクが出る。出典を伏せる事件では、理由だけを書く */
 const orig = (c, links) => links ? `<details class="orig gap16"><summary class="btn wide">${L('裁判所の原文を読む', 'Read the court’s original text')}</summary><div>
-    <p class="gap16">${L('原文は、裁判所のウェブサイトにあります。ここで省いた情報が書かれています。被害の様子が詳しく書かれている事件もあります。関係する人を特定したり、その情報を広めたりしないでください。', 'The original is on the courts’ website (in Japanese). It includes information left out here, and in some cases describes the harm in detail. Please do not try to identify the people involved or spread information about them.')}</p>${links}</div></details>`
+    <p class="gap16">${L('原文は裁判所のウェブサイトにあります。ここで省いた情報が書かれています。被害の様子が詳しく書かれている事件もあります。関係する人を特定したり、その情報を広めたりしないでください。', 'The original is on the courts’ website (in Japanese). It includes information left out here, and in some cases describes the harm in detail. Please do not try to identify the people involved or spread information about them.')}</p>${links}</div></details>`
   : c.hide ? `<p class="sub gap8">${L('当事者に配慮し、出典の詳細を省略しています。', 'We have omitted source details to protect the privacy of those involved.')}</p>` : '';
 /* どの事件にも付ける説明 */
 const BASIS = L('この裁判で裁判所が認めたことをもとに、判決や決定をAIで要約しています。要約には誤りが含まれることがあります。事情は一部を選び、プライバシーに配慮して情報を省いています。', 'This AI-assisted summary and translation is based on what the court found in this ruling, and may contain errors. It covers selected facts, and some details are omitted for privacy.');
@@ -231,7 +231,7 @@ const home = () => {
     <p class="gap16">${toRead}</p>
     <section class="gap48" aria-labelledby="list"><h2 id="list">${L('事件の一覧', 'Cases')}</h2><p class="sub">${read ? L(`${cases.length}件のうち、${read}件を読みました。日本の裁判全体の傾向を表すものではありません。`, `You have read ${read} of ${cases.length} cases. They do not represent Japanese trials as a whole.`) : L(`${cases.length}件あります。日本の裁判全体の傾向を表すものではありません。`, `${cases.length} cases. They do not represent Japanese trials as a whole.`)}</p>
       <ul class="rows gap8">${list.map(c => { const r = rec(c.id);
-        return `<li><a class="row" href="#case-${c.id}"><span class="body"><b>${txt(c.headline)}</b>${done(c.id) ? `<span class="dn"><span><i class="dot"></i>${L('あなたの判決 ', 'Your verdict: ')}${esc(label(r.a[3]))}</span><span><i class="dot real"></i>${esc(tag(c))}${L(' ', ': ')}${esc(short(c))}</span></span>` : ''}</span>${A.next}</a></li>`; }).join('')}</ul></section>
+        return `<li><a class="row" href="#case-${c.id}"><span class="body"><b>${txt(c.headline)}</b>${done(c.id) ? `<span class="dn"><span><i class="dot"></i><span class="k">${L('あなたの判決 ', 'Your verdict: ')}</span>${esc(label(r.a[3]))}</span><span><i class="dot real"></i><span class="k">${esc(tag(c))}${L(' ', ': ')}</span>${esc(short(c))}</span></span>` : ''}</span>${A.next}</a></li>`; }).join('')}</ul></section>
     ${n < cases.length ? `<button type="button" class="wide gap24" id="more">${L('もっと見る', 'Show more')}</button>` : ''}
     <div class="two gap48"><a class="btn" href="#records">${L('わたしの記録', 'My record')}</a><a class="btn" href="#about">${L('このサイトについて', 'About this site')}</a></div></div>`);
   const more = document.getElementById('more');
@@ -245,8 +245,8 @@ const gate = next => {
   show(`<div class="gate"><div>${langLink()}<div class="mark" role="img" aria-label="${NAME}">${L(A.logo, A.logoEn)}</div><h1>${L('始める前に', 'Before you start')}</h1>
     <p class="gap16">${L('今を生きる私たちが、司法と過去に向き合い、悲しい事件を繰り返さないために作りました。', 'We made this so that people today can face the justice system and the past, and help keep tragedies from happening again.')}</p>
     <p class="gap16">${L('日本で実際にあった裁判を扱います。起訴は有罪を意味しません。ここで選ぶ刑は仮の判断で、実際の処罰を求めるものではありません。', 'These are real cases from Japan. A charge is not a finding of guilt. The sentence you choose here is provisional, not a call for actual punishment.')}</p>
-    <p class="gap16">${L('子どもへの被害、死亡、虐待、性暴力など、つらい内容を含みます。子どもが読む時は、大人が内容を確かめてください。', 'Some cases involve harm to children, death, abuse or sexual violence, and may be distressing. An adult should check the content before a child reads it.')}</p>
-    <p class="gap16">${L('被害を受けた方、ご家族、刑を終えた方が、今も暮らしています。当事者を中傷したり、特定したり、連絡を取ったりしないでください。', 'Those harmed, their families and people who have served their sentences are living their lives today. Please do not abuse, try to identify or contact anyone involved.')}</p>
+    <p class="gap16">${L('子どもへの被害、死亡、虐待、性暴力など、つらい内容を含みます。子どもが読むときは、大人が内容を確かめてください。', 'Some cases involve harm to children, death, abuse or sexual violence, and may be distressing. An adult should check the content before a child reads it.')}</p>
+    <p class="gap16">${L('被害を受けた方やご家族、刑を終えた方が今も暮らしています。当事者やご家族への中傷、特定、連絡はしないでください。', 'Those harmed, their families and people who have served their sentences are living their lives today. Please do not abuse, try to identify or contact anyone involved or their families.')}</p>
     <p class="gap16">${L('読みたくないときは、ページを閉じてください。', 'If you prefer not to continue, please close this page.')}</p>
     <button type="button" class="gap32" id="ok">${L('始める', 'Start')}</button><p class="gap8">${toRead}</p><p><a href="#about">${L('このサイトについて', 'About this site')}</a></p></div></div>`, L('始める前に', 'Before you start'));
   document.getElementById('ok').addEventListener('click', () => { S.ok = NOTICE; save(); next(); });
@@ -255,7 +255,7 @@ const gate = next => {
 };
 
 const past = (c, n, body) => show(`${top(n, n ? `case-${c.id}-${n - 1}` : '')}<div class="grow">${body}
-  <p class="gap24">${L('この時は、', 'At this point you chose: ')}<b class="min">${esc(label(rec(c.id).a[n]))}</b>${L('にしました。', '')}</p></div>
+  <p class="gap24">${L('このときは、', 'At this point you chose: ')}<b class="min">${esc(label(rec(c.id).a[n]))}</b>${L('にしました。', '')}</p></div>
   <div class="bar"><a class="btn main" href="#case-${c.id}">${L('いまの画面へ進む', 'Go to where I was')}</a></div>`, c.title);
 
 /* 見出し→事情1→事情2→事情3 と、読んだ順に下へ増えていく。新しい文だけを大きくする */
@@ -301,12 +301,93 @@ const tag = c => String(c.lab || '').replace(/ ruling$/, '');
 /* 裁判所名のあとに添える審級。最高裁は、裁判所名だけで分かる */
 const inst = c => c.sk === 'supreme' || !c.stage ? '' : L(`（${esc(c.stage)}）`, ` (${esc(c.stage.charAt(0).toLowerCase() + c.stage.slice(1))})`);
 
-const shareText = (c, mine) => [L('日本の実際の裁判を、限られた情報から考えてみました。', 'I explored a real case from Japan using a short summary.'), ...(mine ? [L(`ゲーム内の仮の選択は「${label(rec(c.id).a[3])}」。実際の処罰を求めるものではありません。`, `My choice in the game was “${label(rec(c.id).a[3])}”. This is not a call for punishment.`)] : []), ASK,
-  ...(location.protocol === 'file:' ? [] : [location.origin + location.pathname.replace(/index\.html$/, '') + '#case-' + c.id])].join('\n');
-const copy = async (area, msg) => {
-  try { await navigator.clipboard.writeText(area.value); msg.textContent = L('コピーしました。', 'Copied.'); }
-  catch (e) { area.focus(); area.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
-    msg.textContent = ok ? L('コピーしました。', 'Copied.') : L('コピーできませんでした。文を長押しして選んでください。', 'Could not copy. Press and hold the text to select it.'); }
+/* ---------- シェア ----------
+   文、コピー、X、画像の言葉は、全部ここで作る。事件の見出し、人物、罪名、実際の判決は入れない。
+   URLは、サイトの設定.json の公開先から build.py が入れる（いま開いている場所のURLは使わない） */
+const link = c => D.base + L('', 'en/') + '#case-' + c.id;
+const TAG = L('#あなたの判決', '#YourVerdict');
+const known = k => typeof k === 'string' && /^(acquittal|death|life|(prison|suspended)-\d{1,4})$/.test(k);
+/* 判断の変化。4つの選択が全部読める時だけ使う。何を選んだかは言わない。lines は画像の改行 */
+const turn = c => {
+  const a = rec(c.id).a; if (a.length !== 4 || !a.every(known)) return null;
+  const at = [1, 2, 3].filter(i => a[i] !== a[i - 1]), n = at.length;
+  if (!n) return { text: L('3つの事情を読んでも、私の判決は変わらなかった。', 'Three details later, I stood by my first verdict.'), lines: L(['3つの事情を読んでも、', '私の判決は', '変わらなかった。'], ['Three details later,', 'I stood by', 'my first verdict.']) };
+  if (a[0] === a[3]) return { text: L('一度は判決を変えたけど、最後は最初の判断に戻った。', 'I changed my mind along the way, then came back to my first verdict.'), lines: L(['途中で判決を変えた。', '最後は、', '最初の判断に戻った。'], ['I changed my mind,', 'then came back to', 'my first verdict.']) };
+  if (n === 1) { const w = ['first', 'second', 'third'][at[0] - 1]; return { text: L(`${at[0]}つ目の事情で、私は判決を変えた。`, `I changed my verdict after the ${w} detail.`), lines: L([`${at[0]}つ目の事情で、`, '私は判決を変えた。'], ['I changed my verdict', `after the ${w} detail.`]) }; }
+  const w = n === 2 ? 'twice' : 'three times';
+  return { text: L(`3つの事情を読む間に、私は判決を${n}回変えた。`, `I changed my verdict ${w} as I read the three details.`), lines: L(['3つの事情を読む間に、', `私は判決を${n}回変えた。`], ['Three details.', 'I changed my verdict', `${w}.`]) };
+};
+/* Xの数え方。半角は1、全角と絵文字は2、URLは長さに関係なく23。280まで */
+const weight = t => [...t.normalize('NFC').replace(/https?:\/\/\S+/g, 'x'.repeat(23))].reduce((n, x) => { const p = x.codePointAt(0); return n + (p < 4352 || (p > 8191 && p < 8206) || (p > 8207 && p < 8224) || (p > 8241 && p < 8248) ? 1 : 2); }, 0);
+/* 何も選んでいない時の文は2つあり、事件の番号だけで決まる。回答では変わらない */
+const PLAIN = [
+  L(['同じ事件を読んだら、私たちの判決は分かれる？', '見出しのあとに、事情が3つ。\n実際の判決と比べたら、何が決め手だったか教えて。'], ['Would we reach the same verdict?', 'One headline. Three more details. A real case from Japan.\nCompare your decision with the court’s, then tell me what mattered most to you.']),
+  L(['私の判決を言う前に、あなたの判断を聞きたい。', '見出しだけで一度。3つの事情を読んで、もう一度。\n最後に、日本の裁判所が出した判決と比べてみて。'], ['Before I tell you my verdict, what’s yours?', 'Read the headline. Make your call. Then read three more details.\nSee how your decision compares with a real ruling in Japan.'])];
+const shareText = (c, change, mine) => {
+  const t = change ? turn(c) : null, last = mine && known(rec(c.id).a[3]) ? label(rec(c.id).a[3]) : '', base = PLAIN[[...c.id].reduce((n, x) => n + x.charCodeAt(0), 0) % 2];
+  const make = body => [t ? t.text : last ? PLAIN[0][0] : base[0], body, last && L(`ゲームでの仮の選択は『${last}』。実際の処罰を求めるものではありません。`, `My choice in the game was “${last}”. This is not a call for punishment.`), TAG, link(c)].filter(Boolean).join('\n');
+  const full = make(t || last ? L('日本で実際にあった裁判。あなたなら、何をいちばん重く見る？', 'It’s a real case from Japan. What would matter most to you?') : base[1]);
+  return weight(full) > 280 ? make(L('日本の実際の裁判。あなたなら？', 'What’s your verdict?')) : full;
+};
+const copy = async (text, msg) => {
+  let ok = true;
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const from = document.activeElement, t = document.createElement('textarea'); t.className = 'sr'; t.readOnly = true; t.value = text; msg.after(t); t.select(); try { ok = document.execCommand('copy'); } catch (_) { ok = false; } t.remove(); if (from) from.focus({ preventScroll: true }); }
+  msg.textContent = ok ? L('コピーしました。', 'Copied.') : L('コピーできませんでした。次の文を長押しして選んでください。', 'Could not copy. Press and hold the text below to select it.') + '\n' + text;
+};
+/* Instagram用の画像。この端末の中だけで1枚を作る。ゲームの題字、書体、法廷の絵を使う。選んだ刑は入れない */
+const picture = (svg, w, h) => new Promise((ok, ng) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ng;
+  i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace('<svg ', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" style="color:#F4F2EE" `).replaceAll('class="notch"', 'fill="#171412"').replaceAll('class="seal"', 'fill="#E0533A"')); });
+const card = async (c, story, t) => {
+  const W = 1080, H = story ? 1920 : 1350, at = story ? { logo: 338, tag: 578, text: 808, gap: 122, dot: 1042, ask: 1144, court: 438 } : { logo: 196, tag: 396, text: 590, gap: 106, dot: 786, ask: 866, court: 362 };
+  const M = '"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif', G = L('', '"EnQuote",') + '"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif';
+  const lines = t ? t.lines : L(['見出しだけで、一度。', '3つの事情を読んで、', 'もう一度。'], ['One headline.', 'Three more details.']);
+  const ask = L('あなたなら、どう裁く？', t ? 'What would you decide?' : 'Would your verdict change?'), tag = L('日本の実際の裁判　／　No.', 'A real case from Japan   /   No.') + c.id;
+  const lw = L(325, 550), lh = Math.round(lw * L(1530 / 1990, 842 / 2290));
+  await Promise.all([['900 90px ' + M, lines.join('')], ['600 64px ' + M, ask], ['400 32px ' + G, tag]].map(([f, x]) => document.fonts.load(f, x).catch(() => {})));
+  const [logo, court] = await Promise.all([picture(L(A.logo, A.logoEn), lw, lh), picture(A.court.replace('viewBox="-600 0 1920 260"', 'viewBox="0 0 720 260"'), W, at.court)]);
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
+  /* 同じ段の行は同じ大きさにする。長い行が入る所まで小さくする */
+  const put = (rows, y, gap, size, face, color, max) => { const font = n => face[0] + ' ' + n + 'px ' + face[1]; g.font = font(size); const wide = Math.max(...rows.map(x => g.measureText(x).width)); if (wide > max) g.font = font(Math.floor(size * max / wide)); g.fillStyle = color; rows.forEach((x, i) => g.fillText(x, W / 2, y + gap * (i - (rows.length - 1) / 2))); };
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#171412'; g.fillRect(0, 0, W, H);
+  g.drawImage(logo, (W - lw) / 2, at.logo - lh / 2, lw, lh);
+  put([tag], at.tag, 0, 32, [400, G], '#D9B899', 560); const half = g.measureText(tag).width / 2 + 36;
+  g.fillStyle = '#6C5344'; g.fillRect(100, at.tag - 1, W / 2 - half - 100, 2); g.fillRect(W / 2 + half, at.tag - 1, W / 2 - half - 100, 2);
+  put(lines, at.text, at.gap, 92, [900, M], '#F7F3EA', 900);
+  g.fillStyle = '#E0533A'; g.fillRect(W / 2 - 8, at.dot - 8, 16, 16);
+  put([ask], at.ask, 0, 64, [600, M], '#F5C197', 900);
+  g.drawImage(court, 0, H - at.court, W, at.court);
+  const fade = g.createLinearGradient(0, H - at.court, 0, H - at.court + 140); fade.addColorStop(0, '#171412'); fade.addColorStop(1, 'rgba(23,20,18,0)'); g.fillStyle = fade; g.fillRect(0, H - at.court - 1, W, 141);
+  const blob = await new Promise(ok => cv.toBlob(ok, 'image/png')); if (!blob) throw new Error('png');
+  return { file: new File([blob], `your-verdict-${c.id}-${L('ja', 'en')}-${story ? 'story' : 'feed'}.png`, { type: 'image/png' }), alt: [NAME, tag, ...lines, ask].join(L('　', ' ')), W, H };
+};
+/* 画像を、別のアプリへ渡せる端末か */
+const canSend = files => { try { return !!navigator.share && !!navigator.canShare && navigator.canShare({ files }); } catch (e) { return false; } };
+let shot = '';
+/* シェアの欄の動き。チェックと形式は、画面を開くたびに初めの状態に戻る */
+const sharing = c => {
+  const $ = id => document.getElementById(id), area = $('share-text'), change = $('share-turn'), mine = $('share-mine'), msg = $('share-msg'), box = $('card'), img = $('card-img'), note = $('card-msg'), acts = [...box.querySelectorAll('[data-pic]')];
+  let story = true, file = null, job = 0, busy = false;
+  const drop = () => { job++; file = null; if (shot) URL.revokeObjectURL(shot); shot = ''; };
+  const paint = async () => {
+    drop(); note.textContent = ''; acts.forEach(b => { b.disabled = true; }); img.removeAttribute('src'); img.alt = L('画像を作っています。', 'Creating the image.'); img.width = 1080; img.height = story ? 1920 : 1350;
+    if (!box.open) return;
+    const me = job;
+    try { const p = await card(c, story, change.checked ? turn(c) : null); if (me !== job || !img.isConnected) return; file = p.file; shot = URL.createObjectURL(file); img.src = shot; img.alt = p.alt; acts.forEach(b => { b.disabled = false; }); }
+    catch (e) { if (me === job && img.isConnected) { img.alt = ''; note.textContent = L('画像を作れませんでした。文とリンクはコピーできます。', 'The image could not be created. You can still copy the caption and link.'); } }
+  };
+  const fit = () => { area.style.height = ''; if (area.scrollHeight) area.style.height = area.scrollHeight + 2 + 'px'; };
+  const fill = () => { area.value = shareText(c, change.checked, mine.checked); $('share-x').href = 'https://x.com/intent/post?text=' + encodeURIComponent(area.value); msg.textContent = ''; note.textContent = ''; fit(); };
+  drop(); fill();
+  area.closest('details').addEventListener('toggle', fit); box.addEventListener('toggle', () => { if (box.open && !file) paint(); });
+  change.addEventListener('change', () => { fill(); paint(); }); mine.addEventListener('change', fill);
+  box.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { if (story === (b.dataset.f === 'story')) return; story = !story; box.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); paint(); }));
+  /* 共有の画面を閉じた時（AbortError）と、もう開いている時（InvalidStateError）は、何もしない */
+  const send = async (data, failed) => { if (busy) return; busy = true; try { await navigator.share(data); } catch (e) { if (!/^(Abort|InvalidState)Error$/.test(e.name)) failed(); } busy = false; };
+  $('share-go').addEventListener('click', () => navigator.share ? send({ text: area.value }, () => copy(area.value, msg)) : copy(area.value, msg));
+  const pic = $('card-share'); if (pic) pic.addEventListener('click', () => { const no = () => { note.textContent = L('この画像を共有できませんでした。画像を保存して、アプリで選んでください。', 'This image could not be shared. Save it, then select it in the app.'); }; if (!file) return; canSend([file]) ? send({ files: [file] }, no) : no(); });
+  $('card-save').addEventListener('click', () => { if (!file) return; const a = document.createElement('a'); a.href = shot; a.download = file.name; note.after(a); a.click(); a.remove(); });
+  $('card-link').addEventListener('click', () => copy(link(c), note)); $('card-copy').addEventListener('click', () => copy(area.value, note));
 };
 
 /* 判決のすぐ下に続きがあると分かるように、「裁判の記録」が見えるまでは、下へ進むボタンを並べて出す */
@@ -338,18 +419,23 @@ const result = c => {
     <p class="sub gap8">${L('上の刑は、主文の主な内容です。裁判の前に拘束されていた日数の扱いや、物の没収などは省いています。', 'The ruling shown is the main part of the sentence. Credit for time held before the judgment, confiscation of items and similar points are left out.')}</p><p class="sub gap8">${BASIS}</p></section>
   <section class="folds">
     <details><summary>${L('この事件をシェア', 'Share this case')}</summary><div><label for="share-text">${L('シェアする文', 'Text to share')}</label><textarea id="share-text" class="gap8" readonly></textarea><p class="sub gap8">${L('当事者の名前や、だれのことか分かる情報は、書き足さないでください。', 'Please do not add names or anything that could identify the people involved.')}</p>
-    <label class="check"><input type="checkbox" id="share-mine">${L('自分の判決も入れる', 'Include my verdict')}</label><button type="button" id="share-go">${navigator.share ? L('シェアする', 'Share') : L('文をコピー', 'Copy text')}</button><a class="btn wide gap8" id="share-x" target="_blank" rel="noopener noreferrer">${L('Xに投稿する', 'Post on X')}</a><p id="share-msg" class="sub gap8" aria-live="polite"></p></div></details>
-    ${helps(c)}<p class="sub gap24">${L('当事者やご家族を中傷したり、特定したり、連絡を取ったりしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families.')}<br><a class="doc" href="#about">${L('このサイトの注意とお願い', 'Notes and requests about this site')}</a></p></section>
+    <label class="check"><input type="checkbox" id="share-turn"${turn(c) ? ' aria-describedby="turn-is"' : ' disabled'}>${L('判断の変化を入れる', 'Include how my decision changed')}</label>${turn(c) ? `<p class="sub" id="turn-is">${L('「', '“')}${turn(c).text}${L('」', '”')}</p>` : ''}
+    <label class="check"><input type="checkbox" id="share-mine"${known(mine) ? '' : ' disabled'}>${L('自分の判決も入れる', 'Include my verdict')}</label><button type="button" class="wide" id="share-go">${navigator.share ? L('シェアする', 'Share') : L('文をコピー', 'Copy text')}</button><a class="btn wide gap8" id="share-x" target="_blank" rel="noopener noreferrer">${L('Xに投稿する', 'Post on X')}</a><p id="share-msg" class="sub gap8" aria-live="polite"></p>
+    <details id="card"><summary>${L('Instagram用の画像', 'Image for Instagram')}</summary><div>
+      <div class="two" role="group" aria-label="${L('画像の形式', 'Image format')}"><button type="button" data-f="story" aria-pressed="true">${L('ストーリーズ', 'Story')}</button><button type="button" data-f="feed" aria-pressed="false">${L('フィード', 'Feed')}</button></div>
+      <img id="card-img" class="gap16" alt="" width="1080" height="1920">
+      <p class="sub gap8">${L('画像に、あなたが選んだ刑は入りません。「自分の判決も入れる」は、文だけに反映されます。', 'The image never shows the verdict you chose. “Include my verdict” applies only to the text.')}</p>
+      ${canSend([new File(['x'], 'a.png', { type: 'image/png' })]) ? `<button type="button" class="wide gap16" id="card-share" data-pic>${L('画像を共有', 'Share image')}</button>` : ''}
+      <button type="button" class="wide gap8" id="card-save" data-pic>${L('画像を保存', 'Save image')}</button>
+      <div class="two gap8"><button type="button" id="card-link">${L('<span><span class="ph">事件のリンクを</span><span class="ph">コピー</span></span>', 'Copy case link')}</button><button type="button" id="card-copy">${L('文をコピー', 'Copy caption')}</button></div>
+      <p id="card-msg" class="sub gap8" aria-live="polite"></p>
+      <p class="sub gap8">${L('Instagramが表示されないときは、画像を保存してアプリで選んでください。ストーリーズでは、コピーした事件のURLをリンクスタンプに貼れます。画像を保存できないときは、上の画像を長押ししてください。', 'If Instagram isn’t listed, save the image and select it in Instagram. In Stories, paste the case link into a link sticker. If the image cannot be saved, press and hold it above.')}</p></div></details></div></details>
+    ${helps(c)}<p class="sub gap24">${L('当事者やご家族への中傷、特定、連絡はしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families.')}<br><a class="doc" href="#about">${L('このサイトの注意とお願い', 'Notes and requests about this site')}</a></p></section>
   </div>
   <div class="bar duo"><button type="button" class="main" id="down">${L('理由と記録を読む', 'Read why')}</button><a class="btn main" href="#${nx ? 'case-' + nx.id : 'records'}">${nx ? L('次の事件を読む', 'Next case') : L('わたしの記録を見る', 'See my record')}</a></div>`, c.title);
   below();
   if (fresh === c.id) { fresh = null; reveal(); }
-  const area = document.getElementById('share-text'), box = document.getElementById('share-mine'), msg = document.getElementById('share-msg');
-  const x = document.getElementById('share-x'), fill = () => { area.value = shareText(c, box.checked); link(); }, link = () => { x.href = 'https://x.com/intent/post?text=' + encodeURIComponent(area.value + (EN ? '' : '\n#あなたの判決')); }; fill(); box.addEventListener('change', fill);
-  document.getElementById('share-go').addEventListener('click', async () => {
-    if (navigator.share) { try { await navigator.share({ text: area.value }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-    copy(area, msg);
-  });
+  sharing(c);
 };
 
 /* 読んだ事件がたまっていく記録。罪の種類で絞り、並べ替えられる */
@@ -368,7 +454,7 @@ const records = () => {
   for (const k of ['g', 's']) { const e = document.getElementById(k); if (e) e.addEventListener('change', () => { view[k] = e.value; document.getElementById('recs').innerHTML = list(); }); }
   const box = document.getElementById('erase');
   const ask = focus => { if (!Object.keys(S.cases).length) { box.innerHTML = ''; return; }
-    box.innerHTML = `<p class="sub">${L('記録は、この端末に保存されます。運営者には自動で送られません。懲役0年は、ゲーム上の仮の選択で、無罪や執行猶予を意味しません。', 'Your record is saved on this device. It is not sent to us automatically. “0 years in prison” is a provisional choice in this game. It does not mean not guilty or a suspended sentence.')}</p><button type="button" class="text" id="del">${L('記録を全部消す', 'Delete my record')}</button>`; const b = document.getElementById('del'); if (focus) b.focus();
+    box.innerHTML = `<p class="sub">${L('記録はこのブラウザーに保存されます。運営者には自動で送られません。サイトデータの削除やブラウザーの自動整理で消えることがあります。プライベート閲覧では残らないことがあります。懲役0年はゲーム上の仮の選択で、無罪や執行猶予を意味しません。', 'Your choices are saved in this browser and are not sent to us automatically. Clearing site data or automatic browser cleanup may erase them. They may not be kept in private browsing. “0 years in prison” is a provisional choice in this game. It does not mean not guilty or a suspended sentence.')}</p><button type="button" class="text" id="del">${L('記録を全部消す', 'Delete my record')}</button>`; const b = document.getElementById('del'); if (focus) b.focus();
     b.addEventListener('click', () => { box.innerHTML = `<p>${L('記録を全部消しますか。消した記録は戻せません。', 'Delete everything? This cannot be undone.')}</p><div class="two gap8"><button type="button" id="no">${L('残しておく', 'Keep it')}</button><button type="button" id="yes">${L('全部消す', 'Delete all')}</button></div>`;
       document.getElementById('no').focus(); document.getElementById('no').addEventListener('click', () => ask(true));
       document.getElementById('yes').addEventListener('click', () => { S = { v: 1, cases: {}, ok: S.ok, lang: S.lang }; for (const k in started) delete started[k]; deal(); records(); }); }); };
@@ -376,11 +462,11 @@ const records = () => {
 };
 
 const about = () => show(`${top()}<div class="grow"><h1>${L('このサイトについて', 'About this site')}</h1>
-  <section class="gap32"><h2>${L('このゲームを作った理由', 'Why we made this game')}</h2><p class="gap8">${L('日本では、日々さまざまな事件が起こり、裁判所が判決を下しています。その判決を知ったとき、あなたはどう感じるでしょうか。', 'Every day in Japan, crimes and accidents happen, and courts hand down rulings. How do you feel when you hear about one?')}</p><p class="gap16">${L('重すぎる。軽すぎる。妥当だと思う。事件の背景を知ることで、その考えは変わるかもしれません。', 'Too harsh. Too lenient. About right. Knowing the background of a case may change your view.')}</p><p class="gap16">${L('「あなたの判決」は、実際に日本で起きた事件と裁判所の判決を通して、私たち一人ひとりが司法のあり方を考えるために制作しました。', 'We made “Your Verdict” so that each of us can think about how justice should work, through real cases in Japan and the courts’ rulings on them.')}</p><p class="gap16">${L('今を生きる私たちが、司法に向き合い、過去と向き合い、悲しい事件を繰り返さないようにする。そのためのゲームです。', 'This game is for people today to face the justice system, face the past, and keep tragedies from happening again.')}</p><p class="gap16">${L('過去に起きた事件を知り、なぜその判決に至ったのかを考え、同じような被害を繰り返さないために何ができるのかを考える。この体験が、そのきっかけになることを願っています。', 'Learn about past cases, consider why the court ruled as it did, and ask what can be done to keep similar harm from happening again. We hope this game is a place to start.')}</p></section>
-  <section class="gap32"><h2>${L('お願い', 'Please be considerate')}</h2><p class="gap8">${L('ここで扱う事件には、実際に被害を受けた方や、そのご家族がいます。当事者への誹謗中傷や、個人の特定を目的とした利用はお控えください。', 'Real people were harmed in these cases, and they have families. Please do not use this game to abuse the people involved or to try to identify them.')}</p><p class="gap16">${L('刑を終えて暮らしている方や、起訴された人のご家族もいます。名前や住まいを調べて広めること、本人やご家族、勤め先に連絡することは、しないでください。', 'Some people have served their sentences and are living their lives, and those who were charged have families too. Please do not look up or spread names or addresses, or contact them, their families or their workplaces.')}</p><p class="gap16">${L('このゲームは、当事者を責めるためのものではありません。画面で選ぶ刑は、限られた情報での仮の判断で、実際の処罰を求めるものではありません。', 'This game is not meant to blame anyone involved. The sentence you choose is a provisional view based on limited information, not a call for actual punishment.')}</p><p class="gap16">${L('病気、障害、職業、住んでいる地域、国籍、家族の形などから、人を決めつけないでください。同じ立場の人が事件を起こしやすいという意味ではありません。', 'Please do not judge people by illness, disability, occupation, where they live, nationality or family situation. Nothing here means that people in the same position are more likely to commit crimes.')}</p></section>
-  <section class="gap32"><h2>${L('情報の取扱い', 'About the information')}</h2><p class="gap8">${L('裁判所が公開した判決や決定から、判断の理由を考えられる事例を選び、AIを利用して要約し、英語にしています。求刑や、判決が確定したことは、報道などで確かめたものもあります。', 'We selected published Japanese court rulings to explore how courts reach decisions, and used AI to summarize them and translate them into English. Some details, such as what prosecutors asked for and whether a ruling became final, come from news reports and other sources.')}</p><p class="gap16">${L('事件の内容は、画面に示した裁判で裁判所が認めたことをもとにしています。起訴された人の側が争ったことや、裁判所と違う説明をしたこともあります。', 'The facts are based on what the court found in the ruling named on the page. In some cases the defense disputed those facts or gave a different account.')}</p><p class="gap16">${L('AIによる要約や翻訳には、誤りが含まれることがあります。日本語と英語で意味が違う時は、日本語の文を優先します。原文へのリンクがある事件では、正確な内容を裁判所の原文で確かめてください。', 'AI summaries and translations may contain errors. If the Japanese and English differ, the Japanese text takes priority. Where a case has a link, please check the court’s original text for the exact content.')}</p><p class="gap16">${L('判決の理解に必要な事情を選んで紹介しているため、実際の裁判で検討されたすべての事実を掲載しているわけではありません。短い要約だけで、実際の裁判と同じ判断ができるわけではありません。原文へのリンクがある事件では、裁判所の原文も読めます。', 'We chose the details needed to understand each ruling. These short summaries leave out much of the evidence considered in court, so they cannot put you in the same position as the judges. Where a case has a link, you can read the court’s original text (in Japanese).')}</p><p class="gap16">${L('紹介しているのは、画面に示した審級での判断です。そのあとの裁判で、結論が変わっている場合があります。確かめていない事件には、確認していないと書いています。', 'Each case shows the ruling at the court stage named on the page. A later ruling may have reached a different result. Where we have not checked, the page says so.')}</p><p class="gap16">${L('事件関係者のプライバシーに配慮し、名前は載せていません。一部の情報を省き、年齢などを幅のある表現にしています。', 'To protect the privacy of those involved, we do not give names. We have left out some information and described ages and similar details in broad terms.')}</p><p class="gap16">${L('当事者に配慮し、裁判所名、裁判日、事件番号、原文へのリンクを載せていない事件があります。性暴力に関わる事件でも、これらを載せていません。原文には、このサイトで省いた情報が含まれることがあります。', 'To protect the people involved, we omit the court name, date, case number and link to the ruling in some cases, including those involving sexual violence. The original may contain details left out here.')}</p><p class="gap16">${L('起訴された人が、有罪になるとは限りません。このゲームには、無罪になった事件もあります。', 'Being charged does not mean being guilty. Some cases in this game ended in acquittal.')}</p><p class="gap16">${L('ここにある事件は、日本の事件や裁判全体の傾向を表すものではありません。', 'These cases do not represent crime or trials in Japan as a whole.')}</p><p class="gap16">${L('裁判所の判決や決定は、著作権法第13条により、著作権の対象になりません。このサイトの文は、原文を写したものではなく、短くまとめたものです。', 'Under Article 13 of Japan’s Copyright Act, court rulings are not protected by copyright. The text on this site is a short summary, not a copy of the originals.')}</p></section>
-  <section class="gap32"><h2>${L('このゲームの立場', 'Where this game stands')}</h2><p class="gap8">${L('特定の人、会社、団体、裁判官を批判したり、かばったりするためのものではありません。裁判所の判断が正しいか、間違っているかを示すものでもありません。', 'This game is not meant to criticize or defend any particular person, company, group or judge. It does not say whether a court was right or wrong.')}</p><p class="gap16">${L('死刑を含む刑の選択肢は、全部の事件で同じです。死刑に賛成か反対かを示すものではありません。', 'The choices, including the death penalty, are the same for every case. They do not express support for or opposition to the death penalty.')}</p><p class="gap16">${L('正解、点数、順位はありません。無料で、広告はありません。', 'There are no right answers, scores or rankings. The game is free and has no ads.')}</p><p class="gap16">${L('このゲームは、裁判所などの公的な機関とは関係ありません。法律の助言をするものでもありません。', 'This game is not connected with the courts or any other public body. It does not give legal advice.')}</p></section>
-  <section class="gap32"><h2>${L('ご利用にあたって', 'Using this game')}</h2><p class="gap8">${L('子どもへの被害、死亡、虐待、性暴力など、つらい内容を含みます。読んでいてつらくなったら、途中でやめてください。子どもが読む時は、大人が先に内容を確かめてください。', 'Some cases involve harm to children, death, abuse or sexual violence. If reading becomes distressing, please stop. An adult should check the content before a child reads it.')}</p><p class="gap16">${L('ゲームをせずに、判決を検索して、事件の経緯と裁判所の判断を読むこともできます。読んだ事件は、ゲームの記録に入りません。', 'You can also search the rulings and read what happened and why the court decided as it did, without playing. Reading a case does not add it to your game record.')}</p><p class="gap16">${L('判決のあとに、法律や刑の名前が変わっていることがあります。', 'Laws and the names of penalties may have changed since a ruling.')}</p><p class="gap16">${L('回答はこの端末に保存されます。運営者には自動で送られません。シェアの画面を開くと、表示された文が、Xなどの外部のサービスに渡ることがあります。', 'Your choices are saved on this device. They are not sent to us automatically. If you open a sharing option, the text shown may be passed to an outside service such as X.')}</p></section>
+  <section class="gap32"><h2>${L('このゲームを作った理由', 'Why we made this game')}</h2><p class="gap8">${L('日本では、日々さまざまな事件が起こり、裁判所が判決を下しています。その判決を知ったとき、あなたはどう感じるでしょうか。', 'Every day in Japan, crimes and accidents happen, and courts hand down rulings. How do you feel when you hear about one?')}</p><p class="gap16">${L('重すぎる。軽すぎる。妥当だと思う。事件の背景を知ることで、その考えは変わるかもしれません。', 'Too harsh. Too lenient. About right. Knowing the background of a case may change your view.')}</p><p class="gap16">${L('「あなたの判決」では、日本で実際に起きた事件と判決を読みます。', '“Your Verdict” lets you read about real cases in Japan and the rulings in them.')}</p><p class="gap16">${L('裁判所はなぜその判決を出したのか。同じ被害を防ぐために何ができるのか。それを自分で考える人が増えてほしくて作りました。', 'Why did the court rule as it did? What can be done to prevent the same harm? We made this in the hope that more people will think about these questions for themselves.')}</p></section>
+  <section class="gap32"><h2>${L('お願い', 'Please be considerate')}</h2><p class="gap8">${L('ここで扱う事件には、実際に被害を受けた方やそのご家族がいます。刑を終えて暮らしている方や、起訴された人のご家族もいます。', 'Real people were harmed in these cases, and they have families. Some people have served their sentences and are living their lives, and those who were charged have families too.')}</p><p class="gap16">${L('当事者やご家族への中傷、特定、連絡はしないでください。名前や住まいを調べて広めることや、勤め先に連絡することもしないでください。', 'Please do not abuse, try to identify or contact the people involved or their families. Please do not look up or spread names or addresses, or contact their workplaces.')}</p><p class="gap16">${L('このゲームは当事者を責めるためのものではありません。画面で選ぶ刑は限られた情報での仮の判断で、実際の処罰を求めるものではありません。', 'This game is not meant to blame anyone involved. The sentence you choose is a provisional view based on limited information, not a call for actual punishment.')}</p><p class="gap16">${L('病気、障害、職業、住んでいる地域、国籍、家族の形などから、人を決めつけないでください。同じ立場の人が事件を起こしやすいという意味ではありません。', 'Please do not judge people by illness, disability, occupation, where they live, nationality or family situation. Nothing here means that people in the same position are more likely to commit crimes.')}</p></section>
+  <section class="gap32"><h2>${L('情報の取扱い', 'About the information')}</h2><p class="gap8">${L('裁判所が公開した判決や決定から、判断の理由を考えられる事例を選び、AIを利用して要約し、英語にしています。求刑や、判決が確定したことは、報道などで確かめたものもあります。', 'We selected published Japanese court rulings to explore how courts reach decisions, and used AI to summarize them and translate them into English. Some details, such as what prosecutors asked for and whether a ruling became final, come from news reports and other sources.')}</p><p class="gap16">${L('事件の内容は、画面に示した裁判で裁判所が認めたことをもとにしています。起訴された人の側が争ったことや、裁判所と違う説明をしたこともあります。', 'The facts are based on what the court found in the ruling named on the page. In some cases the defense disputed those facts or gave a different account.')}</p><p class="gap16">${L('AIによる要約や翻訳には、誤りが含まれることがあります。日本語と英語で意味が違うときは、日本語の文を優先します。原文へのリンクがある事件では、正確な内容を裁判所の原文で確かめてください。', 'AI summaries and translations may contain errors. If the Japanese and English differ, the Japanese text takes priority. Where a case has a link, please check the court’s original text (in Japanese) for the exact content.')}</p><p class="gap16">${L('判決の理解に必要な事情を選んで紹介しているため、実際の裁判で検討されたすべての事実を掲載しているわけではありません。短い要約だけで、実際の裁判と同じ判断ができるわけではありません。', 'We chose the details needed to understand each ruling. These short summaries leave out much of the evidence considered in court, so they cannot put you in the same position as the judges.')}</p><p class="gap16">${L('紹介しているのは、画面に示した審級での判断です。そのあとの裁判で、結論が変わっている場合があります。確かめていない事件には、確認していないと書いています。', 'Each case shows the ruling at the court stage named on the page. A later ruling may have reached a different result. Where we have not checked, the page says so.')}</p><p class="gap16">${L('事件関係者のプライバシーに配慮し、名前は載せていません。一部の情報を省き、年齢などを幅のある表現にしています。', 'To protect the privacy of those involved, we do not give names. We have left out some information and described ages and similar details in broad terms.')}</p><p class="gap16">${L('当事者に配慮し、裁判所名、裁判日、事件番号、原文へのリンクを載せていない事件があります。性暴力に関わる事件でも、これらを載せていません。原文には、このサイトで省いた情報が含まれることがあります。', 'To protect the people involved, we omit the court name, date, case number and link to the ruling in some cases, including those involving sexual violence. The original may contain details left out here.')}</p><p class="gap16">${L('起訴された人が有罪になるとは限りません。このゲームには、無罪になった事件もあります。', 'Being charged does not mean being guilty. Some cases in this game ended in acquittal.')}</p><p class="gap16">${L('ここにある事件は日本の事件や裁判全体の傾向を表すものではありません。', 'These cases do not represent crime or trials in Japan as a whole.')}</p><p class="gap16">${L('裁判所の判決や決定は、著作権法第13条により、著作権の対象になりません。このサイトの文は、原文を写したものではなく、短くまとめたものです。', 'Under Article 13 of Japan’s Copyright Act, court rulings are not protected by copyright. The text on this site is a short summary, not a copy of the originals.')}</p></section>
+  <section class="gap32"><h2>${L('このゲームの立場', 'Where this game stands')}</h2><p class="gap8">${L('特定の人、会社、団体、裁判官を批判したり、かばったりするためのものではありません。裁判所の判断が正しいか、間違っているかを示すものでもありません。', 'This game is not meant to criticize or defend any particular person, company, group or judge. It does not say whether a court was right or wrong.')}</p><p class="gap16">${L('死刑を含む刑の選択肢は、全部の事件で同じです。死刑に賛成か反対かを示すものではありません。', 'The choices, including the death penalty, are the same for every case. They do not express support for or opposition to the death penalty.')}</p><p class="gap16">${L('正解、点数、順位はありません。無料で、広告はありません。', 'There are no right answers, scores or rankings. The game is free and has no ads.')}</p><p class="gap16">${L('このゲームは裁判所などの公的な機関とは関係ありません。法律の助言をするものでもありません。', 'This game is not connected with the courts or any other public body. It does not give legal advice.')}</p></section>
+  <section class="gap32"><h2>${L('ご利用にあたって', 'Using this game')}</h2><p class="gap8">${L('子どもへの被害、死亡、虐待、性暴力など、つらい内容を含みます。読んでいてつらくなったら、途中でやめてください。子どもが読むときは、大人が先に内容を確かめてください。', 'Some cases involve harm to children, death, abuse or sexual violence. If reading becomes distressing, please stop. An adult should check the content before a child reads it.')}</p><p class="gap16">${L('ゲームをせずに、判決を検索して、事件の経緯と裁判所の判断を読むこともできます。読んだ事件は、ゲームの記録に入りません。', 'You can also search the rulings and read what happened and why the court decided as it did, without playing. Reading a case does not add it to your game record.')}</p><p class="gap16">${L('判決のあとに、法律や刑の名前が変わっていることがあります。', 'Laws and the names of penalties may have changed since a ruling.')}</p><p class="gap16">${L('回答はこのブラウザーに保存されます。運営者には自動で送られません。サイトデータの削除やブラウザーの自動整理で消えることがあります。プライベート閲覧では残らないことがあります。共有先を開くと、投稿前でも、選んだ文や画像、リンクが外部のサービスに渡る場合があります。', 'Your choices are saved in this browser and are not sent to us automatically. Clearing site data or automatic browser cleanup may erase them. They may not be kept in private browsing. When you open a sharing destination, it may receive the selected text, image or link before you post.')}</p></section>
   <section class="gap32"><h2>${L('相談先', 'Where to find support')}</h2>${Object.values(HELP).map((t, i) => `<p class="gap${i ? 16 : 8}">${tel(t)}</p>`).join('')}</section>
   <dl class="record gap48"><div><dt>${L('運営', 'Run by')}</dt><dd>${esc(C.OPERATOR)}</dd></div><div><dt>${L('連絡先', 'Contact')}</dt><dd><a class="doc" href="mailto:${esc(C.CONTACT)}">${esc(C.CONTACT)}</a></dd></div></dl></div>`, L('このサイトについて', 'About this site'));
 

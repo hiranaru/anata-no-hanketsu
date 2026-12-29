@@ -764,7 +764,7 @@ window.CASE_EN = {
   "real": "2 years and 6 months in prison",
   "brief": "2 years and 6 months in prison",
   "first": "Trial court: not guilty. First appeal: 3 years in prison. Supreme Court: a new appellate hearing was ordered. Appeal after remand: 2 years and 6 months in prison.",
-  "found": "Injury resulting in death. The trial court had acquitted; the appeal after remand convicted",
+  "found": "Injury resulting in death. The trial court acquitted the defendant. After the case was sent back, the appellate court found the defendant guilty.",
   "why": "At the new hearing, the appellate court found that the defendant’s ability to judge and control actions was greatly reduced at the time but not lost. It decided the sentence in light of the owner’s death and the fact that the defendant had turned themselves in, among other things.",
   "charge": "Injury resulting in death",
   "chargeNote": "injuring someone who dies as a result, without intent to kill",
@@ -1231,7 +1231,7 @@ window.CASE_EN = {
   "category": "Property and commerce",
   "stage": "Trial court",
   "facts": [
-   "Much of the money was meant to support a child who had lost both parents.",
+   "Much of the money was meant to support the child.",
    "The court found that the defendant hid some assets from the family court, filed false reports and kept embezzling for more than three years.",
    "The defense said the family court’s handling had also made the loss larger. The trial court said that, because the defendant gave false explanations, it would have been difficult to look into accounts that had not been reported."
   ],

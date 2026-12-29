@@ -6,13 +6,13 @@
 /* 色の役割：墨=自分の刑と操作、朱=実際の判決だけ、木=絵の塗り。法廷の壁は明暗どちらでも同じ */
 :root{color-scheme:light;
   --bg:#F7F7F5;--face:#FFFFFF;--ink:#1B1715;--sub:#5A524D;--line:#857C76;--wood:#E2D6C8;--seal:#B5301C;
-  --wall:#171412;--on-wall:#F4F2EE;
+  --wall:#171412;--on-wall:#F4F2EE;--over:#ECE9E4;
   --mincho:"Zen Old Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
   --gothic:"BIZ UDPGothic","BIZ UDGothic","Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
-  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F}}
+  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F;--over:#2B2521}}
 :root[data-theme=dark]{color-scheme:dark;
-  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F}
+  --bg:#171412;--face:#241F1B;--ink:#F4F2EE;--sub:#B8AEA6;--line:#82776F;--wood:#54412F;--seal:#F07A5F;--over:#2B2521}
 
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding:16px 0 100px}
@@ -40,6 +40,7 @@ section+section{margin-top:48px}
 .lang{display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-size:.9375rem}
 .hero{position:relative}.hero .lang{position:absolute;top:0;right:max(16px,calc(50% - 304px))}
 @media(max-width:599px){.hero .logo{padding-top:44px}}
+@media(min-width:600px){.hero .lang{right:max(24px,calc(50% - 296px))}}
 .gate .lang{display:flex;width:max-content;margin:-24px 0 0 auto}
 /* 英語の画面 */
 :root:lang(en){--sp:0}
@@ -76,7 +77,8 @@ section+section{margin-top:48px}
 .notch{fill:var(--wall)}.seal{fill:#E0533A}
 .court{display:block;width:100%;height:clamp(180px,32vw,280px);margin-top:16px}
 .cta{padding:16px;background:#241C17}
-.cta .btn{max-width:608px;width:100%;background:var(--on-wall);border-color:var(--on-wall);color:var(--wall)}
+@media(min-width:600px){.cta{padding-inline:24px}}
+.cta .btn{max-width:592px;width:100%;background:var(--on-wall);border-color:var(--on-wall);color:var(--wall)}
 .cta :focus-visible{outline-color:var(--on-wall)}
 
 /* 上の帯 */
@@ -152,6 +154,12 @@ details.plain summary{min-height:44px;padding:4px 0;font-size:.9375rem}details.p
 textarea{width:100%;min-height:9.5em;font:inherit;line-height:1.6;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--face);color:var(--ink);resize:vertical}
 .check{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer}
 .check input{width:24px;height:24px;flex:none;accent-color:var(--ink);margin:0}
+/* シェアの欄の中だけ */
+#turn-is{margin:-8px 0 8px 36px}.check:has(:disabled){color:var(--sub);cursor:default}
+#share-msg,#card-msg{white-space:pre-line}
+#card{margin-top:8px;border-top:0;border-bottom:0}#card>div{padding-bottom:0}
+#card-img{display:block;width:min(100%,240px);height:auto;margin-inline:auto;background:#171412;border:1px solid var(--line);color:#F4F2EE;font-size:.9375rem;line-height:1.6;text-align:center}
+#card button:disabled{border-style:dashed;color:var(--sub);cursor:default}
 
 /* 一覧と記録 */
 .rows{list-style:none;margin:0;padding:0}
@@ -160,8 +168,9 @@ textarea{width:100%;min-height:9.5em;font:inherit;line-height:1.6;padding:12px;b
 .row .body{flex:1}.row .body>*{display:block}
 .row b{font:900 1.1875rem/1.5 var(--mincho);letter-spacing:.04em}
 .row .dn{font-size:.9375rem;line-height:1.6;text-wrap:pretty}.dn>span{display:block;padding-left:18px;position:relative}.dn .dot{position:absolute;left:0;top:.5em}
+.dn .k{display:inline-block;min-width:7.8em;padding-right:.5em}:lang(en) .dn .k{min-width:0;padding-right:.3em}
 .chev{width:16px;height:16px;flex:none;fill:none;stroke:var(--sub);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-@media (hover:hover){.row:hover .body>b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}}
+@media (hover:hover){.row:hover{background:var(--over);box-shadow:-12px 0 var(--over),12px 0 var(--over)}.row:hover .body>b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}}
 .dot{width:10px;height:10px;background:var(--ink);flex:none}.dot.real{background:var(--seal)}
 .tri{margin-top:4px;font-size:.9375rem;color:var(--sub);line-height:1.6}
 .tri>span{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px}.tri .then{grid-column:2;margin-top:-8px}
@@ -270,3 +279,6 @@ textarea{width:100%;min-height:9.5em;font:inherit;line-height:1.6;padding:12px;b
 .library .src ul{list-style:none}.library .src li+li{margin-top:8px}.library .src h3{font-size:1rem}.library .src .nm{color:var(--sub);margin-right:8px}
 .library .src .doc{padding:0 8px;justify-content:center;min-width:44px}
 :lang(ja) .library .picks{grid-template-columns:repeat(auto-fit,minmax(min(9em,100%),1fr))}
+
+/* 2列の時、余った「審級」を横いっぱいにする */
+@media(max-width:495px){:lang(ja) .library .picks label:last-child:nth-child(odd){grid-column:1/-1}}
